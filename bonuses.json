@@ -39,5 +39,41 @@
    "amount": 200.0,
    "why": "Bonus program ended; the owner removed W47's C$200 and its full impact from Fox's books"
   }
+ },
+ "2026-W48": {
+  "winner": "options_aggr",
+  "name": "Vega",
+  "week_pnl": 226.48,
+  "bonus": 0,
+  "board": [
+   {
+    "trader": "options_aggr",
+    "week_pnl": 226.48
+   },
+   {
+    "trader": "long",
+    "week_pnl": 102.93
+   },
+   {
+    "trader": "swing",
+    "week_pnl": 39.57
+   },
+   {
+    "trader": "day",
+    "week_pnl": 24.93
+   },
+   {
+    "trader": "options_safe",
+    "week_pnl": 21.4
+   },
+   {
+    "trader": "crypto",
+    "week_pnl": -72.09
+   },
+   {
+    "trader": "futures",
+    "week_pnl": -952.28
+   }
+  ]
  }
 }

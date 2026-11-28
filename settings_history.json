@@ -168,5 +168,15 @@
   "new": 7.0,
   "why": "Five stops in two days on 4-5% crypto swings: a slightly wider stop, with deployment already cut to 8 last week.",
   "by": "Saturday review 2026-W47"
+ },
+ {
+  "ts": "2026-11-28T16:08:46Z",
+  "week": "2026-W48",
+  "trader": "swing",
+  "knob": "stop_width",
+  "old": 6.0,
+  "new": 7.0,
+  "why": "CRWV and KLAC were stopped in Wednesday's gap-down open that the market recovered the same day: one step wider stop to ride out a capitulation open.",
+  "by": "Saturday review 2026-W48"
  }
 ]

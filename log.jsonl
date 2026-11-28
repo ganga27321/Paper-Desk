@@ -651,3 +651,7 @@
 {"ts": "2026-11-28T06:26:38Z", "event": "skip", "trader": "futures", "symbol": "SIL", "reason": "margin $2,568 per contract is more than free equity"}
 {"ts": "2026-11-28T06:26:38Z", "event": "skip", "trader": "futures", "symbol": "MNQ", "reason": "margin $3,203 per contract is more than free equity"}
 {"ts": "2026-11-28T06:26:39Z", "event": "skip", "trader": "crypto", "symbol": "alts", "reason": "ETH/BTC below its 20-day: no new growth, news or meme coins"}
+{"ts": "2026-11-28T16:08:46Z", "event": "scales", "trader": "swing", "changes": ["stop_width 6.0->7.0"], "why": "CRWV and KLAC were stopped in Wednesday's gap-down open that the market recovered the same day: one step wider stop to ride out a capitulation open.", "by": "Saturday review 2026-W48"}
+{"ts": "2026-11-28T16:08:46Z", "event": "lessons", "week": "2026-W48", "traders": ["day", "swing", "long", "futures", "options_aggr", "options_safe", "crypto"]}
+{"ts": "2026-11-28T16:08:46Z", "event": "review", "week": "2026-W48", "traders": ["day", "swing", "long", "futures", "options_aggr", "options_safe", "crypto"]}
+{"ts": "2026-11-28T16:08:46Z", "event": "top_earner", "trader": "options_aggr", "week": "2026-W48", "week_pnl": 226.48}

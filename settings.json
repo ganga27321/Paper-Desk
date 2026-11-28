@@ -9,7 +9,7 @@
  "swing": {
   "scales": {
    "holding": 5.0,
-   "stop_width": 6.0,
+   "stop_width": 7.0,
    "frequency": 7.0
   }
  },

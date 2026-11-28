@@ -1,0 +1,104 @@
+{
+ "week": "2026-W48",
+ "summary": "A rebound week: the S&P 500 rose about 5.6% (6,910 to 7,297) and VIX fell from 26.6 to 23.8 as AI and chip stocks bounced back from the prior week's sell-off. Top earner Vega (+C$226, a RKT call runner plus a QQQ call on the half day); Lena +C$103, Sam +C$40, Dax +C$25, Theo +C$21, Kai -C$80, and Fox -C$954 as gold bounced about 3.5% against his open micro gold short. No bonus (ended Nov 27). The desk discussed Fox's margin concentration and voted 5-2 to keep it as is, so nothing changed for him.",
+ "weekly_review": {
+  "day": [
+   "ORB+VWAP made C$152 (BHR +C$107, EMBC +C$33, APUS +C$12) while Squeeze ORB lost C$118 (NVTS -C$90, SVRE -C$40): the opposite of last week.",
+   "Taking the 1R half and moving to breakeven worked again: BDRX and APUS both banked their half before the turn.",
+   "Eighteen trades, ten closed, 60% wins, +C$25 for the week: the edge is small, so ranking the cleanest setup first matters more than the play name."
+  ],
+  "swing": [
+   "Realized -C$145: CRWV (-C$107) and KLAC (-C$19) were stopped in Wednesday's gap-down open, which the market recovered by the close.",
+   "RKT is the winner: half sold at 1R (+C$34) and the rest rides with the stop at breakeven.",
+   "Marked to market the book still made +C$40: the losses were stops taken at the low of the week."
+  ],
+  "long": [
+   "+C$103 with no sale: AAPL and KLAC carried the book as tech bounced.",
+   "PBA (Pembina, dividend grower) added Monday into the sell-off; all stops sit well below price.",
+   "Cash is down to about C$946: the next buy needs a planned sale or waits."
+  ],
+  "futures": [
+   "No trade all week: the two shorts (1 micro gold, 3 micro crude) tie up about C$4,100 of margin, leaving too little for a new micro Nasdaq or silver contract.",
+   "-C$954 as gold bounced from about US$3,515 to US$3,640; the gold short is still well in profit from its US$3,879 entry and its trailing stop has moved down to protect it.",
+   "Day-loss halts on Nov 23 and Nov 25 and a risk-off size cut to zero on silver kept him out even when margin allowed."
+  ],
+  "options_aggr": [
+   "Top earner: the RKT 14.5C paid +106% on half (+C$118) and the runner is still open; a QQQ 659C went on at the half-day 640 reclaim.",
+   "The U put lost C$205 at its -59% stop in one day: momentum puts into a rebounding tape failed.",
+   "Calls on a market reclaim beat puts on a breakdown this week; the 'extends' trigger kept him patient."
+  ],
+  "options_safe": [
+   "The RKT 12.5P was bought back after keeping 53% of its premium (+C$1.84 realized).",
+   "No put qualified afterwards, so C$2,455 is parked in CASH.TO earning interest: +C$21 for the week.",
+   "Safe and small, as designed; aggression stays at 4."
+  ],
+  "crypto": [
+   "-C$80: BTC drifted from about US$61,200 to US$59,300 and the growth coins (LINK, SOL) stayed under water.",
+   "One extreme-fear ETH add on Monday (Fear & Greed 11), within the 7-day limit.",
+   "Friday's news and meme bucket buys (LINK +8% in 3 days, PEPE +20%) chase short runs: watch whether they hold."
+  ]
+ },
+ "lessons": {
+  "day": [
+   "Squeeze ORB vs ORB+VWAP flips week to week: rank by volume multiple and a clean range, not by the play's label."
+  ],
+  "swing": [
+   "Stops hit in a gap-down open that recovers by the close are the costliest exits: a stop just under the prior day's low beats one inside the opening flush."
+  ],
+  "long": [
+   "When cash drops under one position's size, name the next sale before tabling a new buy."
+  ],
+  "futures": [
+   "Two open contracts using about C$4,100 of margin leave no room for a third: plan new trades for when one of them closes, not alongside them."
+  ],
+  "options_aggr": [
+   "Buy calls on a reclaim of a key level, not puts into a sharp sell-off: the rebound week stopped the U put in one day."
+  ],
+  "options_safe": [
+   "When no cheap quality put qualifies, parking cash in CASH.TO is the plan, not a failure."
+  ],
+  "crypto": [
+   "News and meme bucket buys after a 3-day run of 8-20% need their stops checked the next day."
+  ]
+ },
+ "retire_lessons": {
+  "day": [
+   "Squeeze ORB (small float or heavy short interest) is the edge; a plain ORB+VWAP setup has lost: take it only when it ranks first."
+  ],
+  "swing": [
+   "Biggest earnings beats hold best: keep them at breakeven stops and sell the smaller beats first when cash is needed."
+  ]
+ },
+ "adjustments": {
+  "swing": {
+   "scales": {
+    "stop_width": 7
+   },
+   "why": "CRWV and KLAC were stopped in Wednesday's gap-down open that the market recovered the same day: one step wider stop to ride out a capitulation open."
+  }
+ },
+ "discussions": [
+  {
+   "topic": "Fox's margin: two shorts (1 micro gold, 3 micro crude) tie up about C$4,100, leaving about C$3,000 free, so he could not open a micro Nasdaq (~C$3,200) or micro silver (~C$2,600) all week. Too concentrated?",
+   "views": {
+    "futures": "That's how futures work: you ride a trend and you don't add. The gold short is still well in profit and the trail protects it. Being unable to open a third trade is the margin rule doing its job.",
+    "day": "I go flat every night, so I never carry this problem. But zero trades isn't failure; my own lesson says the filter working looks like doing nothing. Leave it.",
+    "swing": "Two positions holding nearly 60% of the book as margin is a lot, and this week the gold bounce cost about C$954. One step less aggression would leave room for a second idea.",
+    "long": "I hold a few names for months, so concentration in conviction doesn't scare me, as long as the stops are real. His are. Keep it.",
+    "options_aggr": "Concentrated bets on a trend are where the big weeks come from: last week's C$5,000 came from this. Don't clip the wings after one giveback.",
+    "options_safe": "About C$4,100 of margin for two contracts on a book this size is far more leverage than I'd ever run. One step down on aggression would cut contract counts and the swings.",
+    "crypto": "I hold through drawdowns too. He's not stuck, his margin is just full. Let the trend trades finish."
+   },
+   "votes": {
+    "futures": "keep",
+    "day": "keep",
+    "swing": "aggression 8 to 7",
+    "long": "keep",
+    "options_aggr": "keep",
+    "options_safe": "aggression 8 to 7",
+    "crypto": "keep"
+   },
+   "result": "Kept as is, 5 to 2 (Sam and Theo voted for aggression 8 to 7). No majority for a change, so nothing changed for Fox."
+  }
+ ]
+}

@@ -189,3 +189,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-11-30T16:22:23Z,options_aggr,SELL_TO_CLOSE,option,RKT 2026-12-04 14.5C,2,0.569272,1.98,113.85,-16.21,3.9,runner back to breakeven: closed,meeting,yes
 2026-11-30T16:37:51Z,options_aggr,BUY_TO_OPEN,option,RKT 2026-12-11 15C,4,0.756665,3.96,302.67,,10.8,"[Momentum call] RKT ripping: +14.2% in 5 days on 0.5x volume. Buy the 2026-12-11 $15 call at $0.50 (stock $14.68). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.7 for a risk-off market.",meeting,yes
 2026-11-30T16:52:48Z,day,SELL,stock,AFYA,52,17.364636,1.81,902.96,25.35,29.2,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
+2026-11-30T17:43:45Z,day,SELL,stock,AFYA,53,17.611049,1.87,933.39,38.88,30.0,target hit,autopilot,yes

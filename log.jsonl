@@ -687,3 +687,5 @@
 {"ts": "2026-11-30T15:01:18Z", "event": "open", "trader": "day", "symbol": "DAVA", "kind": "stock", "qty": 95, "price": 2.45, "at": "2026-11-30T15:00:00"}
 {"ts": "2026-11-30T15:01:18Z", "event": "open", "trader": "day", "symbol": "QTRX", "kind": "stock", "qty": 24, "price": 3.3394840398390784, "at": "2026-11-30T14:57:00"}
 {"ts": "2026-11-30T15:01:18Z", "event": "open", "trader": "day", "symbol": "SEER", "kind": "stock", "qty": 366, "price": 2.73, "at": "2026-11-30T14:57:00"}
+{"ts": "2026-11-30T15:06:37Z", "event": "open", "trader": "swing", "symbol": "IWM", "kind": "stock", "qty": 1, "price": 391.182525275246, "at": "2026-11-30T14:55:00"}
+{"ts": "2026-11-30T15:06:37Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy this week until a sale is named"}

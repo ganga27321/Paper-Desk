@@ -192,3 +192,5 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-11-30T17:43:45Z,day,SELL,stock,AFYA,53,17.611049,1.87,933.39,38.88,30.0,target hit,autopilot,yes
 2026-11-30T18:23:43Z,swing,BUY,stock,KLAC,1,210.295893,0.11,210.3,,7.3,"[Tabled at the meeting] Tabled at the meeting: KLAC at C$201.09, -0.4% in 5 days, RSI 45, volume 0.6x. Stop 2.61 ATR, half off at 1R, target 3 ATR, out after 13 trading days if neither. 10-yr yield +0.04 pts in 5 days Sized x0.9 for a neutral market.",meeting,yes
 2026-11-30T19:24:27Z,day,SELL,stock,SEER,366,2.6,1.9,951.6,-49.48,30.8,stop hit,autopilot,yes
+2026-11-30T20:55:47Z,day,SELL,stock,DAVA,95,2.62844,0.5,249.7,16.45,8.0,flat by 15:50 (day trade closed before the bell),autopilot,yes
+2026-11-30T20:55:47Z,day,SELL,stock,QTRX,24,3.214125,0.15,77.14,-3.16,2.5,flat by 15:50 (day trade closed before the bell),autopilot,yes

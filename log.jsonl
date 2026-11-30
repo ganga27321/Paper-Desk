@@ -699,3 +699,5 @@
 {"ts": "2026-11-30T18:23:43Z", "event": "open", "trader": "swing", "symbol": "KLAC", "kind": "stock", "qty": 1, "price": 210.29589297229722, "at": "2026-11-30T18:10:00"}
 {"ts": "2026-11-30T19:09:15Z", "event": "plan_activated", "trader": "options_safe", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:00"}, "note": "No put by 2 PM: the cash stays parked"}
 {"ts": "2026-11-30T19:24:27Z", "event": "close", "trader": "day", "symbol": "SEER", "kind": "stock", "price": 2.6, "pnl": -49.48, "why": "stop hit"}
+{"ts": "2026-11-30T20:55:47Z", "event": "close", "trader": "day", "symbol": "DAVA", "kind": "stock", "price": 2.6284401512122173, "pnl": 16.45, "why": "flat by 15:50 (day trade closed before the bell)"}
+{"ts": "2026-11-30T20:55:47Z", "event": "close", "trader": "day", "symbol": "QTRX", "kind": "stock", "price": 3.2141251266002655, "pnl": -3.16, "why": "flat by 15:50 (day trade closed before the bell)"}

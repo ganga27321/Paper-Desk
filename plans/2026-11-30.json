@@ -479,5 +479,14 @@
     "News and meme bucket buys after a 3-day run of 8-20% need their stops checked the next day."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:31",
+  "vega": "QQQ 656.87 at the bell; my 659C is +46% (bid 8.81 / ask 9.01) with 7 days left, and the +100% target and -50% stop stay. The RKT 14.5C runner (RKT 15.06) is +60% on the last print with 4 days left; the 2-day exit rule closes it by Wednesday if nothing else does. Two positions is my max: no new option today.",
+  "theo": "VIX 23.71 is under my 27 line, but nothing tabled under US$20 sits above its 200-day with a fresh put to sell, and RKT's put was closed last week. The cash stays parked in CASH.TO.",
+  "changes": [
+   "Vega: no change (two positions held, max reached).",
+   "Theo: no change."
+  ]
  }
 }

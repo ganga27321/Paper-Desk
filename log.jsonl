@@ -666,3 +666,4 @@
 {"ts": "2026-11-30T05:58:08Z", "event": "skip", "trader": "crypto", "symbol": "alts", "reason": "ETH/BTC below its 20-day: no new growth, news or meme coins"}
 {"ts": "2026-11-30T05:58:08Z", "event": "order", "trader": "crypto", "symbol": "BTC-USD", "kind": "crypto", "qty": 0.00010701, "type": "market", "price": null, "why": "[Extreme-fear buy] Crypto Fear & Greed at 19 (extreme fear): add 5% to BTC. ETH/BTC below its 20-day: alt season off.", "source": "autopilot"}
 {"ts": "2026-11-30T05:58:08Z", "event": "rejected", "trader": "crypto", "symbol": "ETH-USD", "reason": "not enough buying power", "why": "[Extreme-fear buy] Crypto Fear & Greed at 19 (extreme fear): add 5% to ETH. ETH/BTC below its 20-day: alt season off."}
+{"ts": "2026-11-30T07:58:34Z", "event": "open", "trader": "crypto", "symbol": "BTC-USD", "kind": "crypto", "qty": 0.00010701, "price": 85643.6184196081, "at": "2026-11-30T06:00:00"}

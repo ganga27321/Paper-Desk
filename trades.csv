@@ -199,3 +199,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-01T14:51:38Z,day,BUY,stock,GEMI,271,2.27,1.23,615.17,,19.8,"[Squeeze ORB] GEMI gapped +9% on 3x normal volume and is above VWAP (C$2.17); buy a break above the 15-min high C$2.26, stop under the range low C$2.08, half off at 1R, target 1.5157R. Float 47M, short interest 26%: squeeze candidate.",autopilot,yes
 2026-12-01T15:21:38Z,futures,COVER,future,MCL,3,123.331295,7.5,36999.39,-1007.27,729.5,stop hit,autopilot,no (sandbox)
 2026-12-01T15:21:39Z,options_safe,SELL,stock,CASH.TO,49,50.005001,1.23,2450.25,-5.88,81.9,Selling the CASH.TO cash parking to secure a put on SNAP,autopilot,yes
+2026-12-01T16:07:37Z,options_aggr,SELL_TO_CLOSE,option,QQQ 2026-12-07 659C,1,17.714366,0.99,1771.44,899.69,57.9,take profit (+104%),meeting,yes

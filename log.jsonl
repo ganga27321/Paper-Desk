@@ -705,3 +705,4 @@
 {"ts": "2026-12-01T06:47:53Z", "event": "skip", "trader": "futures", "symbol": "MNQ", "reason": "margin $3,206 per contract is more than free equity"}
 {"ts": "2026-12-01T06:47:53Z", "event": "rejected", "trader": "futures", "symbol": "MGC", "reason": "cooldown: stopped out of MGC within 3 days", "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 1 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.44% on its 20-day trend) agrees. Notional C$48,858 on C$6,155 equity. Sized x0.8 for a risk-off market."}
 {"ts": "2026-12-01T09:52:05Z", "event": "skip", "trader": "crypto", "symbol": "alts", "reason": "ETH/BTC below its 20-day: no new growth, news or meme coins"}
+{"ts": "2026-12-01T14:10:28Z", "event": "halt", "trader": "futures", "reason": "day loss -9.8% hit the 5% limit"}

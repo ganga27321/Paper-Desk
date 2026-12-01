@@ -458,5 +458,14 @@
     "One extreme-fear add every 7 days: a slow slide is many fear days."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:31",
+  "vega": "QQQ 661.49 at the bell; the 659C is +73% (bid 9.86 / ask 11.23) with 6 days left, and the engine's +100% target sits close. The RKT Dec 11 15C is -13% with RKT at 14.50 and no live bid/ask yet; the -50% stop stays. Two positions is my max: no new option.",
+  "theo": "VIX 21.1 keeps premiums thin and nothing under US$20 on the table sits above its 200-day: no put, the cash stays in CASH.TO.",
+  "changes": [
+   "Vega: no change (two positions held, max reached).",
+   "Theo: no change."
+  ]
  }
 }

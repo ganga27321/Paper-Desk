@@ -701,3 +701,6 @@
 {"ts": "2026-11-30T19:24:27Z", "event": "close", "trader": "day", "symbol": "SEER", "kind": "stock", "price": 2.6, "pnl": -49.48, "why": "stop hit"}
 {"ts": "2026-11-30T20:55:47Z", "event": "close", "trader": "day", "symbol": "DAVA", "kind": "stock", "price": 2.6284401512122173, "pnl": 16.45, "why": "flat by 15:50 (day trade closed before the bell)"}
 {"ts": "2026-11-30T20:55:47Z", "event": "close", "trader": "day", "symbol": "QTRX", "kind": "stock", "price": 3.2141251266002655, "pnl": -3.16, "why": "flat by 15:50 (day trade closed before the bell)"}
+{"ts": "2026-12-01T06:47:53Z", "event": "skip", "trader": "futures", "symbol": "SIL", "reason": "margin $2,571 per contract is more than free equity"}
+{"ts": "2026-12-01T06:47:53Z", "event": "skip", "trader": "futures", "symbol": "MNQ", "reason": "margin $3,206 per contract is more than free equity"}
+{"ts": "2026-12-01T06:47:53Z", "event": "rejected", "trader": "futures", "symbol": "MGC", "reason": "cooldown: stopped out of MGC within 3 days", "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 1 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.44% on its 20-day trend) agrees. Notional C$48,858 on C$6,155 equity. Sized x0.8 for a risk-off market."}

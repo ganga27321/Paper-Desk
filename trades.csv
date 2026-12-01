@@ -200,3 +200,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-01T15:21:38Z,futures,COVER,future,MCL,3,123.331295,7.5,36999.39,-1007.27,729.5,stop hit,autopilot,no (sandbox)
 2026-12-01T15:21:39Z,options_safe,SELL,stock,CASH.TO,49,50.005001,1.23,2450.25,-5.88,81.9,Selling the CASH.TO cash parking to secure a put on SNAP,autopilot,yes
 2026-12-01T16:07:37Z,options_aggr,SELL_TO_CLOSE,option,QQQ 2026-12-07 659C,1,17.714366,0.99,1771.44,899.69,57.9,take profit (+104%),meeting,yes
+2026-12-01T16:22:43Z,options_aggr,BUY_TO_OPEN,option,MKC 2026-12-18 50C,3,1.35394,2.97,406.18,,12.8,"[Momentum call] MKC ripping: +1.6% in 5 days on 6.8x volume. Buy the 2026-12-18 $50 call at $0.95 (stock $48.54). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.9 for a neutral market.",autopilot,yes

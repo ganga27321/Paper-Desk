@@ -5,7 +5,77 @@
  "day": {
   "cash": 3105.878507656334,
   "positions": [],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o111",
+    "kind": "stock",
+    "symbol": "ABTC",
+    "qty": 108,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 7.82,
+    "stop": 6.74,
+    "target": 9.46,
+    "why": "[Squeeze ORB] ABTC gapped +20% on 31x normal volume and is above VWAP (C$7.33); buy a break above the 15-min high C$7.81, stop under the range low C$6.74, half off at 1R, target 1.5157R. Float 26M, short interest 15%: squeeze candidate.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-01T14:46:18",
+    "valid_until": "2026-12-01T20:46:18",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 844.5600000000001
+   },
+   {
+    "id": "o112",
+    "kind": "stock",
+    "symbol": "BKKT",
+    "qty": 470,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 3.5,
+    "stop": 3.25,
+    "target": 3.88,
+    "why": "[Squeeze ORB] BKKT gapped +9% on 8x normal volume and is above VWAP (C$3.39); buy a break above the 15-min high C$3.49, stop under the range low C$3.25, half off at 1R, target 1.5157R. Float 36M, short interest 37%: squeeze candidate.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-01T14:46:18",
+    "valid_until": "2026-12-01T20:46:18",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 1645.0
+   },
+   {
+    "id": "o113",
+    "kind": "stock",
+    "symbol": "GEMI",
+    "qty": 271,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 2.27,
+    "stop": 2.08,
+    "target": 2.56,
+    "why": "[Squeeze ORB] GEMI gapped +9% on 3x normal volume and is above VWAP (C$2.17); buy a break above the 15-min high C$2.26, stop under the range low C$2.08, half off at 1R, target 1.5157R. Float 47M, short interest 26%: squeeze candidate.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-01T14:46:18",
+    "valid_until": "2026-12-01T20:46:18",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 615.17
+   }
+  ],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -79,7 +149,7 @@
    "trades": 4
   },
   "realized": 179.6204106036044,
-  "seq": 110,
+  "seq": 117,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 3105.878507656334,

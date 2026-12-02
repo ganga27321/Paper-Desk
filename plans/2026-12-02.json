@@ -464,5 +464,14 @@
     "One extreme-fear add every 7 days."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:31",
+  "vega": "RKT 15.88 at the bell: the Dec 11 15C is +30% on the last print (no live bid/ask yet), 9 days left. MKC 49.41: the Dec 18 50C is -16%, 16 days left, the -50% stop stays. Two positions is my max: no new option.",
+  "theo": "All cash (C$2,992), VIX 19.3. Premiums are thin and nothing tabled under US$20 sits above its 200-day: no put; the cash goes back to CASH.TO by the plan.",
+  "changes": [
+   "Vega: no change (two positions, max reached).",
+   "Theo: no change."
+  ]
  }
 }

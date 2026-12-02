@@ -730,3 +730,8 @@
 {"ts": "2026-12-01T20:56:12Z", "event": "close", "trader": "day", "symbol": "ABTC", "kind": "stock", "price": 8.264356701761244, "pnl": 44.2, "why": "flat by 15:50 (day trade closed before the bell)"}
 {"ts": "2026-12-01T20:56:12Z", "event": "close", "trader": "day", "symbol": "BKKT", "kind": "stock", "price": 3.482734189644816, "pnl": -11.39, "why": "flat by 15:50 (day trade closed before the bell)"}
 {"ts": "2026-12-01T20:56:12Z", "event": "close", "trader": "day", "symbol": "GEMI", "kind": "stock", "price": 2.262349874586107, "pnl": -3.3, "why": "flat by 15:50 (day trade closed before the bell)"}
+{"ts": "2026-12-02T05:37:20Z", "event": "skip", "trader": "futures", "symbol": "SIL", "reason": "margin $2,570 per contract is more than free equity"}
+{"ts": "2026-12-02T05:37:20Z", "event": "skip", "trader": "futures", "symbol": "MCL", "reason": "margin $507 per contract is more than free equity"}
+{"ts": "2026-12-02T05:37:20Z", "event": "skip", "trader": "futures", "symbol": "MNQ", "reason": "margin $3,206 per contract is more than free equity"}
+{"ts": "2026-12-02T05:37:20Z", "event": "rejected", "trader": "futures", "symbol": "MGC", "reason": "cooldown: stopped out of MGC within 3 days", "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.50% on its 20-day trend) agrees. Notional C$97,694 on C$5,090 equity."}
+{"ts": "2026-12-02T05:37:20Z", "event": "skip", "trader": "crypto", "symbol": "alts", "reason": "ETH/BTC below its 20-day: no new growth, news or meme coins"}

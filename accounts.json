@@ -5,7 +5,54 @@
  "day": {
   "cash": 3129.1781918615934,
   "positions": [],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o118",
+    "kind": "stock",
+    "symbol": "SIGA",
+    "qty": 559,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 4.24,
+    "stop": 4.06,
+    "target": 4.51,
+    "why": "[Squeeze ORB] SIGA gapped +11% on 10x normal volume and is above VWAP (C$4.16); buy a break above the 15-min high C$4.23, stop under the range low C$4.06, half off at 1R, target 1.5157R. Float 41M, short interest 9%: squeeze candidate.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-02T14:46:06",
+    "valid_until": "2026-12-02T20:46:06",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 2370.1600000000003
+   },
+   {
+    "id": "o119",
+    "kind": "stock",
+    "symbol": "NWL",
+    "qty": 80,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 9.43,
+    "stop": 9.02,
+    "target": 10.05,
+    "why": "[ORB+VWAP] NWL gapped +10% on 9x normal volume and is above VWAP (C$9.20); buy a break above the 15-min high C$9.42, stop under the range low C$9.02, half off at 1R, target 1.5157R.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-02T14:46:06",
+    "valid_until": "2026-12-02T20:46:06",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "ORB+VWAP",
+    "scale_out_r": 1,
+    "reserve": 754.4
+   }
+  ],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -82,7 +129,7 @@
    "trades": 7
   },
   "realized": 209.1335631919235,
-  "seq": 117,
+  "seq": 119,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 3129.1781918615934,

@@ -208,7 +208,7 @@
    ]
   },
   "swing": {
-   "view": "Sam: SPY closed above its 20-day Tuesday, so my falling-market rule is off. RKT (US$15.07, pre 16.07 +6.6%) is near my US$16.62 target area with the stop at breakeven; IWM and KLAC (pre -3% on Marvell) ride their 2.6 ATR stops. Three positions out of five: room for one scan play if it shows up clean.",
+   "view": "Sam: SPY closed above its 20-day Tuesday, so my falling-market rule is off. RKT (US$15.07, pre 16.07 +6.6%) is above my target (C$22.68, about US$15.86) pre-market, so the engine should sell the rest at the open; the stop is at breakeven; IWM and KLAC (pre -3% on Marvell) ride their 2.6 ATR stops. Three positions out of five: room for one scan play if it shows up clean.",
    "playbook": [
     {
      "if": "RKT reaches its target",

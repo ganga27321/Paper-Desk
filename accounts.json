@@ -3,34 +3,8 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2882.1250460764736,
-  "positions": [
-   {
-    "id": "o119",
-    "kind": "stock",
-    "symbol": "NWL",
-    "side": "long",
-    "qty": 40,
-    "entry": 9.43,
-    "entry_ts": "2026-12-02T14:48:00",
-    "stop": 9.43,
-    "target": 10.05,
-    "flat_by": "15:50",
-    "time_stop": null,
-    "why": "[ORB+VWAP] NWL gapped +10% on 9x normal volume and is above VWAP (C$9.20); buy a break above the 15-min high C$9.42, stop under the range low C$9.02, half off at 1R, target 1.5157R.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "high": 10.002424701948541,
-    "low": 9.43,
-    "scale_out_r": 1,
-    "play": "ORB+VWAP",
-    "init_stop": 9.02,
-    "last": 10.01679502409388,
-    "scaled": true
-   }
-  ],
+  "cash": 3283.3210460764735,
+  "positions": [],
   "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
@@ -97,7 +71,7 @@
    "ABTC": "2026-12-01T20:55:00",
    "BKKT": "2026-12-01T20:55:00",
    "GEMI": "2026-12-01T20:55:00",
-   "NWL": "2026-12-02T16:06:00",
+   "NWL": "2026-12-02T16:11:00",
    "SIGA": "2026-12-02T15:15:00"
   },
   "day": {
@@ -109,11 +83,11 @@
    "key": "2026-W49",
    "trades": 9
   },
-  "realized": 345.5450475947334,
+  "realized": 369.5410475947334,
   "seq": 119,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3282.796847040229,
+  "equity_last": 3283.3210460764735,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

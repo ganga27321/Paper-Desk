@@ -750,3 +750,4 @@
 {"ts": "2026-12-02T15:16:29Z", "event": "close", "trader": "day", "symbol": "SIGA", "kind": "stock", "price": 4.51, "pnl": 69.19, "why": "target hit"}
 {"ts": "2026-12-02T15:21:39Z", "event": "open", "trader": "options_safe", "symbol": "RKT 2026-12-31 13.5P", "kind": "option", "qty": 1, "price": 0.1421779990196228, "at": "2026-12-02T15:21:39"}
 {"ts": "2026-12-02T15:46:52Z", "event": "close", "trader": "day", "symbol": "NWL", "kind": "stock", "price": 9.84, "pnl": 15.61, "why": "took half at 1R; rest rides with the stop at breakeven"}
+{"ts": "2026-12-02T16:12:24Z", "event": "close", "trader": "day", "symbol": "NWL", "kind": "stock", "price": 10.05, "pnl": 24.0, "why": "target hit"}

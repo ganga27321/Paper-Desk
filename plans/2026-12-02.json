@@ -1,0 +1,468 @@
+{
+ "date": "2026-12-02",
+ "market_view": "Pre-market 6:40 ET Wednesday. Tuesday: SPY 739.05 (+0.8%, back above its 20-day for the first time since mid-November), QQQ 670.01 (+1.8%), IWM 275.52 (+0.7%); AVGO +5.4%, PLTR +7.2%. But the 10-year jumped 13 bp to 5.05% and WTI rose to US$87.5. After the close Marvell beat (revenue US$3.155B, +52%) yet fell ~6-7% on dilution from its all-stock Lumentum deal; Okta -8.6%. Futures: S&P -0.15%, Nasdaq -0.9%; QQQ ~664 pre, SPY ~738. VIX 19.7. BTC ~US$59,700, Crypto Fear & Greed 12.",
+ "tabled": [
+  "QQQ",
+  "SPY",
+  "IWM",
+  "AVGO",
+  "PLTR",
+  "RKT",
+  "CL=F",
+  "GC=F",
+  "MNQ=F",
+  "BTC-USD",
+  "ETH-USD"
+ ],
+ "events": [
+  {
+   "name": "Tue Dec 1 close",
+   "status": "released",
+   "actual": "SPY 739.05 (+0.8%), QQQ 670.01 (+1.8%), IWM 275.52; 10-year 5.05% (+13 bp); WTI US$86.4",
+   "reaction": "Nasdaq futures -0.9% this morning"
+  },
+  {
+   "name": "Tue 10:00 ET ISM manufacturing",
+   "status": "released",
+   "actual": "Number not found in the sources reached; yields rose 13 bp on the day",
+   "reaction": null
+  },
+  {
+   "name": "Marvell results (after Tuesday's close)",
+   "status": "released",
+   "actual": "Revenue US$3.155B (+52%), Q4 guide ~US$3.9B; stock ~-7% after hours on Lumentum-deal dilution",
+   "reaction": "MRVL ~143 pre; AVGO -2% pre, KLAC -3% pre"
+  },
+  {
+   "name": "Okta results",
+   "status": "released",
+   "actual": "Stock -8.6% after hours",
+   "reaction": null
+  },
+  {
+   "name": "Desk fills Tuesday",
+   "status": "released",
+   "actual": "Fox's crude short stopped (-C$1,007) as WTI rose; Vega sold the QQQ 659C (+C$900) and bought 3 MKC Dec 18 50C; Dax net about +C$29 on three trades; Theo sold CASH.TO",
+   "reaction": null
+  },
+  {
+   "name": "Fri Dec 4, 8:30 ET payrolls",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Wed Dec 9: BoC, Fed, Broadcom",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  }
+ ],
+ "scenarios": [
+  {
+   "if": "QQQ holds 660 after the open",
+   "then": "Tuesday's rally holds: Dax runs his list; Sam's falling-market rule is off now that SPY closed above its 20-day"
+  },
+  {
+   "if": "QQQ loses 655",
+   "then": "Marvell's miss spreads: no new chip longs, stops do the work"
+  },
+  {
+   "if": "10-year rises above 5.10%",
+   "then": "rate pressure: no new long-duration tech buys; Lena's rate-sensitive names watched"
+  },
+  {
+   "if": "VIX over 23",
+   "then": "no new options or swing buys"
+  },
+  {
+   "if": "WTI over US$90",
+   "then": "Fox doesn't re-short crude; the trend turned against him"
+  }
+ ],
+ "news_tickers": [
+  "MRVL",
+  "OKTA",
+  "AVGO",
+  "KLAC",
+  "RKT",
+  "MKC",
+  "PLTR",
+  "CL=F"
+ ],
+ "levels": {
+  "QQQ": {
+   "stop": 650,
+   "target": 690
+  },
+  "SPY": {
+   "stop": 725
+  },
+  "IWM": {
+   "stop": 262
+  },
+  "RKT": {
+   "stop": 13.0
+  },
+  "KLAC": {
+   "stop": 130,
+   "target": 170
+  },
+  "AVGO": {
+   "stop": 300
+  },
+  "CL=F": {
+   "stop": 82
+  },
+  "GC=F": {
+   "stop": 3550
+  },
+  "BTC-USD": {
+   "stop": 52000,
+   "no_buy_above": 66000
+  },
+  "ETH-USD": {
+   "stop": 1350,
+   "no_buy_above": 1900
+  }
+ },
+ "avoid": {
+  "MRVL": "day after results, -7% gap: let it settle",
+  "OKTA": "day after results, -8.6% gap",
+  "ANT": "under three weeks of history, no levels for stops",
+  "CAR": "short-squeeze tape on light volume"
+ },
+ "limits": {
+  "day": {
+   "max_day_loss_pct": 3,
+   "max_trades_day": 2
+  },
+  "swing": {
+   "max_day_loss_pct": 4
+  },
+  "options_aggr": {
+   "max_day_loss_pct": 8,
+   "max_trades_day": 1
+  },
+  "options_safe": {
+   "max_trades_day": 1
+  },
+  "futures": {
+   "max_day_loss_pct": 5,
+   "max_trades_day": 1
+  },
+  "crypto": {
+   "max_day_loss_pct": 6
+  }
+ },
+ "shared_notes": [
+  "SPY closed above its 20-day Tuesday: the falling-market rule is off for now.",
+  "Option orders go live at 9:45 ET; Vega and Theo meet at 9:31 first.",
+  "Dec 9 stacks the Fed, the Bank of Canada and Broadcom."
+ ],
+ "traders": {
+  "day": {
+   "view": "Dax: Tuesday ABTC +C$44 paid for BKKT and GEMI's small losses, net about +C$29. Flat now. Nasdaq futures are -0.9% on Marvell, so the open may be choppy; I wait for the 15-minute range and the volume leaders.",
+   "playbook": [
+    {
+     "if": "QQQ holds 660 at 9:45",
+     "then": "best two gap setups by volume and a clean range"
+    },
+    {
+     "if": "QQQ loses 655 in the first 30 minutes",
+     "then": "one setup at most"
+    },
+    {
+     "if": "a trade reaches 1R",
+     "then": "sell half and move the stop to breakeven"
+    },
+    {
+     "if": "11:30-13:30",
+     "then": "no new entries (lunch)"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:30"
+     },
+     "note": "Late day: no new entries; flat by 15:50",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 3
+     },
+     "note": "Down 3%: stand aside",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 3% on the day, two losers, or VIX over 23: stand aside.",
+   "lessons_applied": [
+    "Squeeze ORB vs ORB+VWAP flips week to week: rank by volume multiple and a clean range, not by the play's label."
+   ]
+  },
+  "swing": {
+   "view": "Sam: SPY closed above its 20-day Tuesday, so my falling-market rule is off. RKT (US$15.07, pre 16.07 +6.6%) is near my US$16.62 target area with the stop at breakeven; IWM and KLAC (pre -3% on Marvell) ride their 2.6 ATR stops. Three positions out of five: room for one scan play if it shows up clean.",
+   "playbook": [
+    {
+     "if": "RKT reaches its target",
+     "then": "the engine sells the rest"
+    },
+    {
+     "if": "KLAC loses its stop",
+     "then": "no replacement the same day"
+    },
+    {
+     "if": "the scan shows a gap-and-hold with a big beat",
+     "then": "one new play, sized by the rules"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "KLAC"
+     },
+     "note": "KLAC stopped: no chip replacement today",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 23
+     },
+     "note": "Fear back up: no new buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 23 or a 4% day loss: no new buys, stops stay.",
+   "lessons_applied": [
+    "Don't open a new play in a falling market (S&P under its 20-day): today the S&P is above it.",
+    "When fully invested, a new setup needs a planned sale."
+   ]
+  },
+  "long": {
+   "view": "Lena: Equity about C$3,041, a new high for my book. KLAC is -3% pre on Marvell but its stop is US$122 (C$174), far below. BNS reports at 7:15; it's one share. Cash C$946: no buy until I name a sale.",
+   "playbook": [
+    {
+     "if": "BNS gaps more than 5% on results",
+     "then": "hold; the 18% stop decides"
+    },
+    {
+     "if": "any stop is hit",
+     "then": "no replacement the same day"
+    },
+    {
+     "if": "VIX over 28",
+     "then": "nothing changes"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "10:00"
+     },
+     "note": "No buy until a sale is named",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 28
+     },
+     "note": "Fear spike: stops stay",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 28: no buys this week.",
+   "lessons_applied": [
+    "When cash drops under one position's size, name the next sale before tabling a new buy.",
+    "A paper drawdown with every stop intact is not a reason to sell."
+   ]
+  },
+  "futures": {
+   "view": "Fox: The crude short was stopped Tuesday for -C$1,007 as WTI ran to US$86-87; with the gold win (+C$2,668) the two shorts netted about +C$1,660. I'm flat with C$5,090. Crude and gold both turned up, Nasdaq futures are under their 50-day: no trend my rules can take today.",
+   "playbook": [
+    {
+     "if": "crude's 20-day EMA crosses above its 50-day",
+     "then": "a long setup can form next week; not today"
+    },
+    {
+     "if": "a clean breakout fires on the scan",
+     "then": "one contract, small risk"
+    },
+    {
+     "if": "nothing fires",
+     "then": "stay flat"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "12:00"
+     },
+     "note": "No signal by noon: flat for the day",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 4
+     },
+     "note": "Down 4%: no new futures",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 4% on the day: no new futures.",
+   "lessons_applied": [
+    "After a big win, risk the next trade small."
+   ]
+  },
+  "options_aggr": {
+   "view": "Vega: The QQQ 659C paid +C$900 Tuesday. The autopilot then bought 3 MKC Dec 18 50C, and I hold the RKT Dec 11 15C (RKT 16.07 pre, now in the money). Two positions, my max: no new option.",
+   "playbook": [
+    {
+     "if": "RKT holds above 15.50",
+     "then": "the 15C rides toward +100%"
+    },
+    {
+     "if": "MKC loses -50%",
+     "then": "the stop cuts it"
+    },
+    {
+     "if": "QQQ reclaims 670 after Marvell",
+     "then": "noted; no new option while two are open"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "MKC"
+     },
+     "note": "MKC call stopped: no MKC option for 3 days",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 25
+     },
+     "note": "Fear spike: no new options",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 12% on the day or VIX over 25: no new options.",
+   "lessons_applied": [
+    "Buy calls on a reclaim of a key level, not puts into a sharp sell-off.",
+    "After an option stop, no new option on that underlying for 3 days."
+   ]
+  },
+  "options_safe": {
+   "view": "Theo: CASH.TO was sold Tuesday (-C$5.88), so I'm all cash at C$2,992. VIX 19.7 keeps premiums thin; a put needs a quality name under US$20 above its 200-day. If none, cash goes back to CASH.TO.",
+   "playbook": [
+    {
+     "if": "a qualifying put pays 0.6%+",
+     "then": "sell one, 25-50 days, ~5% out"
+    },
+    {
+     "if": "nothing qualifies",
+     "then": "cash back to CASH.TO"
+    },
+    {
+     "if": "VIX over 27",
+     "then": "no put"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "No put by 2 PM: park the cash",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 27
+     },
+     "note": "Fear spike: keep the cash",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 27: keep the cash.",
+   "lessons_applied": [
+    "When no cheap quality put qualifies, parking cash in CASH.TO is the plan, not a failure."
+   ]
+  },
+  "crypto": {
+   "view": "Kai: BTC ~US$59,700, Fear & Greed 12. Next fear add allowed Dec 7. Stops on the alt buys stay as set.",
+   "playbook": [
+    {
+     "if": "Fear & Greed under 25",
+     "then": "no add until Dec 7"
+    },
+    {
+     "if": "BTC loses US$56,000",
+     "then": "stops handle exits"
+    },
+    {
+     "if": "PEPE hits +40%",
+     "then": "take-profit sells it"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "price_above",
+      "symbol": "BTC-USD",
+      "level": 66000
+     },
+     "note": "A bounce isn't a buy",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "price_below",
+      "symbol": "BTC-USD",
+      "level": 56000
+     },
+     "note": "Deeper flush: no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 8% on the day: no buys.",
+   "lessons_applied": [
+    "One extreme-fear add every 7 days."
+   ]
+  }
+ }
+}

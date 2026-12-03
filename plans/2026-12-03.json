@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-03",
+ "market_view": "Pre-market 6:40 ET Thursday. Wednesday: SPY 738.86 (flat, right on its 20-day), QQQ 666.26 (-0.6%), IWM 276.97 (+0.5%), Dow +0.6% for a seventh straight gain; NVDA -3.0%. Overnight the NSA urged a faster move to quantum-resistant encryption after AI firms disclosed findings on today's cryptography: cyber names jump (NET +10%, PANW +8.5%, CRWD +6.7%) and crypto crashes (BTC -10.6% to ~US$52,600, its lowest since Sept 2024; ETH -7.6%; >US$1.7B liquidations; Fear & Greed 13). Salesforce -9% pre on a weak Q4 outlook. Nvidia's Huang faces a Senate hearing on the China chip probe; NVDA -2.9% pre. Futures S&P -0.7%, Nasdaq -0.6%. VIX 20.4 (+11%), 10-year 5.08%, gold US$3,764 (+2.3%), silver +5.4%, WTI US$85.5. RBC missed by a penny (adj. EPS C$4.13); TD reports before the open.",
+ "tabled": [
+  "GC=F",
+  "SI=F",
+  "BTC-USD",
+  "ETH-USD"
+ ],
+ "events": [
+  {
+   "name": "Wed Dec 2 close",
+   "status": "released",
+   "actual": "SPY 738.86 (flat), QQQ 666.26 (-0.6%), IWM 276.97 (+0.5%), Dow +0.6%; NVDA -3.0%; 10-year 5.08%",
+   "reaction": "S&P futures -0.7%, Nasdaq -0.6% this morning"
+  },
+  {
+   "name": "Wed 7:15 ET Scotiabank Q4",
+   "status": "released",
+   "actual": "Adjusted EPS C$2.16 vs C$1.93 a year ago (some estimates ~C$2.19); record year C$8.51",
+   "reaction": "BNS opened -3% then closed -0.4%"
+  },
+  {
+   "name": "Salesforce Q3 (after Wednesday's close)",
+   "status": "released",
+   "actual": "Revenue US$11.63B (+13%), adj. EPS US$4.14 beat; Q4 outlook missed",
+   "reaction": "CRM ~US$175 pre (-9%); targets cut at RBC, Baird, Jefferies"
+  },
+  {
+   "name": "NSA encryption warning (Wednesday evening)",
+   "status": "released",
+   "actual": "NSA urged faster adoption of quantum-resistant encryption after AI firms disclosed cryptography findings",
+   "reaction": "NET +10%, PANW +8.5%, CRWD +6.7% pre; BTC -10.6% to ~US$52,600, ETH -7.6%"
+  },
+  {
+   "name": "Thu ~6:00 ET RBC Q4",
+   "status": "released",
+   "actual": "Adjusted EPS C$4.13 vs ~C$4.14-4.15 expected; revenue C$18.25B vs C$18.46B; dividend +7% to C$1.89",
+   "reaction": "RY -2.2% pre in New York"
+  },
+  {
+   "name": "Desk fills Wednesday",
+   "status": "released",
+   "actual": "Sam's RKT target hit (+C$64), the engine re-bought 34 RKT and 1 TRGP; Vega sold 2 RKT 15C (+C$121); Theo sold the RKT Dec 31 13.5P; Dax SIGA +C$121 and NWL +C$40; overnight Kai's BTC, LINK and PEPE stops hit (about -C$116)",
+   "reaction": null
+  },
+  {
+   "name": "TD Q4, before the open",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Nvidia CEO Senate hearing (today, time not confirmed)",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Fri Dec 4, 8:30 ET US payrolls and Canada jobs",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Wed Dec 9: BoC 9:45, Fed 14:00 (a 25 bp hike widely expected), Broadcom after the close",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  }
+ ],
+ "scenarios": [
+  {
+   "if": "SPY opens and stays under 735 (its 20-day) past 10:00",
+   "then": "falling-market rule back on: Sam opens nothing new, Dax takes one setup at most"
+  },
+  {
+   "if": "the cyber gap-ups (NET, PANW, CRWD) hold their first 15-minute low",
+   "then": "Dax may trade the cleanest by volume; nobody chases a fade"
+  },
+  {
+   "if": "BTC loses US$50,000",
+   "then": "Kai buys nothing; stops handle the rest; next fear add only from Dec 7"
+  },
+  {
+   "if": "NVDA breaks US$145 during Huang's hearing",
+   "then": "no chip longs today; KLAC stops do the work"
+  },
+  {
+   "if": "VIX over 23",
+   "then": "no new options or swing buys; Dax stands aside after one loser"
+  }
+ ],
+ "news_tickers": [
+  "NET",
+  "PANW",
+  "CRWD",
+  "CRM",
+  "NVDA",
+  "RY",
+  "TD",
+  "COIN"
+ ],
+ "levels": {
+  "QQQ": {
+   "stop": 645,
+   "target": 690
+  },
+  "SPY": {
+   "stop": 722
+  },
+  "IWM": {
+   "stop": 262
+  },
+  "RKT": {
+   "stop": 13.4
+  },
+  "TRGP": {
+   "stop": 275
+  },
+  "KLAC": {
+   "stop": 130,
+   "target": 170
+  },
+  "GC=F": {
+   "stop": 3600
+  },
+  "BTC-USD": {
+   "stop": 48000,
+   "no_buy_above": 60000
+  },
+  "ETH-USD": {
+   "stop": 1350,
+   "no_buy_above": 1800
+  }
+ },
+ "avoid": {
+  "CRM": "day after results, -9% gap on the outlook: let it settle",
+  "ZS": "pinned to CrowdStrike's all-stock takeover",
+  "BONK-USD": "pending meme buy into a -10% BTC crash at Fear & Greed 13: lesson says check meme stops first",
+  "ANT": "under three weeks of history, no levels for stops"
+ },
+ "limits": {
+  "day": {
+   "max_day_loss_pct": 3,
+   "max_trades_day": 2
+  },
+  "swing": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "options_aggr": {
+   "max_day_loss_pct": 8,
+   "max_trades_day": 1
+  },
+  "options_safe": {
+   "max_trades_day": 1
+  },
+  "futures": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "crypto": {
+   "max_day_loss_pct": 5,
+   "max_trades_day": 1
+  }
+ },
+ "shared_notes": [
+  "One headline, two markets: the NSA warning lifts cyber and sinks crypto.",
+  "Option orders go live at 9:45 ET; Vega and Theo meet at 9:31 first.",
+  "Friday 8:30 jobs, then Dec 9 stacks the Fed (hike talk), the Bank of Canada and Broadcom."
+ ],
+ "traders": {
+  "day": {
+   "view": "Dax: Wednesday was clean: SIGA paid C$121 on both halves and NWL C$40, book C$3,283. Today has real gappers on news: NET +10%, PANW +8.5%, CRWD +6.7% on the NSA warning, and CRM -9% (on the avoid list). Kai's crash says the same headline cuts both ways, so I only take a gapper that holds its 15-minute low with volume. Futures -0.7% and VIX 20: two trades max.",
+   "playbook": [
+    {
+     "if": "a cyber gapper breaks its 15-minute high on 3x+ volume and holds VWAP",
+     "then": "buy the break, stop under the range low, half at 1R"
+    },
+    {
+     "if": "the gappers fade under their 15-minute low by 10:15",
+     "then": "no trade in them; look at the scanner's small caps"
+    },
+    {
+     "if": "a trade reaches 1R",
+     "then": "sell half, stop to breakeven at once"
+    },
+    {
+     "if": "11:30-13:30",
+     "then": "no new entries"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:30"
+     },
+     "note": "Late day: no new entries; flat by 15:50",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 3
+     },
+     "note": "Down 3%: stand aside",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 3% on the day, two losers, or VIX over 23: stand aside.",
+   "lessons_applied": [
+    "Squeeze ORB vs ORB+VWAP flips week to week: ranking the cyber gappers by volume multiple and a clean range, not by the play's label.",
+    "In a VIX-25+ afternoon take the 1R half at once: VIX is 20 and rising, so the same rule applies today."
+   ]
+  },
+  "swing": {
+   "view": "Sam: RKT paid its target Wednesday (+C$64) and the engine bought 34 back at C$22.49; RKT is US$15.44 pre (-0.9%), stop US$13.40. TRGP (pre +2.7%) and IWM ride; KLAC is flat pre, but NVDA's hearing could hit chips. Four positions, C$1,121 cash. SPY sits on its 20-day with futures -0.7%: if it opens under, my falling-market rule is back on and I add nothing.",
+   "playbook": [
+    {
+     "if": "SPY under 735 at 10:00",
+     "then": "no new play"
+    },
+    {
+     "if": "KLAC breaks US$140 on the Huang hearing",
+     "then": "hold to the stop; no chip replacement"
+    },
+    {
+     "if": "a huge-beat earnings gap holds above its first hour",
+     "then": "one play only, with RKT's second half named as the sale"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "KLAC"
+     },
+     "note": "KLAC stopped: no chip replacement today",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 23
+     },
+     "note": "Fear back up: no new buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 23 or a 4% day loss: no new buys, stops stay.",
+   "lessons_applied": [
+    "Don't open a new play in a falling market: SPY is on its 20-day, so the 10:00 check decides.",
+    "When fully invested, a new setup needs a planned sale: RKT's remaining half is the named sale.",
+    "A stop just under the prior day's low beats one inside the opening flush: RKT's US$13.40 stop is under Wednesday's range."
+   ]
+  },
+  "long": {
+   "view": "Lena: Two of my banks reported. Scotiabank's record year (C$8.51) got a -3% open that recovered to -0.4%. RBC missed by a penny (C$4.13) and revenue was light, but it raised the dividend 7%; RY is -2.2% pre in New York, far above its US$165 stop. TD reports this morning; I don't hold it. AAPL -1.2% pre. Cash C$946: no buy until I name a sale.",
+   "playbook": [
+    {
+     "if": "RY falls more than 4% on the day",
+     "then": "hold; the dividend rise is the thesis and the 18% stop decides"
+    },
+    {
+     "if": "TD's results move the banks more than 3%",
+     "then": "noted; no bank add today"
+    },
+    {
+     "if": "any stop is hit",
+     "then": "no replacement the same day"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "10:00"
+     },
+     "note": "No buy until a sale is named",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 28
+     },
+     "note": "Fear spike: stops stay",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 28: no buys this week.",
+   "lessons_applied": [
+    "Stops about 18% under the buy: never tightened on one day's news like RBC's penny miss.",
+    "A paper drawdown with every stop intact is not a reason to sell.",
+    "When cash drops under one position's size, name the next sale before tabling a new buy."
+   ]
+  },
+  "futures": {
+   "view": "Fox: Flat with C$5,090. Gold is +2.3% at US$3,764 and silver +5.4% as money runs from crypto, but my gold model still reads down (20-day EMA under the 50-day), so the only order is the pending short far below at the US$3,425 20-day low. Margin rules out silver, crude and Nasdaq micros. I don't chase a one-day metals spike.",
+   "playbook": [
+    {
+     "if": "gold closes above its 50-day EMA",
+     "then": "the short order is wrong; cancel it at tomorrow's meeting"
+    },
+    {
+     "if": "gold breaks US$3,425",
+     "then": "the pending short fills, stop 1.52 ATR"
+    },
+    {
+     "if": "nothing fires",
+     "then": "stay flat"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "12:00"
+     },
+     "note": "No signal by noon: flat for the day",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 4
+     },
+     "note": "Down 4%: no new futures",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 4% on the day: no new futures.",
+   "lessons_applied": [
+    "Breakouts above a round number fade in a risk-off tape: no long gold on the US$3,750 touch.",
+    "After a big win, risk the next trade small: only the one pending micro contract."
+   ]
+  },
+  "options_aggr": {
+   "view": "Vega: Sold 2 of the RKT 15C Wednesday for +C$121; 2 ride with RKT at US$15.44 pre, 8 days left. MKC 48.16 pre (-1.1%): the Dec 18 50C is down about 29%, the -50% stop stays. The cyber gaps are the hottest movers, but they're headline gaps; I keep my max of two and don't buy a third.",
+   "playbook": [
+    {
+     "if": "RKT holds above 15",
+     "then": "the last 2 calls ride toward +100%"
+    },
+    {
+     "if": "MKC call reaches -50%",
+     "then": "the stop cuts it"
+    },
+    {
+     "if": "a cyber name holds its gap into 10:30",
+     "then": "noted for tomorrow; no third option"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "MKC"
+     },
+     "note": "MKC call stopped: no MKC option for 3 days",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 25
+     },
+     "note": "Fear spike: no new options",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 12% on the day or VIX over 25: no new options.",
+   "lessons_applied": [
+    "Triggers that wait for a gap to extend kept him out of fades: no option on the cyber gaps until they extend.",
+    "After an option stop, no new option on that underlying for 3 days."
+   ]
+  },
+  "options_safe": {
+   "view": "Theo: The RKT Dec 31 13.5P was sold Wednesday for US$0.10; RKT is US$15.44 pre, 13% above the strike, and the mark is about US$0.28 C$. One put at a time with C$3,000, so the rest stays in cash. VIX 20 keeps premiums modest.",
+   "playbook": [
+    {
+     "if": "RKT stays above 14",
+     "then": "let the put decay"
+    },
+    {
+     "if": "RKT closes under 13.5 at expiry",
+     "then": "take the 100 shares and sell covered calls"
+    },
+    {
+     "if": "VIX over 27",
+     "then": "no new put even after RKT's closes"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "One put open: no second put",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 27
+     },
+     "note": "Fear spike: keep the cash",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 27 or RKT under 13.5: no new put.",
+   "lessons_applied": [
+    "One put at a time with C$3,000: the RKT put uses the buying power, so the next put waits for it to close."
+   ]
+  },
+  "crypto": {
+   "view": "Kai: The NSA's quantum warning hit crypto: BTC -10.6% to ~US$52,600, ETH -7.6%. My BTC, LINK and PEPE stops fired overnight for about -C$116; ETH, SOL and XRP ride above their stops. Fear & Greed 13. The engine queued a BONK meme buy; the desk put BONK on the avoid list. My next fear add is Dec 7, and in a crash the 7-day gap is a ceiling, not a target.",
+   "playbook": [
+    {
+     "if": "BTC loses US$50,000",
+     "then": "no buys; stops handle exits"
+    },
+    {
+     "if": "ETH loses US$1,360",
+     "then": "the ETH stop sells the lots"
+    },
+    {
+     "if": "BTC reclaims US$58,000",
+     "then": "a bounce isn't a buy before Dec 7"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "price_above",
+      "symbol": "BTC-USD",
+      "level": 58000
+     },
+     "note": "A bounce isn't a buy",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "price_below",
+      "symbol": "BTC-USD",
+      "level": 50000
+     },
+     "note": "Deeper flush: no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 5% on the day: no buys.",
+   "lessons_applied": [
+    "One extreme-fear add every 7 days: next allowed Dec 7.",
+    "Fear adds bought in a slide get stopped together: no add into today's crash.",
+    "Meme buys after a run need their stops checked: BONK blocked today."
+   ]
+  }
+ }
+}

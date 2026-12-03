@@ -765,3 +765,5 @@
 {"ts": "2026-12-03T10:08:58Z", "event": "close", "trader": "crypto", "symbol": "LINK-USD", "kind": "crypto", "price": 12.15631868, "pnl": -61.67, "why": "stop hit"}
 {"ts": "2026-12-03T10:08:58Z", "event": "close", "trader": "crypto", "symbol": "PEPE24478-USD", "kind": "crypto", "price": 4.51e-06, "pnl": -27.55, "why": "stop hit"}
 {"ts": "2026-12-03T10:08:59Z", "event": "order", "trader": "crypto", "symbol": "BONK-USD", "kind": "crypto", "qty": 118047380.15769137, "type": "market", "price": null, "why": "[Meme bucket] Meme bucket: BONK has the hottest 3-day run (+0%). Lottery ticket: stop -34.822%, take +40.0%. Stop trails 18% under the high. ETH/BTC above its 20-day: alt season on.", "source": "autopilot"}
+{"ts": "2026-12-03T11:49:38Z", "event": "open", "trader": "crypto", "symbol": "BONK-USD", "kind": "crypto", "qty": 118047380.15769137, "price": 2.8683904580552387e-06, "at": "2026-12-03T10:10:00"}
+{"ts": "2026-12-03T11:49:38Z", "event": "halt", "trader": "crypto", "reason": "day loss -6.0% hit the 5% limit"}

@@ -219,3 +219,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-03T10:08:58Z,crypto,SELL,crypto,BTC-USD,0.00010701,74262.240887,0.05,7.95,-1.27,0.4,stop hit,autopilot,no (sandbox)
 2026-12-03T10:08:58Z,crypto,SELL,crypto,LINK-USD,36.35528108,12.156319,2.65,441.95,-61.67,19.6,stop hit,autopilot,no (sandbox)
 2026-12-03T10:08:58Z,crypto,SELL,crypto,PEPE24478-USD,43823974.80442312,5e-06,1.19,197.65,-27.55,8.7,stop hit,autopilot,no (sandbox)
+2026-12-03T11:49:38Z,crypto,BUY,crypto,BONK-USD,118047380.15769137,3e-06,2.03,338.61,,15.1,"[Meme bucket] Meme bucket: BONK has the hottest 3-day run (+0%). Lottery ticket: stop -34.822%, take +40.0%. Stop trails 18% under the high. ETH/BTC above its 20-day: alt season on.",autopilot,no (sandbox)

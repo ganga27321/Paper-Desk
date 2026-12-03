@@ -215,3 +215,7 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-02T15:46:52Z,day,SELL,stock,NWL,40,9.84,0.79,393.6,15.61,12.0,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
 2026-12-02T16:12:24Z,day,SELL,stock,NWL,40,10.05,0.8,402.0,24.0,12.2,target hit,autopilot,yes
 2026-12-02T18:24:27Z,swing,BUY,stock,TRGP,1,441.524238,0.22,441.52,,15.1,"[Rate rotation] 20-day breakout: TRGP at C$427.67, +8.4% in 5 days, RSI 58, volume 1.5x. (news feed unavailable: chart-only entry) Energy favoured while yields are rising. Stop 2.61 ATR, half off at 1R, target 3 ATR, out after 13 trading days if neither. 10-yr yield +0.17 pts in 5 days (rising: rotation applied) Sized x0.9 for a neutral market.",autopilot,yes
+2026-12-03T10:08:58Z,crypto,SELL,crypto,BTC-USD,0.00141122,74262.240887,0.63,104.8,-25.64,4.6,stop hit,autopilot,no (sandbox)
+2026-12-03T10:08:58Z,crypto,SELL,crypto,BTC-USD,0.00010701,74262.240887,0.05,7.95,-1.27,0.4,stop hit,autopilot,no (sandbox)
+2026-12-03T10:08:58Z,crypto,SELL,crypto,LINK-USD,36.35528108,12.156319,2.65,441.95,-61.67,19.6,stop hit,autopilot,no (sandbox)
+2026-12-03T10:08:58Z,crypto,SELL,crypto,PEPE24478-USD,43823974.80442312,5e-06,1.19,197.65,-27.55,8.7,stop hit,autopilot,no (sandbox)

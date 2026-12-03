@@ -480,5 +480,14 @@
     "Meme buys after a run need their stops checked: BONK blocked today."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "vega": "RKT 15.28 at the bell: the Dec 11 15C last printed 1.07 (no live bid/ask yet), about +100% on the mark with 8 days left; the take-profit rule handles the half-off. MKC 47.24: the Dec 18 50C is -30%, 15 days left, the -50% stop stays. Two positions is my max and the cyber gaps haven't extended yet: no new option.",
+  "theo": "The RKT Dec 31 13.5P (sold US$0.10) last printed 0.19 with RKT at 15.28, still 13% above the strike, 28 days left. VIX 20.1. One put at a time: buying power C$609, so no second put.",
+  "changes": [
+   "Vega: no change (two positions, max reached).",
+   "Theo: no change (one put open)."
+  ]
  }
 }

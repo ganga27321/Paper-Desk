@@ -777,3 +777,5 @@
 {"ts": "2026-12-03T14:51:41Z", "event": "open", "trader": "day", "symbol": "LICN", "kind": "stock", "qty": 363, "price": 3.08, "at": "2026-12-03T14:47:00"}
 {"ts": "2026-12-03T14:51:42Z", "event": "skip", "trader": "day", "symbol": "BKYI", "reason": "already 0.30 past the breakout level C$3.28 (more than 0.5R): no chase"}
 {"ts": "2026-12-03T14:51:42Z", "event": "skip", "trader": "day", "symbol": "RSI", "reason": "already 0.44 past the breakout level C$17.70 (more than 0.5R): no chase"}
+{"ts": "2026-12-03T14:56:22Z", "event": "close", "trader": "day", "symbol": "LICN", "kind": "stock", "price": 2.74, "pnl": -125.41, "why": "stop hit"}
+{"ts": "2026-12-03T14:56:22Z", "event": "halt", "trader": "day", "reason": "day loss -3.9% hit the 3% limit"}

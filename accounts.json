@@ -3,81 +3,9 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2163.0449660764734,
-  "positions": [
-   {
-    "id": "o122",
-    "kind": "stock",
-    "symbol": "LICN",
-    "side": "long",
-    "qty": 363,
-    "entry": 3.08,
-    "entry_ts": "2026-12-03T14:47:00",
-    "stop": 2.74,
-    "target": 3.6,
-    "flat_by": "15:50",
-    "time_stop": null,
-    "why": "[Squeeze ORB] LICN gapped +49% on 81x normal volume and is above VWAP (C$2.93); buy a break above the 15-min high C$3.07, stop under the range low C$2.74, half off at 1R, target 1.5157R. Float 0M, short interest 2%: squeeze candidate.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "high": 3.094810719818497,
-    "low": 3.08,
-    "scale_out_r": 1,
-    "play": "Squeeze ORB",
-    "init_stop": 2.74,
-    "last": 2.952192515294456
-   }
-  ],
-  "pending": [
-   {
-    "id": "o120",
-    "kind": "stock",
-    "symbol": "CCTG",
-    "qty": 72,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 12.71,
-    "stop": 10.99,
-    "target": 15.32,
-    "why": "[Squeeze ORB] CCTG gapped +59% on 10529x normal volume and is above VWAP (C$11.56); buy a break above the 15-min high C$12.70, stop under the range low C$10.99, half off at 1R, target 1.5157R. Float 0M, short interest 1%: squeeze candidate.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-03T14:46:31",
-    "valid_until": "2026-12-03T20:46:31",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 915.1200000000001
-   },
-   {
-    "id": "o121",
-    "kind": "stock",
-    "symbol": "ISPC",
-    "qty": 230,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 5.43,
-    "stop": 4.89,
-    "target": 6.25,
-    "why": "[Squeeze ORB] ISPC gapped +34% on 396x normal volume and is above VWAP (C$5.12); buy a break above the 15-min high C$5.42, stop under the range low C$4.89, half off at 1R, target 1.5157R. Float 1M, short interest 5%: squeeze candidate.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-03T14:46:31",
-    "valid_until": "2026-12-03T20:46:31",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 1248.8999999999999
-   }
-  ],
+  "cash": 3155.6757260764734,
+  "positions": [],
+  "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -145,24 +73,25 @@
    "GEMI": "2026-12-01T20:55:00",
    "NWL": "2026-12-02T16:11:00",
    "SIGA": "2026-12-02T15:15:00",
-   "CCTG": "2026-12-03T14:50:00",
-   "ISPC": "2026-12-03T14:50:00",
-   "LICN": "2026-12-03T14:50:00"
+   "CCTG": "2026-12-03T14:55:00",
+   "ISPC": "2026-12-03T14:55:00",
+   "LICN": "2026-12-03T14:55:00"
   },
   "day": {
    "date": "2026-12-03",
    "trades": 1,
-   "start_eq": 3283.3210460764735
+   "start_eq": 3283.3210460764735,
+   "halted": "day loss -3.9% hit the 3% limit"
   },
   "week": {
    "key": "2026-W49",
    "trades": 10
   },
-  "realized": 369.5410475947334,
+  "realized": 244.13180759473346,
   "seq": 125,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3234.690849128361,
+  "equity_last": 3155.6757260764734,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

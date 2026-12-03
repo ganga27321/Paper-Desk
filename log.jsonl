@@ -779,3 +779,7 @@
 {"ts": "2026-12-03T14:51:42Z", "event": "skip", "trader": "day", "symbol": "RSI", "reason": "already 0.44 past the breakout level C$17.70 (more than 0.5R): no chase"}
 {"ts": "2026-12-03T14:56:22Z", "event": "close", "trader": "day", "symbol": "LICN", "kind": "stock", "price": 2.74, "pnl": -125.41, "why": "stop hit"}
 {"ts": "2026-12-03T14:56:22Z", "event": "halt", "trader": "day", "reason": "day loss -3.9% hit the 3% limit"}
+{"ts": "2026-12-03T15:01:37Z", "event": "open", "trader": "swing", "symbol": "BOX", "kind": "stock", "qty": 14, "price": 69.41203199078063, "at": "2026-12-03T14:50:00"}
+{"ts": "2026-12-03T15:01:37Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy until a sale is named"}
+{"ts": "2026-12-03T15:01:37Z", "event": "close", "trader": "options_aggr", "symbol": "MKC 2026-12-18 50C", "kind": "option", "price": 0.4988199949264526, "pnl": -259.51, "why": "option stop (-53%)"}
+{"ts": "2026-12-03T15:01:55Z", "event": "rejected", "trader": "options_aggr", "symbol": "GTLB 2026-12-18 54C", "reason": "market mood sized it to zero", "why": "[Momentum call] GTLB ripping: +19.5% in 5 days on 6.8x volume. Buy the 2026-12-18 $54 call at $2.75 (stock $52.84). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.9 for a neutral market."}

@@ -220,3 +220,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-03T10:08:58Z,crypto,SELL,crypto,LINK-USD,36.35528108,12.156319,2.65,441.95,-61.67,19.6,stop hit,autopilot,no (sandbox)
 2026-12-03T10:08:58Z,crypto,SELL,crypto,PEPE24478-USD,43823974.80442312,5e-06,1.19,197.65,-27.55,8.7,stop hit,autopilot,no (sandbox)
 2026-12-03T11:49:38Z,crypto,BUY,crypto,BONK-USD,118047380.15769137,3e-06,2.03,338.61,,15.1,"[Meme bucket] Meme bucket: BONK has the hottest 3-day run (+0%). Lottery ticket: stop -34.822%, take +40.0%. Stop trails 18% under the high. ETH/BTC above its 20-day: alt season on.",autopilot,no (sandbox)
+2026-12-03T14:51:41Z,day,BUY,stock,LICN,363,3.08,2.24,1118.04,,34.1,"[Squeeze ORB] LICN gapped +49% on 81x normal volume and is above VWAP (C$2.93); buy a break above the 15-min high C$3.07, stop under the range low C$2.74, half off at 1R, target 1.5157R. Float 0M, short interest 2%: squeeze candidate.",autopilot,yes

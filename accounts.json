@@ -3,8 +3,33 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 3283.3210460764735,
-  "positions": [],
+  "cash": 2163.0449660764734,
+  "positions": [
+   {
+    "id": "o122",
+    "kind": "stock",
+    "symbol": "LICN",
+    "side": "long",
+    "qty": 363,
+    "entry": 3.08,
+    "entry_ts": "2026-12-03T14:47:00",
+    "stop": 2.74,
+    "target": 3.6,
+    "flat_by": "15:50",
+    "time_stop": null,
+    "why": "[Squeeze ORB] LICN gapped +49% on 81x normal volume and is above VWAP (C$2.93); buy a break above the 15-min high C$3.07, stop under the range low C$2.74, half off at 1R, target 1.5157R. Float 0M, short interest 2%: squeeze candidate.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "high": 3.094810719818497,
+    "low": 3.08,
+    "scale_out_r": 1,
+    "play": "Squeeze ORB",
+    "init_stop": 2.74,
+    "last": 2.952192515294456
+   }
+  ],
   "pending": [
    {
     "id": "o120",
@@ -51,29 +76,6 @@
     "play": "Squeeze ORB",
     "scale_out_r": 1,
     "reserve": 1248.8999999999999
-   },
-   {
-    "id": "o122",
-    "kind": "stock",
-    "symbol": "LICN",
-    "qty": 363,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 3.08,
-    "stop": 2.74,
-    "target": 3.6,
-    "why": "[Squeeze ORB] LICN gapped +49% on 81x normal volume and is above VWAP (C$2.93); buy a break above the 15-min high C$3.07, stop under the range low C$2.74, half off at 1R, target 1.5157R. Float 0M, short interest 2%: squeeze candidate.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-03T14:46:31",
-    "valid_until": "2026-12-03T20:46:31",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 1118.04
    }
   ],
   "last_bar": {
@@ -142,22 +144,25 @@
    "BKKT": "2026-12-01T20:55:00",
    "GEMI": "2026-12-01T20:55:00",
    "NWL": "2026-12-02T16:11:00",
-   "SIGA": "2026-12-02T15:15:00"
+   "SIGA": "2026-12-02T15:15:00",
+   "CCTG": "2026-12-03T14:50:00",
+   "ISPC": "2026-12-03T14:50:00",
+   "LICN": "2026-12-03T14:50:00"
   },
   "day": {
    "date": "2026-12-03",
-   "trades": 0,
+   "trades": 1,
    "start_eq": 3283.3210460764735
   },
   "week": {
    "key": "2026-W49",
-   "trades": 9
+   "trades": 10
   },
   "realized": 369.5410475947334,
   "seq": 125,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3283.3210460764735,
+  "equity_last": 3234.690849128361,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],
@@ -231,7 +236,9 @@
    "dax_chase_LAES": "2026-11-27",
    "dax_chase_IQMX": "2026-11-27",
    "dax_chase_HMR": "2026-11-27",
-   "dax_chase_RETO": "2026-11-27"
+   "dax_chase_RETO": "2026-11-27",
+   "dax_chase_BKYI": "2026-12-03",
+   "dax_chase_RSI": "2026-12-03"
   }
  },
  "swing": {

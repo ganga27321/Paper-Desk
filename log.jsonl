@@ -806,3 +806,5 @@
 {"ts": "2026-12-04T19:04:51Z", "event": "plan_activated", "trader": "options_safe", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:00"}, "note": "One put open: no second put"}
 {"ts": "2026-12-04T19:35:00Z", "event": "plan_activated", "trader": "day", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:30"}, "note": "Late day: no new entries; flat by 15:50"}
 {"ts": "2026-12-04T20:05:35Z", "event": "close", "trader": "crypto", "symbol": "SOL-USD", "kind": "crypto", "price": 88.10529987, "pnl": -76.17, "why": "stop hit"}
+{"ts": "2026-12-04T20:15:43Z", "event": "skip", "trader": "day", "symbol": "ALVO", "reason": "order cancelled: unfilled by 15:15 ET"}
+{"ts": "2026-12-04T20:15:43Z", "event": "skip", "trader": "day", "symbol": "EBON", "reason": "order cancelled: unfilled by 15:15 ET"}

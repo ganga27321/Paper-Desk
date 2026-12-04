@@ -27,57 +27,10 @@
     "scale_out_r": 1,
     "play": "ORB+VWAP",
     "init_stop": 1.38,
-    "last": 1.5496857926946177
+    "last": 1.5568491299423215
    }
   ],
-  "pending": [
-   {
-    "id": "o127",
-    "kind": "stock",
-    "symbol": "ALVO",
-    "qty": 171,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 6.43,
-    "stop": 5.91,
-    "target": 7.22,
-    "why": "[ORB+VWAP] ALVO gapped +20% on 23x normal volume and is above VWAP (C$6.13); buy a break above the 15-min high C$6.42, stop under the range low C$5.91, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-04T15:06:46",
-    "valid_until": "2026-12-04T21:06:46",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "ORB+VWAP",
-    "scale_out_r": 1,
-    "reserve": 1099.53
-   },
-   {
-    "id": "o128",
-    "kind": "stock",
-    "symbol": "EBON",
-    "qty": 486,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 1.97,
-    "stop": 1.83,
-    "target": 2.18,
-    "why": "[Squeeze ORB] EBON gapped +8% on 11x normal volume and is above VWAP (C$1.88); buy a break above the 15-min high C$1.96, stop under the range low C$1.83, half off at 1R, target 1.5157R. Float 5M, short interest 0%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-04T18:34:20",
-    "valid_until": "2026-12-05T00:34:20",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 957.42
-   }
-  ],
+  "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -148,8 +101,8 @@
    "CCTG": "2026-12-03T14:55:00",
    "ISPC": "2026-12-03T14:55:00",
    "LICN": "2026-12-03T14:55:00",
-   "DPU": "2026-12-04T20:09:00",
-   "ALVO": "2026-12-04T20:09:00",
+   "DPU": "2026-12-04T20:14:00",
+   "ALVO": "2026-12-04T20:14:00",
    "EBON": "2026-12-04T19:46:00"
   },
   "day": {
@@ -165,7 +118,7 @@
   "seq": 128,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3148.985490838393,
+  "equity_last": 3152.5528327877496,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

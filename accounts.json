@@ -28,6 +28,29 @@
     "play": "ORB+VWAP",
     "scale_out_r": 1,
     "reserve": 776.88
+   },
+   {
+    "id": "o127",
+    "kind": "stock",
+    "symbol": "ALVO",
+    "qty": 171,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 6.43,
+    "stop": 5.91,
+    "target": 7.22,
+    "why": "[ORB+VWAP] ALVO gapped +20% on 23x normal volume and is above VWAP (C$6.13); buy a break above the 15-min high C$6.42, stop under the range low C$5.91, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-04T15:06:46",
+    "valid_until": "2026-12-04T21:06:46",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "ORB+VWAP",
+    "scale_out_r": 1,
+    "reserve": 1099.53
    }
   ],
   "last_bar": {
@@ -100,7 +123,7 @@
    "CCTG": "2026-12-03T14:55:00",
    "ISPC": "2026-12-03T14:55:00",
    "LICN": "2026-12-03T14:55:00",
-   "DPU": "2026-12-04T15:00:00"
+   "DPU": "2026-12-04T15:05:00"
   },
   "day": {
    "date": "2026-12-04",
@@ -112,7 +135,7 @@
    "trades": 10
   },
   "realized": 244.13180759473346,
-  "seq": 126,
+  "seq": 127,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 3155.6757260764734,

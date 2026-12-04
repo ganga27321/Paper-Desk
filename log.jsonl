@@ -808,3 +808,4 @@
 {"ts": "2026-12-04T20:05:35Z", "event": "close", "trader": "crypto", "symbol": "SOL-USD", "kind": "crypto", "price": 88.10529987, "pnl": -76.17, "why": "stop hit"}
 {"ts": "2026-12-04T20:15:43Z", "event": "skip", "trader": "day", "symbol": "ALVO", "reason": "order cancelled: unfilled by 15:15 ET"}
 {"ts": "2026-12-04T20:15:43Z", "event": "skip", "trader": "day", "symbol": "EBON", "reason": "order cancelled: unfilled by 15:15 ET"}
+{"ts": "2026-12-04T20:56:04Z", "event": "close", "trader": "day", "symbol": "DPU", "kind": "stock", "price": 1.6638605343313486, "pnl": 50.07, "why": "flat by 15:50 (day trade closed before the bell)"}

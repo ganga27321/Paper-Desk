@@ -3,33 +3,8 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2377.2419660764735,
-  "positions": [
-   {
-    "id": "o126",
-    "kind": "stock",
-    "symbol": "DPU",
-    "side": "long",
-    "qty": 498,
-    "entry": 1.56,
-    "entry_ts": "2026-12-04T15:09:00",
-    "stop": 1.38,
-    "target": 1.83,
-    "flat_by": "15:50",
-    "time_stop": null,
-    "why": "[ORB+VWAP] DPU gapped +22% on 292x normal volume and is above VWAP (C$1.47); buy a break above the 15-min high C$1.55, stop under the range low C$1.38, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "high": 1.7060160361137378,
-    "low": 1.56,
-    "scale_out_r": 1,
-    "play": "ORB+VWAP",
-    "init_stop": 1.38,
-    "last": 1.6631549010586753
-   }
-  ],
+  "cash": 3204.1873070812912,
+  "positions": [],
   "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
@@ -101,7 +76,7 @@
    "CCTG": "2026-12-03T14:55:00",
    "ISPC": "2026-12-03T14:55:00",
    "LICN": "2026-12-03T14:55:00",
-   "DPU": "2026-12-04T20:49:00",
+   "DPU": "2026-12-04T20:55:00",
    "ALVO": "2026-12-04T20:14:00",
    "EBON": "2026-12-04T19:46:00"
   },
@@ -114,11 +89,11 @@
    "key": "2026-W49",
    "trades": 11
   },
-  "realized": 244.13180759473346,
+  "realized": 294.19714859955104,
   "seq": 128,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3205.493106803694,
+  "equity_last": 3204.1873070812912,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

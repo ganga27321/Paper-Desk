@@ -229,3 +229,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-04T15:12:04Z,day,BUY,stock,DPU,498,1.56,1.55,776.88,,24.6,"[ORB+VWAP] DPU gapped +22% on 292x normal volume and is above VWAP (C$1.47); buy a break above the 15-min high C$1.55, stop under the range low C$1.38, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",autopilot,yes
 2026-12-04T15:32:03Z,swing,SELL,stock,BOX,7,72.304064,0.25,506.13,19.99,17.3,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
 2026-12-04T20:05:35Z,crypto,SELL,crypto,SOL-USD,1.98950783,88.1053,1.05,175.29,-76.17,8.0,stop hit,autopilot,no (sandbox)
+2026-12-04T20:56:04Z,day,SELL,stock,DPU,498,1.663861,1.66,828.6,50.07,25.7,flat by 15:50 (day trade closed before the bell),autopilot,yes

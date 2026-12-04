@@ -800,3 +800,4 @@
 {"ts": "2026-12-04T15:12:04Z", "event": "open", "trader": "day", "symbol": "DPU", "kind": "stock", "qty": 498, "price": 1.56, "at": "2026-12-04T15:09:00"}
 {"ts": "2026-12-04T15:32:03Z", "event": "close", "trader": "swing", "symbol": "BOX", "kind": "stock", "price": 72.30406398156127, "pnl": 19.99, "why": "took half at 1R; rest rides with the stop at breakeven"}
 {"ts": "2026-12-04T15:32:03Z", "event": "plan_activated", "trader": "swing", "plan": "plan_b", "index": 0, "when": {"type": "stopped_out", "symbol": "BOX"}, "note": "BOX stopped: cash waits for Monday"}
+{"ts": "2026-12-04T16:02:43Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No reclaim by 11: no option"}

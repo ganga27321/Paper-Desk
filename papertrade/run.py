@@ -133,6 +133,13 @@ def cycle(only=None):
         a = acc[tid]
         _, eq = engine.mark(a, prices)
         a["deploy_frac"], a["equity_last"] = settings.rules(tid)["deploy_frac"], eq
+        # an order queued before the meeting must not fill once the meeting has put its symbol on the avoid list
+        # (2026-12-03: a BONK meme buy queued at 05:08 ET filled after the plan said to skip it)
+        blocked = [o for o in a["pending"] if o["kind"] != "option"
+                   and _avoided(plan, o["symbol"], (o.get("meta") or {}).get("yahoo"))]
+        for o in blocked:
+            core.log("skip", trader=tid, symbol=o["symbol"], reason=f"order cancelled: the meeting said to skip it: {_avoided(plan, o['symbol'], (o.get('meta') or {}).get('yahoo'))}")
+        a["pending"] = [o for o in a["pending"] if o not in blocked]
         engine.replay(tid, a, day_bars if tid == "day" else bars, eq, now)
         if any(p["kind"] == "option" for p in a["positions"] + a["pending"]):
             engine.manage_options(tid, a, eq, tny.date())

@@ -226,3 +226,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-03T15:01:37Z,options_aggr,SELL_TO_CLOSE,option,MKC 2026-12-18 50C,3,0.49882,2.97,149.65,-259.51,3.8,option stop (-53%),autopilot,yes
 2026-12-03T16:32:57Z,options_aggr,SELL_TO_CLOSE,option,RKT 2026-12-11 15C,2,0.671005,1.98,134.2,-19.11,4.3,runner back to breakeven: closed,meeting,yes
 2026-12-04T08:58:23Z,crypto,SELL,crypto,XRP-USD,148.07177359,1.184302,1.05,175.36,-76.21,7.8,stop hit,autopilot,no (sandbox)
+2026-12-04T15:12:04Z,day,BUY,stock,DPU,498,1.56,1.55,776.88,,24.6,"[ORB+VWAP] DPU gapped +22% on 292x normal volume and is above VWAP (C$1.47); buy a break above the 15-min high C$1.55, stop under the range low C$1.38, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",autopilot,yes

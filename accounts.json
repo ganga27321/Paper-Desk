@@ -3,32 +3,34 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 3155.6757260764734,
-  "positions": [],
-  "pending": [
+  "cash": 2377.2419660764735,
+  "positions": [
    {
     "id": "o126",
     "kind": "stock",
     "symbol": "DPU",
-    "qty": 498,
     "side": "long",
-    "entry_type": "stop",
-    "price": 1.56,
+    "qty": 498,
+    "entry": 1.56,
+    "entry_ts": "2026-12-04T15:09:00",
     "stop": 1.38,
     "target": 1.83,
+    "flat_by": "15:50",
+    "time_stop": null,
     "why": "[ORB+VWAP] DPU gapped +22% on 292x normal volume and is above VWAP (C$1.47); buy a break above the 15-min high C$1.55, stop under the range low C$1.38, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "small_cap": true
     },
-    "created": "2026-12-04T14:51:40",
-    "valid_until": "2026-12-04T20:51:40",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "ORB+VWAP",
+    "high": 1.56,
+    "low": 1.56,
     "scale_out_r": 1,
-    "reserve": 776.88
-   },
+    "play": "ORB+VWAP",
+    "init_stop": 1.38,
+    "last": 1.4638338539906925
+   }
+  ],
+  "pending": [
    {
     "id": "o127",
     "kind": "stock",
@@ -123,22 +125,23 @@
    "CCTG": "2026-12-03T14:55:00",
    "ISPC": "2026-12-03T14:55:00",
    "LICN": "2026-12-03T14:55:00",
-   "DPU": "2026-12-04T15:05:00"
+   "DPU": "2026-12-04T15:11:00",
+   "ALVO": "2026-12-04T15:11:00"
   },
   "day": {
    "date": "2026-12-04",
-   "trades": 0,
+   "trades": 1,
    "start_eq": 3155.6757260764734
   },
   "week": {
    "key": "2026-W49",
-   "trades": 10
+   "trades": 11
   },
   "realized": 244.13180759473346,
   "seq": 127,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3155.6757260764734,
+  "equity_last": 3106.2312253638383,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

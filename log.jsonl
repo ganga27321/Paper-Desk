@@ -801,3 +801,4 @@
 {"ts": "2026-12-04T15:32:03Z", "event": "close", "trader": "swing", "symbol": "BOX", "kind": "stock", "price": 72.30406398156127, "pnl": 19.99, "why": "took half at 1R; rest rides with the stop at breakeven"}
 {"ts": "2026-12-04T15:32:03Z", "event": "plan_activated", "trader": "swing", "plan": "plan_b", "index": 0, "when": {"type": "stopped_out", "symbol": "BOX"}, "note": "BOX stopped: cash waits for Monday"}
 {"ts": "2026-12-04T16:02:43Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No reclaim by 11: no option"}
+{"ts": "2026-12-04T17:03:28Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}

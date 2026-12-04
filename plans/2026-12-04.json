@@ -470,5 +470,14 @@
     "Meme buys need their stops checked the next day: BONK's stop stays."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "vega": "Flat at C$3,101. QQQ 661.51 at the bell, under the 665 reclaim line from this morning's plan; VIX 19.7. The jobs number was out at 8:30, but I couldn't confirm the figure from one search. No order is queued, and the plan stands: one call on a QQQ reclaim of 665 after 10:00, two contracts on a cheaper strike, nothing by 11:00 means no option. No MKC for 3 days.",
+  "theo": "RKT 15.20 at the bell (pre-market 14.80), 13% above the 13.5 strike, 27 days left. The Dec 31 13.5P (sold US$0.10) last printed 0.32 with no live bid/ask yet. Buying power C$612: one put at a time, no second put.",
+  "changes": [
+   "Vega: no change (no order queued; the reclaim plan stands).",
+   "Theo: no change (one put open)."
+  ]
  }
 }

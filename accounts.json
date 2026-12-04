@@ -5,7 +5,31 @@
  "day": {
   "cash": 3155.6757260764734,
   "positions": [],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o126",
+    "kind": "stock",
+    "symbol": "DPU",
+    "qty": 498,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 1.56,
+    "stop": 1.38,
+    "target": 1.83,
+    "why": "[ORB+VWAP] DPU gapped +22% on 292x normal volume and is above VWAP (C$1.47); buy a break above the 15-min high C$1.55, stop under the range low C$1.38, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-04T14:51:40",
+    "valid_until": "2026-12-04T20:51:40",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "ORB+VWAP",
+    "scale_out_r": 1,
+    "reserve": 776.88
+   }
+  ],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -87,7 +111,7 @@
    "trades": 10
   },
   "realized": 244.13180759473346,
-  "seq": 125,
+  "seq": 126,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 3155.6757260764734,

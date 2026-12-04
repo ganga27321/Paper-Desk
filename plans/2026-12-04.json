@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-04",
+ "market_view": "Pre-market 6:40 ET Friday. Thursday: SPY 739.18 (flat), QQQ 672.16 (+0.9%), IWM 276.71; CRWD +13.5% on the NSA encryption warning while Huang testified. Overnight the Wall Street Journal reported OpenAI's sales have stalled near US$50B a year: Nasdaq futures -1.9%, S&P -0.6%; NVDA -4.1%, AVGO -3.8%, KLAC -5.2% pre, while SentinelOne (S) is +13%. The November jobs report lands at 8:30 ET (one preview ~95k vs 165k in October, unemployment ~4.1%). VIX 20.1, 10-year 5.08%, WTI US$82.6 (-2.1%), gold US$3,675 (-2.5%), silver -4.8%, BTC ~US$51,100 (-3.2%), Crypto Fear & Greed 6.",
+ "tabled": [
+  "GC=F",
+  "SI=F",
+  "BTC-USD",
+  "ETH-USD"
+ ],
+ "events": [
+  {
+   "name": "Thu Dec 3 close",
+   "status": "released",
+   "actual": "SPY 739.18 (flat), QQQ 672.16 (+0.9%), IWM 276.71; CRWD +13.5%, NET and PANW up on the NSA warning",
+   "reaction": "Nasdaq futures -1.9% this morning"
+  },
+  {
+   "name": "Thu: TD Q4 before the open",
+   "status": "released",
+   "actual": "EPS missed, revenue beat; raised its cost-cutting target",
+   "reaction": "Canadian banks steady (BNS +0.2%)"
+  },
+  {
+   "name": "Thu: Nvidia CEO Senate testimony",
+   "status": "released",
+   "actual": "Huang testified on the China chip probe; lawmakers said the probe continues",
+   "reaction": "NVDA -0.8% Thursday, -4.1% pre today"
+  },
+  {
+   "name": "Overnight: WSJ on OpenAI revenue",
+   "status": "released",
+   "actual": "Report says OpenAI's sales have stalled near US$50B a year",
+   "reaction": "Nasdaq futures -1.9%; NVDA -4.1%, AVGO -3.8%, KLAC -5.2% pre; SentinelOne +13%"
+  },
+  {
+   "name": "Desk fills Thursday",
+   "status": "released",
+   "actual": "Dax LICN stopped (-C$125); Sam bought 14 BOX (earnings gap-and-hold); Vega's MKC 50C stopped (-C$260) and the RKT 15C runner closed at breakeven; a queued BONK buy filled despite the avoid list (engine fixed today); Kai's XRP stopped overnight (-C$76)",
+   "reaction": null
+  },
+  {
+   "name": "8:30 ET US November payrolls and Canada jobs",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Wed Dec 9: BoC 9:45, Fed 14:00 (a hike is being discussed), Broadcom after the close",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Thu Dec 10 8:30 ET US CPI",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  }
+ ],
+ "scenarios": [
+  {
+   "if": "payrolls well above ~95k and the 10-year rises over 5.15%",
+   "then": "rate-hike fear joins the AI selloff: no new longs before 10:30, stops do the work"
+  },
+  {
+   "if": "payrolls weak (under 50k) and yields fall",
+   "then": "rate relief can lift small caps (IWM); Dax may trade gap-ups after 9:45"
+  },
+  {
+   "if": "QQQ opens under 655 and stays there past 10:00",
+   "then": "AI-led selloff extends: no chip or AI longs; KLAC and AVGO stops decide"
+  },
+  {
+   "if": "QQQ reclaims 665 by 11:00",
+   "then": "the overnight scare is being bought; no chase, only the playbook's set-ups"
+  },
+  {
+   "if": "VIX over 23",
+   "then": "no new options or swing buys"
+  }
+ ],
+ "news_tickers": [
+  "NVDA",
+  "AVGO",
+  "KLAC",
+  "S",
+  "MSFT",
+  "ORCL",
+  "CRWD",
+  "COIN"
+ ],
+ "levels": {
+  "QQQ": {
+   "stop": 640,
+   "target": 690
+  },
+  "SPY": {
+   "stop": 722
+  },
+  "IWM": {
+   "stop": 262
+  },
+  "RKT": {
+   "stop": 13.4
+  },
+  "TRGP": {
+   "stop": 275
+  },
+  "KLAC": {
+   "stop": 130
+  },
+  "BOX": {
+   "stop": 46.5
+  },
+  "GC=F": {
+   "stop": 3600
+  },
+  "BTC-USD": {
+   "stop": 46000,
+   "no_buy_above": 56000
+  },
+  "ETH-USD": {
+   "stop": 1350,
+   "no_buy_above": 1750
+  }
+ },
+ "avoid": {
+  "BONK-USD": "meme bucket off while Fear & Greed is in single digits",
+  "ZS": "pinned to CrowdStrike's all-stock takeover",
+  "ANT": "under three weeks of history, no levels for stops"
+ },
+ "limits": {
+  "day": {
+   "max_day_loss_pct": 3,
+   "max_trades_day": 2
+  },
+  "swing": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "options_aggr": {
+   "max_day_loss_pct": 8,
+   "max_trades_day": 1
+  },
+  "options_safe": {
+   "max_trades_day": 1
+  },
+  "futures": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "crypto": {
+   "max_day_loss_pct": 5,
+   "max_trades_day": 1
+  }
+ },
+ "shared_notes": [
+  "Jobs at 8:30, then an AI selloff open: the first 15 minutes decide nothing.",
+  "Option orders go live at 9:45 ET; Vega and Theo meet at 9:31 first.",
+  "Dec 9 stacks the Fed, the Bank of Canada and Broadcom; CPI Dec 10."
+ ],
+ "traders": {
+  "day": {
+   "view": "Dax: Thursday's LICN squeeze stopped me in five minutes for -C$125; book C$3,156. Today the jobs number hits at 8:30 and Nasdaq futures are -1.9% on the OpenAI report, so the open will be wild. SentinelOne is +13% on the cyber theme, but I only buy a gapper that holds its 15-minute low on volume. Two trades max.",
+   "playbook": [
+    {
+     "if": "a gapper holds VWAP and breaks its 15-minute high on 3x+ volume after 9:45",
+     "then": "buy the break, stop under the range low, half at 1R"
+    },
+    {
+     "if": "a 40%+ microcap squeeze gaps up",
+     "then": "wait for the first pullback to hold; no buy in the first 5 minutes (LICN lesson)"
+    },
+    {
+     "if": "a trade reaches 1R",
+     "then": "sell half, stop to breakeven at once"
+    },
+    {
+     "if": "11:30-13:30",
+     "then": "no new entries"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:30"
+     },
+     "note": "Late day: no new entries; flat by 15:50",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 3
+     },
+     "note": "Down 3%: stand aside",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 3% on the day, two losers, or VIX over 23: stand aside.",
+   "lessons_applied": [
+    "Squeeze ORB vs ORB+VWAP flips week to week: rank by volume multiple and a clean range.",
+    "On a gap-down rout day clean range breaks are rare: zero trades is the filter working."
+   ]
+  },
+  "swing": {
+   "view": "Sam: Fully invested: IWM, KLAC, RKT, TRGP and the new BOX (14 shares, earnings gap-and-hold), C$149 cash. KLAC is -5.2% pre at ~US$146 on the OpenAI report, still far above its US$130 stop; BOX is ~US$47.5 pre, close to its US$46.50 stop. RKT US$14.80. No new play: no cash, and the jobs report and Fed decide the rate rotation.",
+   "playbook": [
+    {
+     "if": "BOX loses US$46.50",
+     "then": "the stop sells it; no replacement today"
+    },
+    {
+     "if": "payrolls lift the 10-year over 5.15%",
+     "then": "RKT and the rate rotation get hit first; stops stand"
+    },
+    {
+     "if": "KLAC reaches its stop",
+     "then": "no chip replacement"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "BOX"
+     },
+     "note": "BOX stopped: cash waits for Monday",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 23
+     },
+     "note": "Fear back up: no new buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 23 or a 4% day loss: no new buys, stops stay.",
+   "lessons_applied": [
+    "When fully invested, a new setup needs a planned sale: none today.",
+    "Earnings gap-and-hold names with a huge beat held best on a down day: BOX is that trade.",
+    "Stops just under the prior day's low beat ones inside the opening flush."
+   ]
+  },
+  "long": {
+   "view": "Lena: Book C$3,053. KLAC (4 shares across two lots) is -5.2% pre on the OpenAI report, US$146 against an US$130 stop that sits 18% under my buys. AAPL +0.4% pre, SHEL +0.4%. The banks have now all reported; RY and BNS are under my buys but far above their stops. Cash C$946: no buy until I name a sale.",
+   "playbook": [
+    {
+     "if": "KLAC falls 8%+ on the day",
+     "then": "hold; the 18% stop decides, never tightened on one day's news"
+    },
+    {
+     "if": "payrolls move yields 10 bp+",
+     "then": "noted for AES and the banks; no trade"
+    },
+    {
+     "if": "any stop is hit",
+     "then": "no replacement the same day"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "10:00"
+     },
+     "note": "No buy until a sale is named",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 28
+     },
+     "note": "Fear spike: stops stay",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 28: no buys this week.",
+   "lessons_applied": [
+    "Stops about 18% under the buy: never tightened on one day's news.",
+    "A paper drawdown with every stop intact is not a reason to sell.",
+    "When cash drops under one position's size, name the next sale before tabling a new buy."
+   ]
+  },
+  "futures": {
+   "view": "Fox: Flat with C$5,090. Gold gave back 2.5% to US$3,675 and silver -4.8% after Wednesday's spike; my gold short order still waits at the US$3,425 20-day low. Crude is -2.1% at US$82.6, under its 20-day (US$85). The jobs number can whip both; I don't trade the release.",
+   "playbook": [
+    {
+     "if": "crude closes under US$82 with its 20-day EMA under the 50-day",
+     "then": "a short setup can fire on the scan next week"
+    },
+    {
+     "if": "gold breaks US$3,425",
+     "then": "the pending short fills, stop 1.52 ATR"
+    },
+    {
+     "if": "nothing fires",
+     "then": "stay flat"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "12:00"
+     },
+     "note": "No signal by noon: flat for the day",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 4
+     },
+     "note": "Down 4%: no new futures",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 4% on the day: no new futures.",
+   "lessons_applied": [
+    "Breakouts above a round number fade in a risk-off tape: buy on a 5-minute close above the level, not a touch.",
+    "After a big win, risk the next trade small."
+   ]
+  },
+  "options_aggr": {
+   "view": "Vega: Thursday hurt: the MKC 50C hit its -50% stop (-C$260) and the RKT 15C runner came back to breakeven, so I'm flat at C$3,101. No MKC option for 3 days. The OpenAI scare and the jobs number make the open a coin flip; I want a reclaim, not a falling knife.",
+   "playbook": [
+    {
+     "if": "QQQ reclaims 665 after 10:00",
+     "then": "one call on the strongest reclaim, 2 contracts on a cheaper strike"
+    },
+    {
+     "if": "a name keeps falling after the open",
+     "then": "no puts into the sell-off"
+    },
+    {
+     "if": "nothing reclaims by 11:00",
+     "then": "no option today"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "11:00"
+     },
+     "note": "No reclaim by 11: no option",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 25
+     },
+     "note": "Fear spike: no new options",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 12% on the day or VIX over 25: no new options.",
+   "lessons_applied": [
+    "Buy calls on a reclaim of a key level, not puts into a sharp sell-off.",
+    "After an option stop, no new option on that underlying for 3 days: no MKC.",
+    "One contract times a risk-off mood cut rounds to zero: plan two contracts on a cheaper strike."
+   ]
+  },
+  "options_safe": {
+   "view": "Theo: The RKT Dec 31 13.5P (sold US$0.10) is marked about US$0.30 with RKT at US$14.80, 9% above the strike, 27 days left. A strong jobs number pushes yields and hits RKT; assignment at 13.5 is the plan if it comes. One put at a time.",
+   "playbook": [
+    {
+     "if": "RKT holds above 14",
+     "then": "let the put decay"
+    },
+    {
+     "if": "RKT closes under 13.5 at expiry",
+     "then": "take the 100 shares and sell covered calls"
+    },
+    {
+     "if": "VIX over 27",
+     "then": "no new put even after RKT's closes"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "One put open: no second put",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 27
+     },
+     "note": "Fear spike: keep the cash",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 27 or RKT under 13.5: no new put.",
+   "lessons_applied": [
+    "One put at a time with C$3,000: the RKT put uses the buying power."
+   ]
+  },
+  "crypto": {
+   "view": "Kai: Fear & Greed 6, the lowest yet; BTC ~US$51,100 (-3.2%), its lowest since 2024. XRP's stop hit overnight (-C$76). The BONK buy queued before Thursday's meeting filled anyway; the engine now cancels queued orders on the avoid list. ETH, SOL and LINK ride above their stops. My next fear add is Dec 7, and in a crash that's a ceiling.",
+   "playbook": [
+    {
+     "if": "BTC loses US$48,000",
+     "then": "no buys; stops handle exits"
+    },
+    {
+     "if": "BONK drops to its stop",
+     "then": "the stop sells it; no meme buys this week"
+    },
+    {
+     "if": "BTC reclaims US$56,000",
+     "then": "a bounce isn't a buy before Dec 7"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "price_above",
+      "symbol": "BTC-USD",
+      "level": 56000
+     },
+     "note": "A bounce isn't a buy",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "price_below",
+      "symbol": "BTC-USD",
+      "level": 48000
+     },
+     "note": "Deeper flush: no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 5% on the day: no buys.",
+   "lessons_applied": [
+    "One extreme-fear add every 7 days: next allowed Dec 7.",
+    "Fear adds bought in a slide get stopped together: no add into this slide.",
+    "Meme buys need their stops checked the next day: BONK's stop stays."
+   ]
+  }
+ }
+}

@@ -825,3 +825,7 @@
 {"ts": "2026-12-05T06:26:37Z", "event": "skip", "trader": "crypto", "symbol": "growth bucket", "reason": "no growth coin above its 20-day average; cash waits"}
 {"ts": "2026-12-05T06:26:37Z", "event": "rejected", "trader": "crypto", "symbol": "BTC-USD", "reason": "cooldown: stopped out of BTC-USD within 3 days", "why": "[Core bucket] Core bucket (40%): hold BTC long term; top up to 60% of the core. ETH/BTC above its 20-day: alt season on."}
 {"ts": "2026-12-05T06:26:37Z", "event": "rejected", "trader": "crypto", "symbol": "ETH-USD", "reason": "cooldown: stopped out of ETH-USD within 3 days", "why": "[Core bucket] Core bucket (40%): hold ETH long term; top up to 40% of the core. ETH/BTC above its 20-day: alt season on."}
+{"ts": "2026-12-05T15:48:41Z", "event": "scales", "trader": "crypto", "changes": ["deployment 8.0->7.0"], "why": "13 stops and no winners in a crash week: one step less of the book goes into coins until the trend turns; style stays aggressive.", "by": "Saturday review 2026-W49"}
+{"ts": "2026-12-05T15:48:41Z", "event": "lessons", "week": "2026-W49", "traders": ["day", "swing", "long", "futures", "options_aggr", "options_safe", "crypto"]}
+{"ts": "2026-12-05T15:48:41Z", "event": "review", "week": "2026-W49", "traders": ["day", "swing", "long", "futures", "options_aggr", "options_safe", "crypto"]}
+{"ts": "2026-12-05T15:48:41Z", "event": "top_earner", "trader": "options_aggr", "week": "2026-W49", "week_pnl": 398.98}

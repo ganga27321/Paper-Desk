@@ -11,6 +11,14 @@
   {
    "week": "2026-W48",
    "lesson": "Squeeze ORB vs ORB+VWAP flips week to week: rank by volume multiple and a clean range, not by the play's label."
+  },
+  {
+   "week": "2026-W49",
+   "lesson": "Microcap squeezes gapping 40%+ fail in the first five minutes: wait for the first pullback to hold before buying, or skip."
+  },
+  {
+   "week": "2026-W49",
+   "lesson": "ORB+VWAP beat Squeeze ORB this week (+C$90 on 3 vs +C$30 on 12): fewer, cleaner range breaks above VWAP."
   }
  ],
  "swing": [
@@ -33,6 +41,10 @@
   {
    "week": "2026-W48",
    "lesson": "Stops hit in a gap-down open that recovers by the close are the costliest exits: a stop just under the prior day's low beats one inside the opening flush."
+  },
+  {
+   "week": "2026-W49",
+   "lesson": "When a target hits, the same name shouldn't refill the slot the same morning: let the meeting pick the next setup."
   }
  ],
  "long": [
@@ -51,6 +63,10 @@
   {
    "week": "2026-W48",
    "lesson": "When cash drops under one position's size, name the next sale before tabling a new buy."
+  },
+  {
+   "week": "2026-W49",
+   "lesson": "An earnings week for your banks is a hold week: results moved them 3% at most and every 18% stop held."
   }
  ],
  "futures": [
@@ -67,8 +83,8 @@
    "lesson": "One micro gold contract is about 16x the book: after a big open win, the trailing stop must protect at least half of it, and no adds."
   },
   {
-   "week": "2026-W48",
-   "lesson": "Two open contracts using about C$4,100 of margin leave no room for a third: plan new trades for when one of them closes, not alongside them."
+   "week": "2026-W49",
+   "lesson": "A big open futures gain is not banked until the trailing stop locks it: the gold short gave back part of its mark between Friday and Monday's exit."
   }
  ],
  "options_aggr": [
@@ -91,6 +107,10 @@
   {
    "week": "2026-W48",
    "lesson": "Buy calls on a reclaim of a key level, not puts into a sharp sell-off: the rebound week stopped the U put in one day."
+  },
+  {
+   "week": "2026-W49",
+   "lesson": "A momentum call needs a real price move (5%+ in 5 days), not just volume: MKC at +1.6% on 6.8x volume stopped out."
   }
  ],
  "options_safe": [
@@ -103,12 +123,12 @@
    "lesson": "One put at a time with C$3,000: the RKT put uses most of the buying power, so the next put waits for it to close."
   },
   {
-   "week": "2026-W47",
-   "lesson": "With VIX near 30, put premiums are rich, but one put at a time still binds: a second put waits for RKT's to close."
-  },
-  {
    "week": "2026-W48",
    "lesson": "When no cheap quality put qualifies, parking cash in CASH.TO is the plan, not a failure."
+  },
+  {
+   "week": "2026-W49",
+   "lesson": "A put sold on a fast-rising stock can show a paper loss within days; judge it by distance to the strike, not the mark."
   }
  ],
  "crypto": [
@@ -123,6 +143,10 @@
   {
    "week": "2026-W48",
    "lesson": "News and meme bucket buys after a 3-day run of 8-20% need their stops checked the next day."
+  },
+  {
+   "week": "2026-W49",
+   "lesson": "When BTC falls 15%+ in a week on a structural scare, stand aside entirely: fear, news and meme buys all stopped together."
   }
  ]
 }

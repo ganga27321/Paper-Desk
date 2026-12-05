@@ -75,5 +75,41 @@
     "week_pnl": -952.28
    }
   ]
+ },
+ "2026-W49": {
+  "winner": "options_aggr",
+  "name": "Vega",
+  "week_pnl": 398.98,
+  "bonus": 0,
+  "board": [
+   {
+    "trader": "options_aggr",
+    "week_pnl": 398.98
+   },
+   {
+    "trader": "day",
+    "week_pnl": 97.58
+   },
+   {
+    "trader": "swing",
+    "week_pnl": 30.87
+   },
+   {
+    "trader": "long",
+    "week_pnl": 12.88
+   },
+   {
+    "trader": "options_safe",
+    "week_pnl": -27.73
+   },
+   {
+    "trader": "crypto",
+    "week_pnl": -296.17
+   },
+   {
+    "trader": "futures",
+    "week_pnl": -1891.69
+   }
+  ]
  }
 }

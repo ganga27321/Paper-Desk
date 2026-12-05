@@ -40,7 +40,7 @@
  "crypto": {
   "scales": {
    "stop_width": 7.0,
-   "deployment": 8.0
+   "deployment": 7.0
   }
  }
 }

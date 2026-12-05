@@ -178,5 +178,15 @@
   "new": 7.0,
   "why": "CRWV and KLAC were stopped in Wednesday's gap-down open that the market recovered the same day: one step wider stop to ride out a capitulation open.",
   "by": "Saturday review 2026-W48"
+ },
+ {
+  "ts": "2026-12-05T15:48:41Z",
+  "week": "2026-W49",
+  "trader": "crypto",
+  "knob": "deployment",
+  "old": 8.0,
+  "new": 7.0,
+  "why": "13 stops and no winners in a crash week: one step less of the book goes into coins until the trend turns; style stays aggressive.",
+  "by": "Saturday review 2026-W49"
  }
 ]

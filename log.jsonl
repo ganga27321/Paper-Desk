@@ -818,3 +818,10 @@
 {"ts": "2026-12-05T00:45:12Z", "event": "close", "trader": "crypto", "symbol": "ETH-USD", "kind": "crypto", "price": 1941.3405060768127, "pnl": -27.25, "why": "stop hit"}
 {"ts": "2026-12-05T00:45:13Z", "event": "close", "trader": "crypto", "symbol": "LINK-USD", "kind": "crypto", "price": 10.65203463, "pnl": -76.17, "why": "stop hit"}
 {"ts": "2026-12-05T00:45:13Z", "event": "halt", "trader": "crypto", "reason": "day loss -7.7% hit the 5% limit"}
+{"ts": "2026-12-05T06:26:36Z", "event": "skip", "trader": "futures", "symbol": "SIL", "reason": "margin $2,565 per contract is more than free equity"}
+{"ts": "2026-12-05T06:26:36Z", "event": "skip", "trader": "futures", "symbol": "MCL", "reason": "margin $506 per contract is more than free equity"}
+{"ts": "2026-12-05T06:26:36Z", "event": "skip", "trader": "futures", "symbol": "MNQ", "reason": "margin $3,200 per contract is more than free equity"}
+{"ts": "2026-12-05T06:26:36Z", "event": "order", "trader": "futures", "symbol": "MGC", "kind": "future", "qty": 1, "type": "stop", "price": 4875.429762718122, "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.62% on its 20-day trend) agrees. Notional C$97,509 on C$5,090 equity. Sized x0.8 for a risk-off market.", "source": "autopilot"}
+{"ts": "2026-12-05T06:26:37Z", "event": "skip", "trader": "crypto", "symbol": "growth bucket", "reason": "no growth coin above its 20-day average; cash waits"}
+{"ts": "2026-12-05T06:26:37Z", "event": "rejected", "trader": "crypto", "symbol": "BTC-USD", "reason": "cooldown: stopped out of BTC-USD within 3 days", "why": "[Core bucket] Core bucket (40%): hold BTC long term; top up to 60% of the core. ETH/BTC above its 20-day: alt season on."}
+{"ts": "2026-12-05T06:26:37Z", "event": "rejected", "trader": "crypto", "symbol": "ETH-USD", "reason": "cooldown: stopped out of ETH-USD within 3 days", "why": "[Core bucket] Core bucket (40%): hold ETH long term; top up to 40% of the core. ETH/BTC above its 20-day: alt season on."}

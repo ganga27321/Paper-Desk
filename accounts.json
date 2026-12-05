@@ -691,24 +691,24 @@
   "positions": [],
   "pending": [
    {
-    "id": "o21",
+    "id": "o22",
     "kind": "future",
     "symbol": "MGC",
-    "qty": 2,
+    "qty": 1,
     "side": "short",
     "entry_type": "stop",
-    "price": 4887.3493132531585,
-    "stop": 5159.2961,
+    "price": 4875.429762718122,
+    "stop": 5154.9733,
     "target": null,
-    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.64% on its 20-day trend) agrees. Notional C$97,747 on C$5,090 equity.",
+    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.62% on its 20-day trend) agrees. Notional C$97,509 on C$5,090 equity. Sized x0.8 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "name": "Micro gold",
      "yahoo": "GC=F",
      "multiplier": 10
     },
-    "created": "2026-12-04T06:51:19",
-    "valid_until": "2026-12-05T06:51:19",
+    "created": "2026-12-05T06:26:36",
+    "valid_until": "2026-12-06T06:26:36",
     "play": "Metal trend + dollar"
    }
   ],
@@ -717,7 +717,7 @@
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "trades": 0,
    "start_eq": 5090.265830705739
   },
@@ -726,7 +726,7 @@
    "trades": 0
   },
   "realized": 2105.2658307057395,
-  "seq": 21,
+  "seq": 22,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 5090.265830705739,
@@ -782,10 +782,11 @@
    ],
    "2026-12-04": [
     "plan_b0"
-   ]
+   ],
+   "2026-12-05": []
   },
   "done": {
-   "fut_daily": "2026-12-04"
+   "fut_daily": "2026-12-05"
   }
  },
  "options_aggr": {
@@ -1003,17 +1004,16 @@
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "trades": 0,
-   "start_eq": 2264.1160586698306,
-   "halted": "day loss -7.7% hit the 5% limit"
+   "start_eq": 2089.787446099161
   },
   "week": {
    "key": "2026-W49",
    "trades": 2
   },
   "realized": -883.6948875049803,
-  "seq": 27,
+  "seq": 29,
   "deposits": [],
   "deploy_frac": 0.8400000000000001,
   "equity_last": 2089.787446099161,
@@ -1053,12 +1053,13 @@
    "2026-12-03": [],
    "2026-12-04": [
     "plan_c0"
-   ]
+   ],
+   "2026-12-05": []
   },
   "done": {
-   "crypto_core": "2026-12-04",
-   "crypto_news": "2026-12-04",
-   "crypto_meme": "2026-12-03",
+   "crypto_core": "2026-12-05",
+   "crypto_news": "2026-12-05",
+   "crypto_meme": "2026-12-05",
    "kai_fear": "2026-11-30",
    "kai_alt_off": "2026-12-03"
   }

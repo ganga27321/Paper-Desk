@@ -1020,7 +1020,7 @@
   "realized": -883.6948875049803,
   "seq": 29,
   "deposits": [],
-  "deploy_frac": 0.8400000000000001,
+  "deploy_frac": 0.76,
   "equity_last": 2089.787446099161,
   "plan_used": {
    "2026-11-05": [],

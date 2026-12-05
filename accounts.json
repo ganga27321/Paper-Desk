@@ -990,201 +990,33 @@
   }
  },
  "crypto": {
-  "cash": 1142.972257205697,
-  "positions": [
-   {
-    "id": "o4",
-    "kind": "crypto",
-    "symbol": "LINK-USD",
-    "side": "long",
-    "qty": 16.45576414,
-    "entry": 15.217192329986574,
-    "entry_ts": "2026-11-06T04:00:00",
-    "stop": 10.65203463,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "Growth bucket: LINK has the best 30-day trend (-22%) of the growth coins; held, rotated monthly.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "growth",
-     "yahoo": "LINK-USD"
-    },
-    "high": 15.543137070998455,
-    "low": 15.217192329986574,
-    "last": 11.162796162675477,
-    "init_stop": 10.65203463
-   },
-   {
-    "id": "o11",
-    "kind": "crypto",
-    "symbol": "ETH-USD",
-    "side": "long",
-    "qty": 0.04881129,
-    "entry": 2876.266671180114,
-    "entry_ts": "2026-11-13T00:05:00",
-    "stop": 1941.3405060768127,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "[Extreme-fear buy] Crypto Fear & Greed at 20 (extreme fear): add 5% to ETH. ETH/BTC below its 20-day: alt season off.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "core",
-     "yahoo": "ETH-USD"
-    },
-    "high": 2876.266671180114,
-    "low": 2876.266671180114,
-    "play": "Extreme-fear buy",
-    "init_stop": 1928.35806325,
-    "last": 2090.149627361214
-   },
-   {
-    "id": "o13",
-    "kind": "crypto",
-    "symbol": "ETH-USD",
-    "side": "long",
-    "qty": 0.04996854,
-    "entry": 2726.8593090004288,
-    "entry_ts": "2026-11-13T06:10:00",
-    "stop": 1941.3405060768127,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "[Extreme-fear buy] Crypto Fear & Greed at 20 (extreme fear): add 5% to ETH. ETH/BTC below its 20-day: alt season off.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "core",
-     "yahoo": "ETH-USD"
-    },
-    "high": 2829.927359184978,
-    "low": 2726.8593090004288,
-    "play": "Extreme-fear buy",
-    "init_stop": 1827.81905457,
-    "last": 2090.149627361214
-   },
-   {
-    "id": "o15",
-    "kind": "crypto",
-    "symbol": "ETH-USD",
-    "side": "long",
-    "qty": 0.04985229,
-    "entry": 2708.2761101944197,
-    "entry_ts": "2026-11-14T05:50:00",
-    "stop": 1941.3405060768127,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "[Extreme-fear buy] Crypto Fear & Greed at 13 (extreme fear): add 5% to ETH. ETH/BTC below its 20-day: alt season off.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "core",
-     "yahoo": "ETH-USD"
-    },
-    "high": 2733.0293202933826,
-    "low": 2708.2761101944197,
-    "play": "Extreme-fear buy",
-    "init_stop": 1814.93541497,
-    "last": 2090.149627361214
-   },
-   {
-    "id": "o17",
-    "kind": "crypto",
-    "symbol": "ETH-USD",
-    "side": "long",
-    "qty": 0.05072991,
-    "entry": 2559.713832645197,
-    "entry_ts": "2026-11-15T06:20:00",
-    "stop": 1941.3405060768127,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "[Extreme-fear buy] Crypto Fear & Greed at 10 (extreme fear): add 5% to ETH. ETH/BTC below its 20-day: alt season off.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "core",
-     "yahoo": "ETH-USD"
-    },
-    "high": 2664.9590144916147,
-    "low": 2559.713832645197,
-    "play": "Extreme-fear buy",
-    "init_stop": 1709.2329866,
-    "last": 2090.149627361214
-   },
-   {
-    "id": "o21",
-    "kind": "crypto",
-    "symbol": "ETH-USD",
-    "side": "long",
-    "qty": 0.05020032,
-    "entry": 2472.5078796028247,
-    "entry_ts": "2026-11-23T06:05:00",
-    "stop": 1941.3405060768127,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "[Extreme-fear buy] Crypto Fear & Greed at 11 (extreme fear): add 5% to ETH. ETH/BTC below its 20-day: alt season off.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "core",
-     "yahoo": "ETH-USD"
-    },
-    "high": 2642.6731317653903,
-    "low": 2472.5078796028247,
-    "play": "Extreme-fear buy",
-    "init_stop": 1396.30847482,
-    "last": 2090.149627361214
-   },
-   {
-    "id": "o26",
-    "kind": "crypto",
-    "symbol": "BONK-USD",
-    "side": "long",
-    "qty": 118047380.15769137,
-    "entry": 2.8683904580552387e-06,
-    "entry_ts": "2026-12-03T10:10:00",
-    "stop": 2.48e-06,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "[Meme bucket] Meme bucket: BONK has the hottest 3-day run (+0%). Lottery ticket: stop -34.822%, take +40.0%. Stop trails 18% under the high. ETH/BTC above its 20-day: alt season on.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "meme",
-     "yahoo": "BONK-USD"
-    },
-    "high": 3.025409803287827e-06,
-    "low": 2.8683904580552387e-06,
-    "trail_pct": 18,
-    "play": "Meme bucket",
-    "init_stop": 1.87e-06,
-    "last": 2.6469659866193364e-06
-   }
-  ],
+  "cash": 2089.787446099161,
+  "positions": [],
   "pending": [],
   "last_bar": {
    "BTC-USD": "2026-12-03T10:00:00",
-   "ETH-USD": "2026-12-04T22:35:00",
-   "LINK-USD": "2026-12-04T22:35:00",
+   "ETH-USD": "2026-12-05T00:40:00",
+   "LINK-USD": "2026-12-05T00:40:00",
    "SOL-USD": "2026-12-04T20:00:00",
    "XRP-USD": "2026-12-04T08:50:00",
    "PEPE24478-USD": "2026-12-03T10:00:00",
-   "BONK-USD": "2026-12-04T22:35:00"
+   "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
    "date": "2026-12-04",
    "trades": 0,
-   "start_eq": 2264.1160586698306
+   "start_eq": 2264.1160586698306,
+   "halted": "day loss -7.7% hit the 5% limit"
   },
   "week": {
    "key": "2026-W49",
    "trades": 2
   },
-  "realized": -575.8535994800463,
+  "realized": -883.6948875049803,
   "seq": 27,
   "deposits": [],
   "deploy_frac": 0.8400000000000001,
-  "equity_last": 2160.754650944402,
+  "equity_last": 2089.787446099161,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

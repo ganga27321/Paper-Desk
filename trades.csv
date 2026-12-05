@@ -230,3 +230,10 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-04T15:32:03Z,swing,SELL,stock,BOX,7,72.304064,0.25,506.13,19.99,17.3,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
 2026-12-04T20:05:35Z,crypto,SELL,crypto,SOL-USD,1.98950783,88.1053,1.05,175.29,-76.17,8.0,stop hit,autopilot,no (sandbox)
 2026-12-04T20:56:04Z,day,SELL,stock,DPU,498,1.663861,1.66,828.6,50.07,25.7,flat by 15:50 (day trade closed before the bell),autopilot,yes
+2026-12-05T00:45:12Z,crypto,SELL,crypto,BONK-USD,118047380.15769137,2e-06,1.76,292.76,-47.61,14.0,stop hit,autopilot,no (sandbox)
+2026-12-05T00:45:12Z,crypto,SELL,crypto,ETH-USD,0.04881129,1941.340506,0.57,94.76,-46.2,4.5,stop hit,autopilot,no (sandbox)
+2026-12-05T00:45:12Z,crypto,SELL,crypto,ETH-USD,0.04996854,1941.340506,0.58,97.01,-39.83,4.6,stop hit,autopilot,no (sandbox)
+2026-12-05T00:45:12Z,crypto,SELL,crypto,ETH-USD,0.04985229,1941.340506,0.58,96.78,-38.81,4.6,stop hit,autopilot,no (sandbox)
+2026-12-05T00:45:12Z,crypto,SELL,crypto,ETH-USD,0.05072991,1941.340506,0.59,98.48,-31.96,4.7,stop hit,autopilot,no (sandbox)
+2026-12-05T00:45:12Z,crypto,SELL,crypto,ETH-USD,0.05020032,1941.340506,0.58,97.46,-27.25,4.6,stop hit,autopilot,no (sandbox)
+2026-12-05T00:45:13Z,crypto,SELL,crypto,LINK-USD,16.45576414,10.652035,1.05,175.29,-76.17,8.4,stop hit,autopilot,no (sandbox)

@@ -1,0 +1,96 @@
+{
+ "week": "2026-W49",
+ "summary": "A split week: the NSA encryption warning and a WSJ report on OpenAI's stalled sales knocked chips and crypto (BTC to ~US$51,000, Crypto Fear & Greed 6) while cyber stocks rallied. Top earner: Vega, +C$399 (QQQ 659C +C$900), no bonus since 2026-11-27. Fox -C$1,892 as the gold short's open gain shrank on the exit and crude stopped out, and Kai -C$296 with every coin stopped; Dax +C$98, Sam +C$31, Lena +C$13, Theo -C$28. The Fox margin discussion was held last week (kept, 5 to 2), so no vote this week; one change: Kai's deployment 8 to 7.",
+ "weekly_review": {
+  "day": [
+   "Week +C$98 on 15 closed trades, 60% winners: ORB+VWAP made +C$90 on 3 trades (NWL, DPU), Squeeze ORB only +C$30 on 12.",
+   "The LICN squeeze (+49% gap, 81x volume) stopped in five minutes for -C$125, the week's worst trade: buying a microcap squeeze in its first minutes gave back most of the week.",
+   "Taking half at 1R kept SIGA and NWL green when they faded; keep that habit."
+  ],
+  "swing": [
+   "Week +C$31: RKT hit its target (+C$64) and BOX paid half at 1R (+C$20); every close was a winner.",
+   "The engine re-bought RKT the same morning it hit target and filled the book (5 positions, C$655 cash), so the meeting had no room for a fresh setup all week.",
+   "BOX is the earnings gap-and-hold play the lessons favour; KLAC fell with the AI selloff but its stop held."
+  ],
+  "long": [
+   "Week +C$13 with no trades: the four banks reported (BNS record year, RBC a penny miss with a 7% dividend raise) and the book held.",
+   "KLAC (4 shares, two lots) is the biggest swing factor and fell with the AI chips on Friday; every stop is still well under the price.",
+   "Cash C$946 stayed idle by the 'name a sale first' rule, which kept Lena out of the chip drop."
+  ],
+  "futures": [
+   "Week -C$1,892: the micro gold short closed +C$2,668 Monday, but less than its open mark at last week's end, and the micro crude short stopped for -C$1,007.",
+   "Flat since Tuesday with C$5,090: margin rules kept him out of silver and Nasdaq micros, and the gold short order waits at the 20-day low.",
+   "Gold whipsawed (+2.3% then -2.5%) on the crypto flush: exactly the one-day spike his trend rules skip."
+  ],
+  "options_aggr": [
+   "Top earner, +C$399: the QQQ 659C reclaim call made +C$900, the best trade on the desk.",
+   "Momentum calls lost -C$174: the MKC 50C (picked on +1.6% in 5 days with heavy volume) hit its -50% stop, and the RKT 15C runner came back to breakeven.",
+   "Flat at the week's end with C$3,101 and a clean slate."
+  ],
+  "options_safe": [
+   "Week -C$28: CASH.TO sold for -C$6 to free cash for the RKT Dec 31 13.5P, sold for US$0.10.",
+   "RKT rose then slipped (15.83 to 14.80), so the put is marked at a paper loss but sits 9-13% above the strike.",
+   "One put at a time held; VIX near 20 kept premiums thin."
+  ],
+  "crypto": [
+   "Worst week for Kai, -C$296: 13 stops, no winners, as BTC fell to its lowest since 2024 on the NSA quantum warning and Fear & Greed hit 6.",
+   "Extreme-fear buys lost -C$211 and the news and meme buckets -C$213: everything bought in the slide was stopped together, as last week's lesson warned.",
+   "A BONK buy queued before Thursday's meeting filled despite the avoid list; the engine now cancels queued orders on that list. Kai ends all cash, C$2,090."
+  ]
+ },
+ "lessons": {
+  "day": [
+   "Microcap squeezes gapping 40%+ fail in the first five minutes: wait for the first pullback to hold before buying, or skip.",
+   "ORB+VWAP beat Squeeze ORB this week (+C$90 on 3 vs +C$30 on 12): fewer, cleaner range breaks above VWAP."
+  ],
+  "swing": [
+   "When a target hits, the same name shouldn't refill the slot the same morning: let the meeting pick the next setup."
+  ],
+  "long": [
+   "An earnings week for your banks is a hold week: results moved them 3% at most and every 18% stop held."
+  ],
+  "futures": [
+   "A big open futures gain is not banked until the trailing stop locks it: the gold short gave back part of its mark between Friday and Monday's exit."
+  ],
+  "options_aggr": [
+   "A momentum call needs a real price move (5%+ in 5 days), not just volume: MKC at +1.6% on 6.8x volume stopped out."
+  ],
+  "options_safe": [
+   "A put sold on a fast-rising stock can show a paper loss within days; judge it by distance to the strike, not the mark."
+  ],
+  "crypto": [
+   "When BTC falls 15%+ in a week on a structural scare, stand aside entirely: fear, news and meme buys all stopped together."
+  ]
+ },
+ "retire_lessons": {
+  "futures": [
+   "Two open contracts using about C$4,100 of margin leave no room for a third: plan new trades for when one of them closes, not alongside them."
+  ],
+  "options_safe": [
+   "With VIX near 30, put premiums are rich, but one put at a time still binds: a second put waits for RKT's to close."
+  ]
+ },
+ "adjustments": {
+  "crypto": {
+   "scales": {
+    "deployment": 7
+   },
+   "why": "13 stops and no winners in a crash week: one step less of the book goes into coins until the trend turns; style stays aggressive."
+  }
+ },
+ "top_earner": {
+  "trader": "options_aggr",
+  "name": "Vega",
+  "week_pnl": 398.98,
+  "bonus": 0
+ },
+ "week_pnl": {
+  "day": 97.58,
+  "swing": 30.87,
+  "long": 12.88,
+  "futures": -1891.69,
+  "options_aggr": 398.98,
+  "options_safe": -27.73,
+  "crypto": -296.17
+ }
+}

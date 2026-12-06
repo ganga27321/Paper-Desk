@@ -694,7 +694,7 @@
   "positions": [],
   "pending": [
    {
-    "id": "o22",
+    "id": "o23",
     "kind": "future",
     "symbol": "MGC",
     "qty": 1,
@@ -710,8 +710,8 @@
      "yahoo": "GC=F",
      "multiplier": 10
     },
-    "created": "2026-12-05T06:26:36",
-    "valid_until": "2026-12-06T06:26:36",
+    "created": "2026-12-06T05:12:08",
+    "valid_until": "2026-12-07T05:12:08",
     "play": "Metal trend + dollar"
    }
   ],
@@ -720,7 +720,7 @@
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "trades": 0,
    "start_eq": 5090.265830705739
   },
@@ -729,7 +729,7 @@
    "trades": 0
   },
   "realized": 2105.2658307057395,
-  "seq": 22,
+  "seq": 23,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 5090.265830705739,
@@ -786,10 +786,11 @@
    "2026-12-04": [
     "plan_b0"
    ],
-   "2026-12-05": []
+   "2026-12-05": [],
+   "2026-12-06": []
   },
   "done": {
-   "fut_daily": "2026-12-05"
+   "fut_daily": "2026-12-06"
   }
  },
  "options_aggr": {
@@ -998,7 +999,52 @@
  "crypto": {
   "cash": 2089.787446099161,
   "positions": [],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o30",
+    "kind": "crypto",
+    "symbol": "BTC-USD",
+    "qty": 0.00803753,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 35239.33345705,
+    "target": null,
+    "why": "[Core bucket] Core bucket (40%): hold BTC long term; top up to 60% of the core. ETH/BTC above its 20-day: alt season on.",
+    "source": "autopilot",
+    "meta": {
+     "bucket": "core",
+     "yahoo": "BTC-USD"
+    },
+    "created": "2026-12-06T05:12:09",
+    "valid_until": "2026-12-07T05:12:09",
+    "trail_pct": null,
+    "play": "Core bucket",
+    "reserve": 501.548895198667
+   },
+   {
+    "id": "o32",
+    "kind": "crypto",
+    "symbol": "PEPE24478-USD",
+    "qty": 71501588.70800251,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 2.86e-06,
+    "target": null,
+    "why": "[Meme bucket] Meme bucket: PEPE24478 has the hottest 3-day run (+3%). Lottery ticket: stop -34.822%, take +40.0%. Stop trails 18% under the high. ETH/BTC above its 20-day: alt season on.",
+    "source": "autopilot",
+    "meta": {
+     "bucket": "meme",
+     "yahoo": "PEPE24478-USD"
+    },
+    "created": "2026-12-06T05:12:09",
+    "valid_until": "2026-12-07T05:12:09",
+    "trail_pct": 18,
+    "play": "Meme bucket",
+    "reserve": 313.46811691487414
+   }
+  ],
   "last_bar": {
    "BTC-USD": "2026-12-03T10:00:00",
    "ETH-USD": "2026-12-05T00:40:00",
@@ -1009,7 +1055,7 @@
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "trades": 0,
    "start_eq": 2089.787446099161
   },
@@ -1018,7 +1064,7 @@
    "trades": 2
   },
   "realized": -883.6948875049803,
-  "seq": 29,
+  "seq": 32,
   "deposits": [],
   "deploy_frac": 0.76,
   "equity_last": 2089.787446099161,
@@ -1059,12 +1105,13 @@
    "2026-12-04": [
     "plan_c0"
    ],
-   "2026-12-05": []
+   "2026-12-05": [],
+   "2026-12-06": []
   },
   "done": {
-   "crypto_core": "2026-12-05",
-   "crypto_news": "2026-12-05",
-   "crypto_meme": "2026-12-05",
+   "crypto_core": "2026-12-06",
+   "crypto_news": "2026-12-06",
+   "crypto_meme": "2026-12-06",
    "kai_fear": "2026-11-30",
    "kai_alt_off": "2026-12-03"
   }

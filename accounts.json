@@ -997,77 +997,82 @@
   }
  },
  "crypto": {
-  "cash": 2089.787446099161,
-  "positions": [],
-  "pending": [
+  "cash": 1268.2532569540954,
+  "positions": [
    {
     "id": "o30",
     "kind": "crypto",
     "symbol": "BTC-USD",
-    "qty": 0.00803753,
     "side": "long",
-    "entry_type": "market",
-    "price": null,
+    "qty": 0.00803753,
+    "entry": 62475.47441935167,
+    "entry_ts": "2026-12-06T05:15:00",
     "stop": 35239.33345705,
     "target": null,
+    "flat_by": null,
+    "time_stop": null,
     "why": "[Core bucket] Core bucket (40%): hold BTC long term; top up to 60% of the core. ETH/BTC above its 20-day: alt season on.",
     "source": "autopilot",
     "meta": {
      "bucket": "core",
      "yahoo": "BTC-USD"
     },
-    "created": "2026-12-06T05:12:09",
-    "valid_until": "2026-12-07T05:12:09",
-    "trail_pct": null,
+    "high": 62703.10722333379,
+    "low": 62475.47441935167,
     "play": "Core bucket",
-    "reserve": 501.548895198667
+    "init_stop": 35239.33345705,
+    "last": 61885.975515008904
    },
    {
     "id": "o32",
     "kind": "crypto",
     "symbol": "PEPE24478-USD",
-    "qty": 71501588.70800251,
     "side": "long",
-    "entry_type": "market",
-    "price": null,
-    "stop": 2.86e-06,
+    "qty": 71501588.70800251,
+    "entry": 4.3983062281664894e-06,
+    "entry_ts": "2026-12-06T05:15:00",
+    "stop": 3.7e-06,
     "target": null,
+    "flat_by": null,
+    "time_stop": null,
     "why": "[Meme bucket] Meme bucket: PEPE24478 has the hottest 3-day run (+3%). Lottery ticket: stop -34.822%, take +40.0%. Stop trails 18% under the high. ETH/BTC above its 20-day: alt season on.",
     "source": "autopilot",
     "meta": {
      "bucket": "meme",
      "yahoo": "PEPE24478-USD"
     },
-    "created": "2026-12-06T05:12:09",
-    "valid_until": "2026-12-07T05:12:09",
+    "high": 4.512177998410824e-06,
+    "low": 4.3983062281664894e-06,
     "trail_pct": 18,
     "play": "Meme bucket",
-    "reserve": 313.46811691487414
+    "init_stop": 2.86e-06,
+    "last": 4.49794414849667e-06
    }
   ],
+  "pending": [],
   "last_bar": {
-   "BTC-USD": "2026-12-03T10:00:00",
+   "BTC-USD": "2026-12-06T07:05:00",
    "ETH-USD": "2026-12-05T00:40:00",
    "LINK-USD": "2026-12-05T00:40:00",
    "SOL-USD": "2026-12-04T20:00:00",
    "XRP-USD": "2026-12-04T08:50:00",
-   "PEPE24478-USD": "2026-12-03T10:00:00",
+   "PEPE24478-USD": "2026-12-06T07:05:00",
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
    "date": "2026-12-06",
-   "trades": 0,
+   "trades": 2,
    "start_eq": 2089.787446099161
   },
   "week": {
    "key": "2026-W49",
-   "trades": 2
+   "trades": 4
   },
   "realized": -883.6948875049803,
   "seq": 32,
   "deposits": [],
   "deploy_frac": 0.76,
-  "equity_last": 2089.787446099161,
+  "equity_last": 2087.2737942726203,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

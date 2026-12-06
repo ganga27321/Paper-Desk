@@ -237,3 +237,5 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-05T00:45:12Z,crypto,SELL,crypto,ETH-USD,0.05072991,1941.340506,0.59,98.48,-31.96,4.7,stop hit,autopilot,no (sandbox)
 2026-12-05T00:45:12Z,crypto,SELL,crypto,ETH-USD,0.05020032,1941.340506,0.58,97.46,-27.25,4.6,stop hit,autopilot,no (sandbox)
 2026-12-05T00:45:13Z,crypto,SELL,crypto,LINK-USD,16.45576414,10.652035,1.05,175.29,-76.17,8.4,stop hit,autopilot,no (sandbox)
+2026-12-06T07:12:31Z,crypto,BUY,crypto,BTC-USD,0.00803753,62475.474419,3.01,502.15,,24.0,[Core bucket] Core bucket (40%): hold BTC long term; top up to 60% of the core. ETH/BTC above its 20-day: alt season on.,autopilot,no (sandbox)
+2026-12-06T07:12:32Z,crypto,BUY,crypto,PEPE24478-USD,71501588.70800251,4e-06,1.89,314.49,,15.0,"[Meme bucket] Meme bucket: PEPE24478 has the hottest 3-day run (+3%). Lottery ticket: stop -34.822%, take +40.0%. Stop trails 18% under the high. ETH/BTC above its 20-day: alt season on.",autopilot,no (sandbox)

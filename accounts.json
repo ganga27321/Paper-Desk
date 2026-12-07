@@ -697,42 +697,42 @@
   "positions": [],
   "pending": [
    {
-    "id": "o23",
+    "id": "o24",
     "kind": "future",
     "symbol": "MGC",
     "qty": 1,
     "side": "short",
     "entry_type": "stop",
-    "price": 4875.429762718122,
-    "stop": 5154.9733,
+    "price": 4873.477197266679,
+    "stop": 5153.0166,
     "target": null,
-    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.62% on its 20-day trend) agrees. Notional C$97,509 on C$5,090 equity. Sized x0.8 for a risk-off market.",
+    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.61% on its 20-day trend) agrees. Notional C$97,470 on C$5,090 equity. Sized x0.8 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "name": "Micro gold",
      "yahoo": "GC=F",
      "multiplier": 10
     },
-    "created": "2026-12-06T05:12:08",
-    "valid_until": "2026-12-07T05:12:08",
+    "created": "2026-12-07T06:21:52",
+    "valid_until": "2026-12-08T06:21:52",
     "play": "Metal trend + dollar"
    }
   ],
   "last_bar": {
-   "GC=F": "2026-12-07T04:30:00",
+   "GC=F": "2026-12-07T06:10:00",
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "trades": 0,
    "start_eq": 5090.265830705739
   },
   "week": {
-   "key": "2026-W49",
+   "key": "2026-W50",
    "trades": 0
   },
   "realized": 2105.2658307057395,
-  "seq": 23,
+  "seq": 24,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 5090.265830705739,
@@ -790,10 +790,11 @@
     "plan_b0"
    ],
    "2026-12-05": [],
-   "2026-12-06": []
+   "2026-12-06": [],
+   "2026-12-07": []
   },
   "done": {
-   "fut_daily": "2026-12-06"
+   "fut_daily": "2026-12-07"
   }
  },
  "options_aggr": {
@@ -1022,11 +1023,11 @@
      "bucket": "core",
      "yahoo": "BTC-USD"
     },
-    "high": 67560.47706482,
+    "high": 68590.00940921903,
     "low": 62475.47441935167,
     "play": "Core bucket",
     "init_stop": 35239.33345705,
-    "last": 67300.0052939225
+    "last": 68368.09239489958
    },
    {
     "id": "o32",
@@ -1051,33 +1052,56 @@
     "trail_pct": 18,
     "play": "Meme bucket",
     "init_stop": 2.86e-06,
-    "last": 5.023542921546095e-06
+    "last": 5.150644428175526e-06
    }
   ],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o33",
+    "kind": "crypto",
+    "symbol": "BTC-USD",
+    "qty": 0.00159873,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 38609.17097771,
+    "target": null,
+    "why": "[Extreme-fear buy] Crypto Fear & Greed at 6 (extreme fear): add 5% to BTC. ETH/BTC above its 20-day: alt season on.",
+    "source": "autopilot",
+    "meta": {
+     "bucket": "core",
+     "yahoo": "BTC-USD"
+    },
+    "created": "2026-12-07T06:21:53",
+    "valid_until": "2026-12-08T06:21:53",
+    "trail_pct": null,
+    "play": "Extreme-fear buy",
+    "reserve": 109.3021203544978
+   }
+  ],
   "last_bar": {
-   "BTC-USD": "2026-12-07T04:35:00",
+   "BTC-USD": "2026-12-07T06:15:00",
    "ETH-USD": "2026-12-05T00:40:00",
    "LINK-USD": "2026-12-05T00:40:00",
    "SOL-USD": "2026-12-04T20:00:00",
    "XRP-USD": "2026-12-04T08:50:00",
-   "PEPE24478-USD": "2026-12-07T04:35:00",
+   "PEPE24478-USD": "2026-12-07T06:15:00",
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
-   "date": "2026-12-06",
-   "trades": 2,
-   "start_eq": 2089.787446099161
+   "date": "2026-12-07",
+   "trades": 0,
+   "start_eq": 2168.3703683375425
   },
   "week": {
-   "key": "2026-W49",
-   "trades": 4
+   "key": "2026-W50",
+   "trades": 0
   },
   "realized": -883.6948875049803,
-  "seq": 32,
+  "seq": 35,
   "deposits": [],
   "deploy_frac": 0.76,
-  "equity_last": 2168.3703683375425,
+  "equity_last": 2186.0431101054437,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],
@@ -1116,13 +1140,14 @@
     "plan_c0"
    ],
    "2026-12-05": [],
-   "2026-12-06": []
+   "2026-12-06": [],
+   "2026-12-07": []
   },
   "done": {
-   "crypto_core": "2026-12-06",
-   "crypto_news": "2026-12-06",
+   "crypto_core": "2026-12-07",
+   "crypto_news": "2026-12-07",
    "crypto_meme": "2026-12-06",
-   "kai_fear": "2026-11-30",
+   "kai_fear": "2026-12-07",
    "kai_alt_off": "2026-12-03"
   }
  }

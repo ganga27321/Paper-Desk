@@ -477,5 +477,13 @@
     "Meme buys need their stops checked the next day: PEPE now on the avoid list."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:33",
+  "vega": "QQQ opened at 642.8, -1% and nearly 17 points under the 660 reclaim I wanted, with NVDA -4% at 128.5 and the VIX at 22.7. Nothing to buy into a falling open; no order was queued and none is added. If QQQ hasn't reclaimed 660 by 11:00, no option today.",
+  "theo": "RKT opened at 15.10, still about 12% above my 13.5 strike with 24 days left; the put is working. One put at a time, so no new order; the 14:00 and VIX-27 blocks stand.",
+  "changes": [
+   "No changes: neither trader had an option order queued; no new orders; plan_b/plan_c kept."
+  ]
  }
 }

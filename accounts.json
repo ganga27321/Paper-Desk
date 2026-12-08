@@ -3,7 +3,7 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 1538.2299380164673,
+  "cash": 856.9740388115287,
   "positions": [
    {
     "id": "o133",
@@ -27,7 +27,7 @@
     "scale_out_r": 1,
     "play": "Squeeze ORB",
     "init_stop": 6.56,
-    "last": 6.806313111984252
+    "last": 6.850079999370564
    },
    {
     "id": "o135",
@@ -50,8 +50,31 @@
     "low": 4.35,
     "scale_out_r": 1,
     "play": "ORB+VWAP",
-    "last": 4.309238060914993,
+    "last": 4.359932985178034,
     "init_stop": 3.71
+   },
+   {
+    "id": "o136",
+    "kind": "stock",
+    "symbol": "PETS",
+    "side": "long",
+    "qty": 542,
+    "entry": 1.2544208616069312,
+    "entry_ts": "2026-12-08T15:43:00",
+    "stop": 1.19,
+    "target": 1.34,
+    "flat_by": "15:50",
+    "time_stop": null,
+    "why": "[Squeeze ORB] PETS gapped +13% on 23x normal volume and is above VWAP (C$1.22); buy a break above the 15-min high C$1.24, stop under the range low C$1.19, half off at 1R, target 1.5157R. Float 13M, short interest 5%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "high": 1.2544208616069312,
+    "low": 1.2544208616069312,
+    "scale_out_r": 1,
+    "play": "Squeeze ORB",
+    "last": 1.2555625608874976
    }
   ],
   "pending": [
@@ -77,29 +100,6 @@
     "play": "Squeeze ORB",
     "scale_out_r": 1,
     "reserve": 637.55
-   },
-   {
-    "id": "o136",
-    "kind": "stock",
-    "symbol": "PETS",
-    "qty": 542,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 1.25,
-    "stop": 1.19,
-    "target": 1.34,
-    "why": "[Squeeze ORB] PETS gapped +13% on 23x normal volume and is above VWAP (C$1.22); buy a break above the 15-min high C$1.24, stop under the range low C$1.19, half off at 1R, target 1.5157R. Float 13M, short interest 5%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-08T14:53:54",
-    "valid_until": "2026-12-08T20:53:54",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 677.5
    }
   ],
   "last_bar": {
@@ -178,25 +178,25 @@
    "BHFAM": "2026-12-07T20:59:00",
    "ANTD": "2026-12-07T20:59:00",
    "ANTY": "2026-12-07T20:59:00",
-   "CHGA": "2026-12-08T15:38:00",
-   "DBI": "2026-12-08T15:38:00",
-   "EPRX": "2026-12-08T15:38:00",
-   "PETS": "2026-12-08T15:37:00"
+   "CHGA": "2026-12-08T15:43:00",
+   "DBI": "2026-12-08T15:43:00",
+   "EPRX": "2026-12-08T15:43:00",
+   "PETS": "2026-12-08T15:43:00"
   },
   "day": {
    "date": "2026-12-08",
-   "trades": 2,
+   "trades": 3,
    "start_eq": 3183.0329780164675
   },
   "week": {
    "key": "2026-W50",
-   "trades": 3
+   "trades": 4
   },
   "realized": 275.3964899672407,
   "seq": 136,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3119.1352796192296,
+  "equity_last": 3131.800937632646,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

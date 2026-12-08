@@ -1,0 +1,461 @@
+{
+ "date": "2026-12-08",
+ "market_view": "Pre-market 6:40 ET Tuesday. Monday: SPY 721.14 (-1.0%), QQQ 644.16 (-1.6%), IWM -1.6%; Nvidia's delayed 10-Q and Tesla's -10% on the stalled SpaceX merger led the losers. This morning futures are flat (S&P +0.1%, Nasdaq flat), NVDA +2% pre-market (133.5) and HSBC calls the chip sell-off a year-end rally setup. VIX 22.3 (-4%), 10-year 5.00%, WTI US$82.4 (+1.5%), gold US$3,808, silver US$45.7, BTC ~US$47,900 (-9% in 5 days), Crypto Fear & Greed 7. Lululemon reports after the close; Wednesday stacks the BoC, the Fed (hike priced) and Broadcom; CPI Thursday.",
+ "tabled": [
+  "GC=F",
+  "SI=F",
+  "BTC-USD"
+ ],
+ "events": [
+  {
+   "name": "Mon Dec 7 close",
+   "status": "released",
+   "actual": "SPY 721.14 (-1.0%), QQQ 644.16 (-1.6%), IWM 271.44 (-1.6%); NVDA 130.87, TSLA -10%",
+   "reaction": "Futures flat this morning, NVDA +2% pre-market"
+  },
+  {
+   "name": "Overnight: Samsung near a ~US$15B deal for Modexus (MOD)",
+   "status": "released",
+   "actual": "Reported Monday evening",
+   "reaction": "MOD +3.8% pre-market to 196.3"
+  },
+  {
+   "name": "Overnight: HSBC sees a year-end rally after the Nvidia/Broadcom/Micron sell-off",
+   "status": "released",
+   "actual": "Strategist note",
+   "reaction": "Chips firmer pre-market"
+  },
+  {
+   "name": "Today after the close: Lululemon, AeroVironment report",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Wed Dec 9: BoC 9:45, Fed 14:00 (25 bp hike ~95% priced), Broadcom after the close",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Thu Dec 10, 8:30 ET: US November CPI",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  }
+ ],
+ "scenarios": [
+  {
+   "if": "NVDA holds its pre-market gain above 133 past 10:30",
+   "then": "the chip flush may be done for now: KLAC holders hold, no new chip buys before the Fed"
+  },
+  {
+   "if": "SPY reclaims 728 (Friday's close) and holds into the afternoon",
+   "then": "Dax may take two setups; Sam's falling-market rule stays on until 734"
+  },
+  {
+   "if": "SPY loses 715",
+   "then": "no new buys anywhere; stops do the work"
+  },
+  {
+   "if": "VIX over 25 before the Fed",
+   "then": "no new options or swing buys until after Wednesday"
+  },
+  {
+   "if": "BTC loses US$44,000",
+   "then": "Kai's stops handle it; no crypto buys"
+  }
+ ],
+ "news_tickers": [
+  "NVDA",
+  "TSLA",
+  "MOD",
+  "LULU",
+  "AVAV",
+  "AVGO",
+  "S",
+  "RKT"
+ ],
+ "levels": {
+  "QQQ": {
+   "stop": 630,
+   "target": 675
+  },
+  "SPY": {
+   "stop": 712
+  },
+  "IWM": {
+   "stop": 262
+  },
+  "RKT": {
+   "stop": 13.4
+  },
+  "TRGP": {
+   "stop": 275
+  },
+  "KLAC": {
+   "stop": 130
+  },
+  "BOX": {
+   "stop": 46.5
+  },
+  "GC=F": {
+   "stop": 3650
+  },
+  "BTC-USD": {
+   "stop": 40500,
+   "no_buy_above": 52000
+  },
+  "ETH-USD": {
+   "stop": 1240,
+   "no_buy_above": 1600
+  }
+ },
+ "avoid": {
+  "NVDA": "10-Q delayed on material weaknesses: no trade until it files",
+  "MOD": "pinned to a reported Samsung takeover",
+  "ZS": "pinned to CrowdStrike's all-stock takeover",
+  "ANT": "under three weeks of history, no levels for stops",
+  "PEPE24478-USD": "meme buys stay off while Fear & Greed is in single digits",
+  "XRP-USD": "no new crypto buys this week (review lesson); the overnight buy is not added to"
+ },
+ "limits": {
+  "day": {
+   "max_day_loss_pct": 3,
+   "max_trades_day": 2
+  },
+  "swing": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "options_aggr": {
+   "max_day_loss_pct": 8,
+   "max_trades_day": 1
+  },
+  "options_safe": {
+   "max_trades_day": 1
+  },
+  "futures": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "crypto": {
+   "max_day_loss_pct": 5,
+   "max_trades_day": 0
+  }
+ },
+ "shared_notes": [
+  "Option orders go live at 9:45 ET; Vega and Theo meet at 9:31 first.",
+  "Lululemon tonight, then the BoC, the Fed and Broadcom tomorrow and CPI Thursday: keep risk small into it.",
+  "Crypto trades are capped at zero today: the bot bought XRP overnight despite the stand-aside lesson."
+ ],
+ "traders": {
+  "day": {
+   "view": "Dax: The overnight BHFAM range break lost C$19; the 23-hour session gives thin prints, so I trade regular hours only from now. Flat with C$3,183. Futures are flat after Monday's -1%, NVDA is +2% pre: I want clean opening-range breaks above VWAP on names with their own news, two trades max.",
+   "playbook": [
+    {
+     "if": "a gapper holds VWAP and breaks its 15-minute high on 3x+ volume after 9:45",
+     "then": "buy the break, stop under the range low, half at 1R"
+    },
+    {
+     "if": "a microcap gaps 40%+",
+     "then": "wait for the first pullback to hold"
+    },
+    {
+     "if": "a trade reaches 1R",
+     "then": "sell half, stop to breakeven"
+    },
+    {
+     "if": "11:30-13:30",
+     "then": "no new entries"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:30"
+     },
+     "note": "Late day: no new entries; flat by 15:50",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 3
+     },
+     "note": "Down 3%: stand aside",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 3% on the day, two losers, or VIX over 25: stand aside.",
+   "lessons_applied": [
+    "Microcap squeezes gapping 40%+ fail in the first five minutes: wait for the first pullback.",
+    "ORB+VWAP beat Squeeze ORB last week: fewer, cleaner range breaks above VWAP."
+   ]
+  },
+  "swing": {
+   "view": "Sam: Still five positions and C$655 cash. Monday hurt the small caps (IWM -1.6%) and KLAC (C$200); BOX sits right on its breakeven stop, RKT (C$21.55) under its buy, TRGP flat. SPY is under its 20-day, so the falling-market rule stays on: no new play.",
+   "playbook": [
+    {
+     "if": "BOX loses its breakeven stop",
+     "then": "the stop sells it; the slot stays empty until SPY reclaims 734"
+    },
+    {
+     "if": "KLAC holds with NVDA's bounce",
+     "then": "hold; no add"
+    },
+    {
+     "if": "SPY closes over 734",
+     "then": "falling-market rule off"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "BOX"
+     },
+     "note": "BOX out at breakeven: no replacement today",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 25
+     },
+     "note": "Fear back up: no new buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 25 or a 4% day loss: no new buys, stops stay.",
+   "lessons_applied": [
+    "Don't open a new play in a falling market: SPY is under its 20-day.",
+    "When fully invested, a new setup needs a planned sale."
+   ]
+  },
+  "long": {
+   "view": "Lena: Eight holdings, C$946 cash. KLAC (five shares over three lots) bounces with NVDA pre-market; BNS and RY wait on Wednesday's Bank of Canada; AAPL, SHEL and PBA are up on their buys. No sale named, so no buy.",
+   "playbook": [
+    {
+     "if": "KLAC falls 8%+ on chip news",
+     "then": "hold; the 18% stop decides"
+    },
+    {
+     "if": "the BoC hikes Wednesday",
+     "then": "banks noted; no trade"
+    },
+    {
+     "if": "any stop is hit",
+     "then": "no replacement the same day"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "10:00"
+     },
+     "note": "No buy until a sale is named",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 28
+     },
+     "note": "Fear spike: stops stay",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 28: no buys this week.",
+   "lessons_applied": [
+    "Stops about 18% under the buy: never tightened on one day's news.",
+    "When cash drops under one position's size, name the next sale before tabling a new buy."
+   ]
+  },
+  "futures": {
+   "view": "Fox: Flat at C$5,090. Gold is back to US$3,808 and my short waits far below at the 20-day low; crude bounced 1.5% to US$82.4 but its trend is still down. Nothing fires before the Fed unless a trend does.",
+   "playbook": [
+    {
+     "if": "gold closes above its 50-day EMA",
+     "then": "the short order is wrong: cancel it at tomorrow's meeting"
+    },
+    {
+     "if": "crude's 20-day EMA crosses under the 50-day",
+     "then": "one-contract short setup"
+    },
+    {
+     "if": "nothing fires",
+     "then": "flat into the Fed"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "12:00"
+     },
+     "note": "No signal by noon: flat for the day",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 4
+     },
+     "note": "Down 4%: no new futures",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 4% on the day: no new futures.",
+   "lessons_applied": [
+    "A big open futures gain is not banked until the trailing stop locks it.",
+    "After a big win, risk the next trade small."
+   ]
+  },
+  "options_aggr": {
+   "view": "Vega: The bot bought two SentinelOne Dec 18 34 calls on Monday's earnings-gap rule; they're marked about US$1.56 against US$2.13 paid, and cyber sold off with tech. Ten days to expiry, so the engine's exit-before-expiry rule matters. No second option: if QQQ reclaims 660 that's the only new call.",
+   "playbook": [
+    {
+     "if": "S reclaims its gap-day midpoint",
+     "then": "let the calls work; half off at +100%"
+    },
+    {
+     "if": "QQQ reclaims 660 after 10:00",
+     "then": "one call, two contracts on a cheaper strike"
+    },
+    {
+     "if": "nothing qualifies by 11:00",
+     "then": "no new option"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "11:00"
+     },
+     "note": "No setup by 11: no new option",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 25
+     },
+     "note": "Fear spike: no new options",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 12% on the day or VIX over 25: no new options.",
+   "lessons_applied": [
+    "A momentum call needs a real price move (5%+ in 5 days), not just volume.",
+    "One contract times a risk-off mood cut rounds to zero: plan two contracts on a cheaper strike."
+   ]
+  },
+  "options_safe": {
+   "view": "Theo: RKT Dec 31 13.5P (sold US$0.10) is marked about US$0.33 with RKT near US$15.1, 11% above the strike, 23 days left. A 5% 10-year still weighs on RKT; it only matters under 13.5 at expiry. One put at a time.",
+   "playbook": [
+    {
+     "if": "RKT holds above 14",
+     "then": "let the put decay"
+    },
+    {
+     "if": "RKT closes under 13.5 at expiry",
+     "then": "take the 100 shares and sell covered calls"
+    },
+    {
+     "if": "VIX over 27",
+     "then": "no new put"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "One put open: no second put",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 27
+     },
+     "note": "Fear spike: keep the cash",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 27 or RKT under 13.5: no new put.",
+   "lessons_applied": [
+    "A put sold on a fast-rising stock can show a paper loss within days; judge it by distance to the strike.",
+    "One put at a time with C$3,000."
+   ]
+  },
+  "crypto": {
+   "view": "Kai: The bot bought XRP overnight on the news bucket, against the review's stand-aside lesson, and it's barely moved. BTC (two lots) and ETH sit above their buys; PEPE is near its stop. Fear & Greed 7. No more crypto trades today: the cap is zero and XRP is on the avoid list; stops handle exits.",
+   "playbook": [
+    {
+     "if": "BTC loses US$44,000",
+     "then": "stops handle exits; no new buys"
+    },
+    {
+     "if": "XRP hits its stop",
+     "then": "the stop sells it"
+    },
+    {
+     "if": "BTC reclaims US$52,000",
+     "then": "noted; a bounce isn't a buy this week"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "price_above",
+      "symbol": "BTC-USD",
+      "level": 52000
+     },
+     "note": "A bounce isn't a buy",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "price_below",
+      "symbol": "BTC-USD",
+      "level": 44000
+     },
+     "note": "Deeper flush: no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 5% on the day: no buys.",
+   "lessons_applied": [
+    "When BTC falls 15%+ in a week on a structural scare, stand aside: no more buys this week.",
+    "Meme buys need their stops checked the next day."
+   ]
+  }
+ }
+}

@@ -708,33 +708,33 @@
   "positions": [],
   "pending": [
    {
-    "id": "o24",
+    "id": "o25",
     "kind": "future",
     "symbol": "MGC",
     "qty": 1,
     "side": "short",
     "entry_type": "stop",
-    "price": 4873.477197266679,
-    "stop": 5153.0166,
+    "price": 4886.732756617508,
+    "stop": 5168.021,
     "target": null,
-    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.61% on its 20-day trend) agrees. Notional C$97,470 on C$5,090 equity. Sized x0.8 for a risk-off market.",
+    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.58% on its 20-day trend) agrees. Notional C$97,735 on C$5,090 equity. Sized x0.8 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "name": "Micro gold",
      "yahoo": "GC=F",
      "multiplier": 10
     },
-    "created": "2026-12-07T06:21:52",
-    "valid_until": "2026-12-08T06:21:52",
+    "created": "2026-12-08T05:05:33",
+    "valid_until": "2026-12-09T05:05:33",
     "play": "Metal trend + dollar"
    }
   ],
   "last_bar": {
-   "GC=F": "2026-12-08T03:10:00",
+   "GC=F": "2026-12-08T04:55:00",
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "trades": 0,
    "start_eq": 5090.265830705739
   },
@@ -743,7 +743,7 @@
    "trades": 0
   },
   "realized": 2105.2658307057395,
-  "seq": 24,
+  "seq": 25,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 5090.265830705739,
@@ -804,10 +804,11 @@
    "2026-12-06": [],
    "2026-12-07": [
     "plan_b0"
-   ]
+   ],
+   "2026-12-08": []
   },
   "done": {
-   "fut_daily": "2026-12-07"
+   "fut_daily": "2026-12-08"
   }
  },
  "options_aggr": {
@@ -1073,7 +1074,7 @@
     "low": 62475.47441935167,
     "play": "Core bucket",
     "init_stop": 35239.33345705,
-    "last": 66765.85196421761
+    "last": 67367.13533508684
    },
    {
     "id": "o32",
@@ -1098,7 +1099,7 @@
     "trail_pct": 18,
     "play": "Meme bucket",
     "init_stop": 2.86e-06,
-    "last": 5.134967995048032e-06
+    "last": 5.121852993774674e-06
    },
    {
     "id": "o33",
@@ -1122,33 +1123,78 @@
     "low": 68222.11468060082,
     "play": "Extreme-fear buy",
     "init_stop": 38609.17097771,
-    "last": 66765.85196421761
+    "last": 67367.13533508684
    }
   ],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o36",
+    "kind": "crypto",
+    "symbol": "ETH-USD",
+    "qty": 0.16905776,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 1161.8900795,
+    "target": null,
+    "why": "[Core bucket] Core bucket (40%): hold ETH long term; top up to 40% of the core. ETH/BTC above its 20-day: alt season on.",
+    "source": "autopilot",
+    "meta": {
+     "bucket": "core",
+     "yahoo": "ETH-USD"
+    },
+    "created": "2026-12-08T05:05:34",
+    "valid_until": "2026-12-09T05:05:34",
+    "trail_pct": null,
+    "play": "Core bucket",
+    "reserve": 347.8051796548868
+   },
+   {
+    "id": "o37",
+    "kind": "crypto",
+    "symbol": "XRP-USD",
+    "qty": 256.46312872,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 0.93061916,
+    "target": null,
+    "why": "[News bucket] News bucket (autopilot): XRP is moving +8% in 3 days, the strongest of the news list. Stop -17.411%, take profit +20.0%. Stop trails 12% under the high. ETH/BTC above its 20-day: alt season on.",
+    "source": "autopilot",
+    "meta": {
+     "bucket": "news",
+     "yahoo": "XRP-USD"
+    },
+    "created": "2026-12-08T05:05:34",
+    "valid_until": "2026-12-09T05:05:34",
+    "trail_pct": 12,
+    "play": "News bucket",
+    "reserve": 288.9846128459129
+   }
+  ],
   "last_bar": {
-   "BTC-USD": "2026-12-08T03:15:00",
+   "BTC-USD": "2026-12-08T05:00:00",
    "ETH-USD": "2026-12-05T00:40:00",
    "LINK-USD": "2026-12-05T00:40:00",
    "SOL-USD": "2026-12-04T20:00:00",
    "XRP-USD": "2026-12-04T08:50:00",
-   "PEPE24478-USD": "2026-12-08T03:15:00",
+   "PEPE24478-USD": "2026-12-08T05:00:00",
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
-   "date": "2026-12-07",
-   "trades": 1,
-   "start_eq": 2168.3703683375425
+   "date": "2026-12-08",
+   "trades": 0,
+   "start_eq": 2169.0615813617505
   },
   "week": {
    "key": "2026-W50",
    "trades": 1
   },
   "realized": -883.6948875049803,
-  "seq": 35,
+  "seq": 37,
   "deposits": [],
   "deploy_frac": 0.76,
-  "equity_last": 2169.0615813617505,
+  "equity_last": 2173.91796083017,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],
@@ -1188,11 +1234,12 @@
    ],
    "2026-12-05": [],
    "2026-12-06": [],
-   "2026-12-07": []
+   "2026-12-07": [],
+   "2026-12-08": []
   },
   "done": {
-   "crypto_core": "2026-12-07",
-   "crypto_news": "2026-12-07",
+   "crypto_core": "2026-12-08",
+   "crypto_news": "2026-12-08",
    "crypto_meme": "2026-12-06",
    "kai_fear": "2026-12-07",
    "kai_alt_off": "2026-12-03"

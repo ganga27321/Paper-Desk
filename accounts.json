@@ -3,32 +3,8 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 218.14893881152875,
+  "cash": 1154.129196824545,
   "positions": [
-   {
-    "id": "o133",
-    "kind": "stock",
-    "symbol": "DBI",
-    "side": "long",
-    "qty": 143,
-    "entry": 7.19,
-    "entry_ts": "2026-12-08T15:14:00",
-    "stop": 6.56,
-    "target": 8.14,
-    "flat_by": "15:50",
-    "time_stop": null,
-    "why": "[Squeeze ORB] DBI gapped +21% on 21x normal volume and is above VWAP (C$6.80); buy a break above the 15-min high C$7.18, stop under the range low C$6.56, half off at 1R, target 1.5157R. Float 29M, short interest 38%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "high": 7.19,
-    "low": 7.19,
-    "scale_out_r": 1,
-    "play": "Squeeze ORB",
-    "init_stop": 6.56,
-    "last": 6.57268294161986
-   },
    {
     "id": "o135",
     "kind": "stock",
@@ -50,7 +26,7 @@
     "low": 4.35,
     "scale_out_r": 1,
     "play": "ORB+VWAP",
-    "last": 4.55886435029106,
+    "last": 4.50271556209745,
     "init_stop": 3.71
    },
    {
@@ -74,7 +50,7 @@
     "low": 1.2544208616069312,
     "scale_out_r": 1,
     "play": "Squeeze ORB",
-    "last": 1.2367752985703646,
+    "last": 1.2500735327675159,
     "init_stop": 1.19
    },
    {
@@ -99,7 +75,7 @@
     "scale_out_r": 1,
     "play": "Squeeze ORB",
     "init_stop": 1.76,
-    "last": 2.0579691584882767
+    "last": 2.0542926478187837
    }
   ],
   "pending": [],
@@ -179,10 +155,10 @@
    "BHFAM": "2026-12-07T20:59:00",
    "ANTD": "2026-12-07T20:59:00",
    "ANTY": "2026-12-07T20:59:00",
-   "CHGA": "2026-12-08T16:23:00",
-   "DBI": "2026-12-08T16:23:00",
-   "EPRX": "2026-12-08T16:23:00",
-   "PETS": "2026-12-08T16:23:00"
+   "CHGA": "2026-12-08T16:29:00",
+   "DBI": "2026-12-08T16:29:00",
+   "EPRX": "2026-12-08T16:29:00",
+   "PETS": "2026-12-08T16:29:00"
   },
   "day": {
    "date": "2026-12-08",
@@ -193,11 +169,11 @@
    "key": "2026-W50",
    "trades": 5
   },
-  "realized": 275.3964899672407,
+  "realized": 183.2067479802568,
   "seq": 136,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 3111.2030929692,
+  "equity_last": 3105.436959311921,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

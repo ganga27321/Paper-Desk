@@ -880,3 +880,4 @@
 {"ts": "2026-12-08T15:19:12Z", "event": "open", "trader": "day", "symbol": "EPRX", "kind": "stock", "qty": 141, "price": 4.35, "at": "2026-12-08T15:18:00"}
 {"ts": "2026-12-08T15:19:13Z", "event": "open", "trader": "options_aggr", "symbol": "BAH 2026-12-18 115C", "kind": "option", "qty": 1, "price": 3.426143932342529, "at": "2026-12-08T15:19:13"}
 {"ts": "2026-12-08T15:44:33Z", "event": "open", "trader": "day", "symbol": "PETS", "kind": "stock", "qty": 542, "price": 1.2544208616069312, "at": "2026-12-08T15:43:00"}
+{"ts": "2026-12-08T15:49:30Z", "event": "open", "trader": "day", "symbol": "CHGA", "kind": "stock", "qty": 311, "price": 2.05, "at": "2026-12-08T15:46:00"}

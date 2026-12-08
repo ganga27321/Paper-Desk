@@ -457,5 +457,13 @@
     "Meme buys need their stops checked the next day."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "vega": "QQQ opened 646.5 (+0.6%), still well short of the 660 reclaim, and VIX is 22.5. My two S Dec 18 34 calls get help from S +2.3% at 32.64, still under the strike; the engine's half-off and exit-before-expiry rules run them. No order queued and none added.",
+  "theo": "RKT opened 15.28 (+1.2%), 13% above my 13.5 strike with 23 days left; the put keeps decaying. One put at a time: nothing new.",
+  "changes": [
+   "No changes: no option orders were queued; no new orders; plan_b/plan_c kept."
+  ]
  }
 }

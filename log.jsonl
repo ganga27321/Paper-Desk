@@ -886,3 +886,4 @@
 {"ts": "2026-12-08T17:05:31Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}
 {"ts": "2026-12-08T18:36:51Z", "event": "close", "trader": "day", "symbol": "PETS", "kind": "stock", "price": 1.34, "pnl": 44.93, "why": "target hit"}
 {"ts": "2026-12-08T19:07:21Z", "event": "plan_activated", "trader": "options_safe", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:00"}, "note": "One put open: no second put"}
+{"ts": "2026-12-08T20:23:03Z", "event": "close", "trader": "day", "symbol": "CHGA", "kind": "stock", "price": 1.76, "pnl": -91.28, "why": "stop hit"}

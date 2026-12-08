@@ -74,6 +74,29 @@
     "play": "ORB+VWAP",
     "scale_out_r": 1,
     "reserve": 613.3499999999999
+   },
+   {
+    "id": "o136",
+    "kind": "stock",
+    "symbol": "PETS",
+    "qty": 542,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 1.25,
+    "stop": 1.19,
+    "target": 1.34,
+    "why": "[Squeeze ORB] PETS gapped +13% on 23x normal volume and is above VWAP (C$1.22); buy a break above the 15-min high C$1.24, stop under the range low C$1.19, half off at 1R, target 1.5157R. Float 13M, short interest 5%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-08T14:53:54",
+    "valid_until": "2026-12-08T20:53:54",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 677.5
    }
   ],
   "last_bar": {
@@ -151,7 +174,10 @@
    "EBON": "2026-12-04T19:46:00",
    "BHFAM": "2026-12-07T20:59:00",
    "ANTD": "2026-12-07T20:59:00",
-   "ANTY": "2026-12-07T20:59:00"
+   "ANTY": "2026-12-07T20:59:00",
+   "CHGA": "2026-12-08T14:52:00",
+   "DBI": "2026-12-08T14:52:00",
+   "EPRX": "2026-12-08T14:52:00"
   },
   "day": {
    "date": "2026-12-08",
@@ -163,7 +189,7 @@
    "trades": 1
   },
   "realized": 275.3964899672407,
-  "seq": 135,
+  "seq": 136,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 3183.0329780164675,

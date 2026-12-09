@@ -904,3 +904,4 @@
 {"ts": "2026-12-09T15:03:50Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy until a sale is named"}
 {"ts": "2026-12-09T15:08:51Z", "event": "close", "trader": "day", "symbol": "SPWR", "kind": "stock", "price": 8.13, "pnl": -5.11, "why": "stop hit"}
 {"ts": "2026-12-09T16:05:17Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No new option today"}
+{"ts": "2026-12-09T16:50:49Z", "event": "halt", "trader": "options_aggr", "reason": "day loss -8.5% hit the 8% limit"}

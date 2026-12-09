@@ -260,3 +260,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-09T15:03:50Z,swing,BUY,stock,S,7,47.54374,0.17,332.81,,11.4,"[Earnings gap-and-hold] S reported 2026-12-03 (beat by 20%), gapped +9.9% and has held above the gap-day midpoint for 3 sessions. Stop under the gap-day low C$40.68, half off at 1R, out after 7 trading days if the drift stalls. Sized x0.6 for a risk-off market.",autopilot,yes
 2026-12-09T15:08:51Z,day,SELL,stock,SPWR,4,8.13,0.07,32.52,-5.11,1.1,stop hit,autopilot,yes
 2026-12-09T17:05:31Z,options_aggr,SELL_TO_CLOSE,option,S 2026-12-18 34C,2,0.924534,1.98,184.91,-243.78,6.8,option stop (-50%),autopilot,yes
+2026-12-09T17:35:56Z,options_aggr,SELL_TO_CLOSE,option,BAH 2026-12-18 115C,1,1.07067,0.99,107.07,-236.54,4.0,option stop (-51%),autopilot,yes

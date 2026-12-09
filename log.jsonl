@@ -899,3 +899,6 @@
 {"ts": "2026-12-09T14:48:41Z", "event": "close", "trader": "swing", "symbol": "BOX", "kind": "stock", "price": 69.41203199078063, "pnl": -0.24, "why": "stop hit"}
 {"ts": "2026-12-09T14:48:59Z", "event": "order", "trader": "swing", "symbol": "S", "kind": "stock", "qty": 7, "type": "market", "price": null, "why": "[Earnings gap-and-hold] S reported 2026-12-03 (beat by 20%), gapped +9.9% and has held above the gap-day midpoint for 3 sessions. Stop under the gap-day low C$40.68, half off at 1R, out after 7 trading days if the drift stalls. Sized x0.6 for a risk-off market.", "source": "autopilot"}
 {"ts": "2026-12-09T14:53:45Z", "event": "open", "trader": "day", "symbol": "SPWR", "kind": "stock", "qty": 4, "price": 9.39, "at": "2026-12-09T14:49:00"}
+{"ts": "2026-12-09T15:03:50Z", "event": "open", "trader": "day", "symbol": "NUS", "kind": "stock", "qty": 228, "price": 7.44, "at": "2026-12-09T14:59:00"}
+{"ts": "2026-12-09T15:03:50Z", "event": "open", "trader": "swing", "symbol": "S", "kind": "stock", "qty": 7, "price": 47.54374017267992, "at": "2026-12-09T14:50:00"}
+{"ts": "2026-12-09T15:03:50Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy until a sale is named"}

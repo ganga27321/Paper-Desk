@@ -3,8 +3,33 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2995.510108372987,
-  "positions": [],
+  "cash": 2957.874988372987,
+  "positions": [
+   {
+    "id": "o139",
+    "kind": "stock",
+    "symbol": "SPWR",
+    "side": "long",
+    "qty": 4,
+    "entry": 9.39,
+    "entry_ts": "2026-12-09T14:49:00",
+    "stop": 8.13,
+    "target": 11.3,
+    "flat_by": "15:50",
+    "time_stop": null,
+    "why": "[Squeeze ORB] SPWR gapped +11% on 4x normal volume and is above VWAP (C$8.92); buy a break above the 15-min high C$9.38, stop under the range low C$8.13, half off at 1R, target 1.5157R. Float 3M, short interest 8%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "high": 9.571925718704733,
+    "low": 9.39,
+    "scale_out_r": 1,
+    "play": "Squeeze ORB",
+    "init_stop": 8.13,
+    "last": 8.818928640151285
+   }
+  ],
   "pending": [
    {
     "id": "o137",
@@ -51,29 +76,6 @@
     "play": "Squeeze ORB",
     "scale_out_r": 1,
     "reserve": 1259.52
-   },
-   {
-    "id": "o139",
-    "kind": "stock",
-    "symbol": "SPWR",
-    "qty": 4,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 9.39,
-    "stop": 8.13,
-    "target": 11.3,
-    "why": "[Squeeze ORB] SPWR gapped +11% on 4x normal volume and is above VWAP (C$8.92); buy a break above the 15-min high C$9.38, stop under the range low C$8.13, half off at 1R, target 1.5157R. Float 3M, short interest 8%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-09T14:48:41",
-    "valid_until": "2026-12-09T20:48:41",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 37.56
    }
   ],
   "last_bar": {
@@ -155,22 +157,25 @@
    "CHGA": "2026-12-08T20:21:00",
    "DBI": "2026-12-08T16:29:00",
    "EPRX": "2026-12-08T20:52:00",
-   "PETS": "2026-12-08T18:35:00"
+   "PETS": "2026-12-08T18:35:00",
+   "ACTG": "2026-12-09T14:51:00",
+   "NUS": "2026-12-09T14:52:00",
+   "SPWR": "2026-12-09T14:52:00"
   },
   "day": {
    "date": "2026-12-09",
-   "trades": 0,
+   "trades": 1,
    "start_eq": 2995.510108372987
   },
   "week": {
    "key": "2026-W50",
-   "trades": 5
+   "trades": 6
   },
   "realized": 93.79155253774184,
   "seq": 139,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2995.510108372987,
+  "equity_last": 2993.150702933592,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

@@ -466,5 +466,13 @@
         "Meme buys need their stops checked the next day."
       ]
     }
+  },
+  "options_convene": {
+    "time_et": "09:32",
+    "vega": "Two stops yesterday and a CPI open after a hiking Fed: I sit out, as planned. No option orders to place; Plan B and C stand.",
+    "theo": "The RKT 13.5P is marked about US$0.22 last trade, 21 days left, strike still well below RKT. One put at a time: no new order, Plan B and C stand.",
+    "changes": [
+      "No changes: neither trader had option orders to place; the open RKT put runs on its rules."
+    ]
   }
 }

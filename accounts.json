@@ -26,58 +26,11 @@
     "low": 5.57,
     "scale_out_r": 1,
     "play": "ORB+VWAP",
-    "last": 5.116142786607725,
+    "last": 5.0727137549693,
     "init_stop": 4.91
    }
   ],
-  "pending": [
-   {
-    "id": "o140",
-    "kind": "stock",
-    "symbol": "ACIU",
-    "qty": 300,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 3.47,
-    "stop": 3.19,
-    "target": 3.89,
-    "why": "[Squeeze ORB] ACIU gapped +12% on 157x normal volume and is above VWAP (C$3.32); buy a break above the 15-min high C$3.46, stop under the range low C$3.19, half off at 1R, target 1.5157R. Float 27M, short interest 6%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-10T14:48:46",
-    "valid_until": "2026-12-10T20:48:46",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 1041.0
-   },
-   {
-    "id": "o141",
-    "kind": "stock",
-    "symbol": "ZH",
-    "qty": 300,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 4.73,
-    "stop": 4.45,
-    "target": 5.15,
-    "why": "[Squeeze ORB] ZH gapped +13% on 55x normal volume and is above VWAP (C$4.56); buy a break above the 15-min high C$4.72, stop under the range low C$4.45, half off at 1R, target 1.5157R. Float 29M, short interest 1%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-10T14:48:46",
-    "valid_until": "2026-12-10T20:48:46",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 1419.0000000000002
-   }
-  ],
+  "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -161,9 +114,9 @@
    "ACTG": "2026-12-09T20:17:00",
    "NUS": "2026-12-09T20:52:00",
    "SPWR": "2026-12-09T15:07:00",
-   "ACIU": "2026-12-10T20:11:00",
-   "LAES": "2026-12-10T20:11:00",
-   "ZH": "2026-12-10T20:11:00"
+   "ACIU": "2026-12-10T20:15:00",
+   "LAES": "2026-12-10T20:16:00",
+   "ZH": "2026-12-10T20:16:00"
   },
   "day": {
    "date": "2026-12-10",
@@ -178,7 +131,7 @@
   "seq": 143,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2922.3030254434143,
+  "equity_last": 2918.394412595956,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

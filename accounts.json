@@ -3,8 +3,32 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2964.152774648719,
-  "positions": [],
+  "cash": 2461.850174648719,
+  "positions": [
+   {
+    "id": "o142",
+    "kind": "stock",
+    "symbol": "LAES",
+    "side": "long",
+    "qty": 90,
+    "entry": 5.57,
+    "entry_ts": "2026-12-10T14:57:00",
+    "stop": 4.91,
+    "target": 6.57,
+    "flat_by": "15:50",
+    "time_stop": null,
+    "why": "[ORB+VWAP] LAES gapped +14% on 12x normal volume and is above VWAP (C$5.24); buy a break above the 15-min high C$5.56, stop under the range low C$4.91, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "high": 5.57,
+    "low": 5.57,
+    "scale_out_r": 1,
+    "play": "ORB+VWAP",
+    "last": 5.490524029148389
+   }
+  ],
   "pending": [
    {
     "id": "o140",
@@ -51,29 +75,6 @@
     "play": "Squeeze ORB",
     "scale_out_r": 1,
     "reserve": 1419.0000000000002
-   },
-   {
-    "id": "o142",
-    "kind": "stock",
-    "symbol": "LAES",
-    "qty": 90,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 5.57,
-    "stop": 4.91,
-    "target": 6.57,
-    "why": "[ORB+VWAP] LAES gapped +14% on 12x normal volume and is above VWAP (C$5.24); buy a break above the 15-min high C$5.56, stop under the range low C$4.91, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-10T14:48:46",
-    "valid_until": "2026-12-10T20:48:46",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "ORB+VWAP",
-    "scale_out_r": 1,
-    "reserve": 501.3
    }
   ],
   "last_bar": {
@@ -159,24 +160,24 @@
    "ACTG": "2026-12-09T20:17:00",
    "NUS": "2026-12-09T20:52:00",
    "SPWR": "2026-12-09T15:07:00",
-   "ACIU": "2026-12-10T14:52:00",
-   "LAES": "2026-12-10T14:52:00",
-   "ZH": "2026-12-10T14:52:00"
+   "ACIU": "2026-12-10T14:57:00",
+   "LAES": "2026-12-10T14:57:00",
+   "ZH": "2026-12-10T14:57:00"
   },
   "day": {
    "date": "2026-12-10",
-   "trades": 0,
+   "trades": 1,
    "start_eq": 2964.152774648719
   },
   "week": {
    "key": "2026-W50",
-   "trades": 7
+   "trades": 8
   },
   "realized": 65.90197881347389,
   "seq": 143,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2964.152774648719,
+  "equity_last": 2955.997337272074,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],
@@ -264,7 +265,8 @@
    "dax_chase_RETO": "2026-11-27",
    "dax_chase_BKYI": "2026-12-03",
    "dax_chase_RSI": "2026-12-03",
-   "dax_chase_JLHL": "2026-12-07"
+   "dax_chase_JLHL": "2026-12-07",
+   "dax_chase_LICN": "2026-12-10"
   }
  },
  "swing": {

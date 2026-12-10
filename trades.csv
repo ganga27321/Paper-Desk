@@ -262,3 +262,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-09T17:05:31Z,options_aggr,SELL_TO_CLOSE,option,S 2026-12-18 34C,2,0.924534,1.98,184.91,-243.78,6.8,option stop (-50%),autopilot,yes
 2026-12-09T17:35:56Z,options_aggr,SELL_TO_CLOSE,option,BAH 2026-12-18 115C,1,1.07067,0.99,107.07,-236.54,4.0,option stop (-51%),autopilot,yes
 2026-12-09T20:53:48Z,day,SELL,stock,NUS,228,7.354777,3.35,1676.89,-22.78,56.5,flat by 15:50 (day trade closed before the bell),autopilot,yes
+2026-12-10T14:58:50Z,day,BUY,stock,LAES,90,5.57,1.0,501.3,,16.9,"[ORB+VWAP] LAES gapped +14% on 12x normal volume and is above VWAP (C$5.24); buy a break above the 15-min high C$5.56, stop under the range low C$4.91, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",autopilot,yes

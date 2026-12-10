@@ -935,3 +935,5 @@
 {"ts": "2026-12-10T19:47:24Z", "event": "skip", "trader": "day", "symbol": "TOPP", "reason": "already 0.50 past the breakout level C$0.97 (more than 0.5R): no chase"}
 {"ts": "2026-12-10T20:17:51Z", "event": "skip", "trader": "day", "symbol": "ACIU", "reason": "order cancelled: unfilled by 15:15 ET"}
 {"ts": "2026-12-10T20:17:51Z", "event": "skip", "trader": "day", "symbol": "ZH", "reason": "order cancelled: unfilled by 15:15 ET"}
+{"ts": "2026-12-10T20:53:16Z", "event": "close", "trader": "day", "symbol": "LAES", "kind": "stock", "price": 4.990569939970783, "pnl": -53.05, "why": "flat by 15:50 (day trade closed before the bell)"}
+{"ts": "2026-12-10T20:53:16Z", "event": "plan_activated", "trader": "day", "plan": "plan_c", "index": 0, "when": {"type": "day_loss_over", "pct": 2}, "note": "Down 2%: stand aside"}

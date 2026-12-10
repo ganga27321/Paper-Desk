@@ -928,3 +928,5 @@
 {"ts": "2026-12-10T16:09:56Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No new option today"}
 {"ts": "2026-12-10T17:20:35Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}
 {"ts": "2026-12-10T17:51:31Z", "event": "close", "trader": "options_aggr", "symbol": "CHWY 2026-12-24 27C", "kind": "option", "price": 0.5750919818878174, "pnl": -82.94, "why": "option stop (-53%)"}
+{"ts": "2026-12-10T18:21:51Z", "event": "plan_activated", "trader": "swing", "plan": "plan_c", "index": 0, "when": {"type": "vix_above", "level": 25}, "note": "Fear back up: no new buys"}
+{"ts": "2026-12-10T18:21:51Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_c", "index": 0, "when": {"type": "vix_above", "level": 25}, "note": "Fear spike: no new options"}

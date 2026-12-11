@@ -3,56 +3,57 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2910.1031666568947,
-  "positions": [],
-  "pending": [
+  "cash": 239.4035762017554,
+  "positions": [
    {
     "id": "o144",
     "kind": "stock",
     "symbol": "SKIL",
-    "qty": 435,
     "side": "long",
-    "entry_type": "stop",
-    "price": 2.83,
+    "qty": 435,
+    "entry": 2.932112305171586,
+    "entry_ts": "2026-12-11T14:48:00",
     "stop": 2.64,
     "target": 3.12,
+    "flat_by": "15:50",
+    "time_stop": null,
     "why": "[Squeeze ORB] SKIL gapped +14% on 3x normal volume and is above VWAP (C$2.76); buy a break above the 15-min high C$2.82, stop under the range low C$2.64, half off at 1R, target 1.5157R. Float 5M, short interest 10%: squeeze candidate. Sized x0.75 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "small_cap": true
     },
-    "created": "2026-12-11T14:47:02",
-    "valid_until": "2026-12-11T20:47:02",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
+    "high": 2.932112305171586,
+    "low": 2.932112305171586,
     "scale_out_r": 1,
-    "reserve": 1231.05
+    "play": "Squeeze ORB",
+    "init_stop": 2.64,
+    "last": 2.8602468746882437
    },
    {
     "id": "o145",
     "kind": "stock",
     "symbol": "VLRS",
-    "qty": 113,
     "side": "long",
-    "entry_type": "stop",
-    "price": 12.3,
+    "qty": 113,
+    "entry": 12.3,
+    "entry_ts": "2026-12-11T14:50:00",
     "stop": 11.57,
     "target": 13.41,
+    "flat_by": "15:50",
+    "time_stop": null,
     "why": "[ORB+VWAP] VLRS gapped +9% on 4x normal volume and is above VWAP (C$12.11); buy a break above the 15-min high C$12.29, stop under the range low C$11.57, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "small_cap": true
     },
-    "created": "2026-12-11T14:47:02",
-    "valid_until": "2026-12-11T20:47:02",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "ORB+VWAP",
+    "high": 12.3,
+    "low": 12.3,
     "scale_out_r": 1,
-    "reserve": 1389.9
+    "play": "ORB+VWAP",
+    "last": 12.238694976502984
    }
   ],
+  "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -138,22 +139,24 @@
    "SPWR": "2026-12-09T15:07:00",
    "ACIU": "2026-12-10T20:15:00",
    "LAES": "2026-12-10T20:52:00",
-   "ZH": "2026-12-10T20:16:00"
+   "ZH": "2026-12-10T20:16:00",
+   "SKIL": "2026-12-11T14:49:00",
+   "VLRS": "2026-12-11T14:50:00"
   },
   "day": {
    "date": "2026-12-11",
-   "trades": 0,
+   "trades": 2,
    "start_eq": 2910.1031666568947
   },
   "week": {
    "key": "2026-W50",
-   "trades": 8
+   "trades": 10
   },
   "realized": 12.854970821649573,
   "seq": 145,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2910.1031666568947,
+  "equity_last": 2866.583499035979,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

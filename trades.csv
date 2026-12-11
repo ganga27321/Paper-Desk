@@ -268,3 +268,5 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-10T20:53:16Z,day,SELL,stock,LAES,90,4.99057,0.9,449.15,-53.05,15.5,flat by 15:50 (day trade closed before the bell),autopilot,yes
 2026-12-11T14:47:02Z,swing,SELL,stock,IWM,1,379.181193,0.19,379.18,-12.19,13.2,stop hit,meeting,yes
 2026-12-11T14:47:02Z,swing,SELL,stock,S,7,45.646305,0.16,319.52,-13.44,11.1,stop hit,autopilot,yes
+2026-12-11T14:51:55Z,day,BUY,stock,SKIL,435,2.932112,2.55,1275.47,,43.8,"[Squeeze ORB] SKIL gapped +14% on 3x normal volume and is above VWAP (C$2.76); buy a break above the 15-min high C$2.82, stop under the range low C$2.64, half off at 1R, target 1.5157R. Float 5M, short interest 10%: squeeze candidate. Sized x0.75 for a risk-off market.",autopilot,yes
+2026-12-11T14:51:55Z,day,BUY,stock,VLRS,113,12.3,2.78,1389.9,,47.8,"[ORB+VWAP] VLRS gapped +9% on 4x normal volume and is above VWAP (C$12.11); buy a break above the 15-min high C$12.29, stop under the range low C$11.57, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",autopilot,yes

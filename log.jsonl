@@ -955,3 +955,4 @@
 {"ts": "2026-12-11T15:02:13Z", "event": "open", "trader": "swing", "symbol": "NVDA", "kind": "stock", "qty": 1, "price": 180.394096871305, "at": "2026-12-11T14:50:00"}
 {"ts": "2026-12-11T15:02:13Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy until a sale is named"}
 {"ts": "2026-12-11T15:02:25Z", "event": "rejected", "trader": "options_aggr", "symbol": "VKTX 2026-12-24 43C", "reason": "market mood sized it to zero", "why": "[Momentum call] VKTX ripping: +17.1% in 5 days on 4.5x volume. Buy the 2026-12-24 $43 call at $3.15 (stock $40.45). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.7 for a risk-off market."}
+{"ts": "2026-12-11T15:07:14Z", "event": "halt", "trader": "day", "reason": "day loss -3.7% hit the 2% limit"}

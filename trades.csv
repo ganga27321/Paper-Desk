@@ -266,3 +266,5 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-10T15:19:08Z,options_aggr,BUY_TO_OPEN,option,CHWY 2026-12-24 27C,1,1.394598,0.99,139.46,,5.3,"[Earnings call] CHWY gapped +20.1% on earnings (2026-12-09) and held above the gap-day midpoint. Buy the 2026-12-24 $27 call at $1.35 (stock $26.24). Half off at +100%, the rest runs with a breakeven stop. Max loss = premium paid. Sized x0.7 for a risk-off market.",autopilot,yes
 2026-12-10T17:51:31Z,options_aggr,SELL_TO_CLOSE,option,CHWY 2026-12-24 27C,1,0.575092,0.99,57.51,-82.94,2.3,option stop (-53%),autopilot,yes
 2026-12-10T20:53:16Z,day,SELL,stock,LAES,90,4.99057,0.9,449.15,-53.05,15.5,flat by 15:50 (day trade closed before the bell),autopilot,yes
+2026-12-11T14:47:02Z,swing,SELL,stock,IWM,1,379.181193,0.19,379.18,-12.19,13.2,stop hit,meeting,yes
+2026-12-11T14:47:02Z,swing,SELL,stock,S,7,45.646305,0.16,319.52,-13.44,11.1,stop hit,autopilot,yes

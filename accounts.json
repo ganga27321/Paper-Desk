@@ -5,7 +5,54 @@
  "day": {
   "cash": 2910.1031666568947,
   "positions": [],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o144",
+    "kind": "stock",
+    "symbol": "SKIL",
+    "qty": 435,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 2.83,
+    "stop": 2.64,
+    "target": 3.12,
+    "why": "[Squeeze ORB] SKIL gapped +14% on 3x normal volume and is above VWAP (C$2.76); buy a break above the 15-min high C$2.82, stop under the range low C$2.64, half off at 1R, target 1.5157R. Float 5M, short interest 10%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-11T14:47:02",
+    "valid_until": "2026-12-11T20:47:02",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 1231.05
+   },
+   {
+    "id": "o145",
+    "kind": "stock",
+    "symbol": "VLRS",
+    "qty": 113,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 12.3,
+    "stop": 11.57,
+    "target": 13.41,
+    "why": "[ORB+VWAP] VLRS gapped +9% on 4x normal volume and is above VWAP (C$12.11); buy a break above the 15-min high C$12.29, stop under the range low C$11.57, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-11T14:47:02",
+    "valid_until": "2026-12-11T20:47:02",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "ORB+VWAP",
+    "scale_out_r": 1,
+    "reserve": 1389.9
+   }
+  ],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -103,7 +150,7 @@
    "trades": 8
   },
   "realized": 12.854970821649573,
-  "seq": 143,
+  "seq": 145,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 2910.1031666568947,
@@ -204,30 +251,8 @@
   }
  },
  "swing": {
-  "cash": 807.5650670786141,
+  "cash": 1505.9210438783648,
   "positions": [
-   {
-    "id": "o46",
-    "kind": "stock",
-    "symbol": "IWM",
-    "side": "long",
-    "qty": 1,
-    "entry": 391.182525275246,
-    "entry_ts": "2026-11-30T14:55:00",
-    "stop": 531.5345788002014,
-    "target": 417.44,
-    "flat_by": null,
-    "time_stop": "2026-12-17",
-    "why": "[Tabled at the meeting] Tabled at the meeting: IWM at C$390.53, +3.6% in 5 days, RSI 50, volume 0.6x. Stop 2.61 ATR, half off at 1R, target 3 ATR, out after 13 trading days if neither. 10-yr yield +0.03 pts in 5 days Sized x0.6 for a risk-off market.",
-    "source": "meeting",
-    "meta": {},
-    "high": 395.39881315462117,
-    "low": 391.182525275246,
-    "scale_out_r": 1,
-    "play": "Tabled at the meeting",
-    "init_stop": 373.71678590774536,
-    "last": 379.74553679326345
-   },
    {
     "id": "o48",
     "kind": "stock",
@@ -248,7 +273,7 @@
     "scale_out_r": 1,
     "play": "Tabled at the meeting",
     "init_stop": 164.17515456676483,
-    "last": 198.2623900011058
+    "last": 198.07607973281847
    },
    {
     "id": "o54",
@@ -270,7 +295,7 @@
     "scale_out_r": 1,
     "play": "Rate rotation",
     "init_stop": 19.17,
-    "last": 21.807283968644697
+    "last": 21.950175005388246
    },
    {
     "id": "o56",
@@ -292,32 +317,31 @@
     "scale_out_r": 1,
     "play": "Rate rotation",
     "init_stop": 393.25,
-    "last": 428.1008229255676
-   },
-   {
-    "id": "o58",
-    "kind": "stock",
-    "symbol": "S",
-    "side": "long",
-    "qty": 7,
-    "entry": 47.54374017267992,
-    "entry_ts": "2026-12-09T14:50:00",
-    "stop": 58.181487679481506,
-    "target": 60.8,
-    "flat_by": null,
-    "time_stop": "2026-12-18",
-    "why": "[Earnings gap-and-hold] S reported 2026-12-03 (beat by 20%), gapped +9.9% and has held above the gap-day midpoint for 3 sessions. Stop under the gap-day low C$40.68, half off at 1R, out after 7 trading days if the drift stalls. Sized x0.6 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {},
-    "high": 47.54374017267992,
-    "low": 47.54374017267992,
-    "scale_out_r": 1,
-    "play": "Earnings gap-and-hold",
-    "init_stop": 40.68,
-    "last": 45.98951937332822
+    "last": 422.40617819414183
    }
   ],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o60",
+    "kind": "stock",
+    "symbol": "NVDA",
+    "qty": 1,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 137.11,
+    "target": 226.48,
+    "why": "[Insight from the 4-a-day reports] Insight from the 4-a-day reports: NVDA at C$178.71, -10.4% in 5 days, RSI 31, volume 0.1x. Stop 2.61 ATR, half off at 1R, target 3 ATR, out after 13 trading days if neither. 10-yr yield -0.14 pts in 5 days Sized x0.6 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {},
+    "created": "2026-12-11T14:47:19",
+    "valid_until": "2026-12-11T22:47:19",
+    "time_stop": "2026-12-31",
+    "play": "Insight from the 4-a-day reports",
+    "scale_out_r": 1,
+    "reserve": 179.1551005187739
+   }
+  ],
   "last_bar": {
    "ABNB": "2026-11-19T17:05:00",
    "MGNI": "2026-11-17T14:40:00",
@@ -328,13 +352,13 @@
    "TRMK": "2026-11-19T16:50:00",
    "COIN": "2026-11-24T20:30:00",
    "CVBF": "2026-11-19T17:20:00",
-   "RKT": "2026-12-10T20:55:00",
+   "RKT": "2026-12-11T14:40:00",
    "NVDA": "2026-11-20T14:30:00",
-   "KLAC": "2026-12-10T20:55:00",
-   "IWM": "2026-12-10T20:55:00",
-   "TRGP": "2026-12-10T20:55:00",
+   "KLAC": "2026-12-11T14:40:00",
+   "IWM": "2026-12-11T14:40:00",
+   "TRGP": "2026-12-11T14:40:00",
    "BOX": "2026-12-09T14:40:00",
-   "S": "2026-12-10T20:55:00"
+   "S": "2026-12-11T14:40:00"
   },
   "day": {
    "date": "2026-12-11",
@@ -345,11 +369,11 @@
    "key": "2026-W50",
    "trades": 1
   },
-  "realized": -47.646742843489804,
-  "seq": 58,
+  "realized": -73.27947252774455,
+  "seq": 60,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2877.048107345768,
+  "equity_last": 2872.7092519885255,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [
@@ -414,10 +438,12 @@
    "2026-12-10": [
     "plan_c0"
    ],
-   "2026-12-11": []
+   "2026-12-11": [
+    "plan_b0"
+   ]
   },
   "done": {
-   "swing_pick_am": "2026-12-09",
+   "swing_pick_am": "2026-12-11",
    "swing_pick_pm": "2026-12-02"
   }
  },
@@ -444,7 +470,7 @@
     "high": 513.6054189226888,
     "low": 486.7722846077231,
     "init_stop": 396.1397457122803,
-    "last": 489.41404435831646
+    "last": 489.42783708040224
    },
    {
     "id": "o7",
@@ -466,7 +492,7 @@
     "high": 234.12203749043329,
     "low": 200.64441228102078,
     "init_stop": 160.00662326812744,
-    "last": 198.2623900011058
+    "last": 198.07607973281847
    },
    {
     "id": "o14",
@@ -514,7 +540,7 @@
     "low": 131.64999389648438,
     "play": "Dividend grower",
     "init_stop": 107.94,
-    "last": 115.18000030517578
+    "last": 114.83999633789062
    },
    {
     "id": "o12",
@@ -538,7 +564,7 @@
     "low": 287.2680366120949,
     "play": "Dividend grower",
     "init_stop": 235.4,
-    "last": 260.81109298186857
+    "last": 260.4418944617464
    },
    {
     "id": "o10",
@@ -562,7 +588,7 @@
     "low": 140.0253358564987,
     "play": "Dividend grower",
     "init_stop": 114.8,
-    "last": 134.550082694499
+    "last": 134.35232233506213
    },
    {
     "id": "o16",
@@ -584,7 +610,7 @@
     "high": 223.7597971418072,
     "low": 211.15526184246482,
     "init_stop": 173.05419766902924,
-    "last": 198.2623900011058
+    "last": 198.07607973281847
    },
    {
     "id": "o18",
@@ -608,7 +634,7 @@
     "low": 69.45166049036743,
     "play": "Dividend grower",
     "init_stop": 57.0,
-    "last": 72.44672694893416
+    "last": 72.49665292463305
    }
   ],
   "pending": [],
@@ -619,13 +645,13 @@
    "TXN": "2026-11-06T15:10:00",
    "UMBF": "2026-11-06T15:10:00",
    "USB": "2026-11-06T15:10:00",
-   "AAPL": "2026-12-10T20:55:00",
-   "KLAC": "2026-12-10T20:55:00",
+   "AAPL": "2026-12-11T14:40:00",
+   "KLAC": "2026-12-11T14:40:00",
    "AES": "2026-12-04T14:30:00",
-   "BNS.TO": "2026-12-10T20:55:00",
-   "RY": "2026-12-10T20:55:00",
-   "SHEL": "2026-12-10T20:55:00",
-   "PBA": "2026-12-10T20:55:00"
+   "BNS.TO": "2026-12-11T14:40:00",
+   "RY": "2026-12-11T14:40:00",
+   "SHEL": "2026-12-11T14:40:00",
+   "PBA": "2026-12-11T14:40:00"
   },
   "day": {
    "date": "2026-12-11",
@@ -640,7 +666,7 @@
   "seq": 18,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2940.7136505323583,
+  "equity_last": 2939.1251653101494,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [
@@ -765,7 +791,7 @@
    }
   ],
   "last_bar": {
-   "GC=F": "2026-12-11T14:20:00",
+   "GC=F": "2026-12-11T14:35:00",
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
@@ -977,7 +1003,7 @@
     "low": 0.1421779990196228,
     "play": "Volatility-sized put",
     "reserved": 1919.4029867649078,
-    "mark": 0.32700939774513244
+    "mark": 0.26302929818630216
    }
   ],
   "pending": [],
@@ -997,7 +1023,7 @@
   "seq": 4,
   "deposits": [],
   "deploy_frac": 0.8400000000000001,
-  "equity_last": 2972.3106644201284,
+  "equity_last": 2978.7086743760115,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],
@@ -1110,7 +1136,7 @@
     "low": 62475.47441935167,
     "play": "Core bucket",
     "init_stop": 35239.33345705,
-    "last": 66721.4503912162
+    "last": 65891.91338438075
    },
    {
     "id": "o32",
@@ -1135,7 +1161,7 @@
     "trail_pct": 18,
     "play": "Meme bucket",
     "init_stop": 2.86e-06,
-    "last": 5.013663894283516e-06
+    "last": 4.957649973647048e-06
    },
    {
     "id": "o33",
@@ -1159,7 +1185,7 @@
     "low": 68222.11468060082,
     "play": "Extreme-fear buy",
     "init_stop": 38609.17097771,
-    "last": 66721.4503912162
+    "last": 65891.91338438075
    },
    {
     "id": "o36",
@@ -1183,7 +1209,7 @@
     "low": 2056.336399051943,
     "play": "Core bucket",
     "init_stop": 1161.8900795,
-    "last": 2065.155566778558
+    "last": 2039.735247240751
    },
    {
     "id": "o37",
@@ -1208,17 +1234,17 @@
     "trail_pct": 12,
     "play": "News bucket",
     "init_stop": 0.93061916,
-    "last": 1.1032934055862995
+    "last": 1.0954251484560018
    }
   ],
   "pending": [],
   "last_bar": {
-   "BTC-USD": "2026-12-11T14:25:00",
-   "ETH-USD": "2026-12-11T14:25:00",
+   "BTC-USD": "2026-12-11T14:40:00",
+   "ETH-USD": "2026-12-11T14:40:00",
    "LINK-USD": "2026-12-05T00:40:00",
    "SOL-USD": "2026-12-04T20:00:00",
-   "XRP-USD": "2026-12-11T14:25:00",
-   "PEPE24478-USD": "2026-12-11T14:25:00",
+   "XRP-USD": "2026-12-11T14:40:00",
+   "PEPE24478-USD": "2026-12-11T14:40:00",
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
@@ -1234,7 +1260,7 @@
   "seq": 37,
   "deposits": [],
   "deploy_frac": 0.76,
-  "equity_last": 2151.751356274926,
+  "equity_last": 2133.4372175614108,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

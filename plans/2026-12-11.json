@@ -1,457 +1,465 @@
 {
-  "date": "2026-12-11",
-  "market_view": "Pre-market 6:40 ET Friday after a rout. Thursday's CPI matched forecasts (headline -0.1% m/m, 3.7% y/y; core +0.2% / 2.9%), but a day after the Fed's hike and 2027 dots it gave no reason to stop: ~80% odds of a January hike, S&P -2.9% (SPY 703.50), Dow ~-3%, QQQ -3.2% (632.60), banks and AI spenders led; NVDA -5.5%, AVGO +2.0% on its beat. WTI -5% to US$77.6. This morning futures were -0.7% (Nasdaq -1.1%) at 5:30 and have since firmed: SPY 704.75 (+0.2%), QQQ 634.80; VIX 25.6, 10-year 4.93%, gold US$3,753, BTC US$46,870, Crypto Fear & Greed 5. No major US data today; Oracle reports Monday.",
-  "tabled": [
-    "AVGO",
-    "GC=F",
-    "BTC-USD"
-  ],
-  "events": [
-    {
-      "name": "Thu 8:30 ET: US November CPI",
-      "status": "released",
-      "actual": "Headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y: all in line",
-      "reaction": "No relief: January hike odds ~80%; S&P -2.9%, Dow ~-3%, Nasdaq-100 -3.2%"
-    },
-    {
-      "name": "Thu: oil",
-      "status": "released",
-      "actual": "WTI -5.3% to US$77.6",
-      "reaction": "Energy names weaker"
-    },
-    {
-      "name": "Fri: US economic data",
-      "status": "ahead",
-      "actual": null,
-      "reaction": null
-    },
-    {
-      "name": "Mon Dec 14 after the close: Oracle earnings",
-      "status": "ahead",
-      "actual": null,
-      "reaction": null
-    }
-  ],
-  "scenarios": [
-    {
-      "if": "SPY holds 700 and reclaims 710 by 11:00",
-      "then": "oversold bounce: Dax may take one ORB+VWAP long on a leader (AVGO); nobody else buys"
-    },
-    {
-      "if": "SPY loses 698 (Thursday's low area)",
-      "then": "no new buys anywhere; stops do the work"
-    },
-    {
-      "if": "VIX over 28",
-      "then": "no new buys at all; crypto and futures stand down"
-    },
-    {
-      "if": "AVGO keeps its relative strength over 320",
-      "then": "it stays the desk's tabled leader for next week"
-    },
-    {
-      "if": "BTC loses US$44,000",
-      "then": "Kai's stops handle it; no crypto buys"
-    }
-  ],
-  "news_tickers": [
-    "AVGO",
-    "NVDA",
-    "ORCL",
-    "GS",
-    "CAT",
-    "LULU",
-    "CHWY",
-    "PINS"
-  ],
-  "levels": {
-    "QQQ": {
-      "stop": 615,
-      "target": 650
-    },
-    "SPY": {
-      "stop": 690
-    },
-    "IWM": {
-      "stop": 370
-    },
-    "RKT": {
-      "stop": 13.4
-    },
-    "TRGP": {
-      "stop": 275
-    },
-    "KLAC": {
-      "stop": 130
-    },
-    "BOX": {
-      "stop": 46.5
-    },
-    "GC=F": {
-      "stop": 3650
-    },
-    "BTC-USD": {
-      "stop": 40500,
-      "no_buy_above": 52000
-    },
-    "ETH-USD": {
-      "stop": 1240,
-      "no_buy_above": 1600
-    },
-    "AVGO": {
-      "stop": 309,
-      "target": 345,
-      "no_buy_above": 335
-    },
-    "S": {
-      "stop": 40.5
-    }
+ "date": "2026-12-11",
+ "market_view": "Pre-market 6:40 ET Friday after a rout. Thursday's CPI matched forecasts (headline -0.1% m/m, 3.7% y/y; core +0.2% / 2.9%), but a day after the Fed's hike and 2027 dots it gave no reason to stop: ~80% odds of a January hike, S&P -2.9% (SPY 703.50), Dow ~-3%, QQQ -3.2% (632.60), banks and AI spenders led; NVDA -5.5%, AVGO +2.0% on its beat. WTI -5% to US$77.6. This morning futures were -0.7% (Nasdaq -1.1%) at 5:30 and have since firmed: SPY 704.75 (+0.2%), QQQ 634.80; VIX 25.6, 10-year 4.93%, gold US$3,753, BTC US$46,870, Crypto Fear & Greed 5. No major US data today; Oracle reports Monday.",
+ "tabled": [
+  "AVGO",
+  "GC=F",
+  "BTC-USD"
+ ],
+ "events": [
+  {
+   "name": "Thu 8:30 ET: US November CPI",
+   "status": "released",
+   "actual": "Headline -0.1% m/m, 3.7% y/y; core +0.2% m/m, 2.9% y/y: all in line",
+   "reaction": "No relief: January hike odds ~80%; S&P -2.9%, Dow ~-3%, Nasdaq-100 -3.2%"
   },
-  "avoid": {
-    "MOD": "pinned to Samsung's US$267.35 cash deal",
-    "ZS": "pinned to CrowdStrike's all-stock takeover",
-    "ANT": "under three weeks of history, no levels for stops",
-    "PEPE24478-USD": "meme buys stay off while Fear & Greed is in single digits",
-    "XRP-USD": "no new crypto buys this week (review lesson)"
+  {
+   "name": "Thu: oil",
+   "status": "released",
+   "actual": "WTI -5.3% to US$77.6",
+   "reaction": "Energy names weaker"
   },
-  "limits": {
-    "day": {
-      "max_day_loss_pct": 2,
-      "max_trades_day": 1
-    },
-    "swing": {
-      "max_day_loss_pct": 4,
-      "max_trades_day": 0
-    },
-    "options_aggr": {
-      "max_day_loss_pct": 6,
-      "max_trades_day": 0
-    },
-    "options_safe": {
-      "max_trades_day": 0
-    },
-    "futures": {
-      "max_day_loss_pct": 4,
-      "max_trades_day": 1
-    },
-    "crypto": {
-      "max_day_loss_pct": 5,
-      "max_trades_day": 0
-    }
+  {
+   "name": "Fri: US economic data",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
   },
-  "shared_notes": [
-    "Rout follow-through day: Dax one trade at most, no new swing, option or crypto positions; open positions run on their stops.",
-    "Vega's CHWY call opened Thursday despite the zero-trade plan and was stopped at -53% (C$83): his trade cap stays zero.",
-    "Dax lost C$53 on LAES (flat at 15:50) and hit his 2% day limit Thursday.",
-    "Option orders go live at 9:45 ET; Vega and Theo meet at 9:31."
-  ],
-  "traders": {
-    "day": {
-      "view": "Dax: Thursday's LAES lost C$53 at the 15:50 flat and two range orders never filled; the 2% stop-out ended my day. After a -2.9% day the first hour whipsaws: one trade only, ORB+VWAP after 10:00, on a name that held up Thursday (AVGO) and only if SPY holds 700.",
-      "playbook": [
-        {
-          "if": "AVGO breaks its 30-minute high over 327 on 2x volume and holds VWAP",
-          "then": "one buy, stop under the range low, half at 1R"
-        },
-        {
-          "if": "SPY under 700 at 10:00",
-          "then": "no trade today"
-        },
-        {
-          "if": "a gapper is under US$5",
-          "then": "skip it"
-        },
-        {
-          "if": "a trade reaches 1R",
-          "then": "sell half, stop to breakeven at once"
-        }
-      ],
-      "orders": [],
-      "plan_b": [
-        {
-          "when": {
-            "type": "time_after",
-            "time_et": "14:00"
-          },
-          "note": "No new entries after 14:00; flat by 15:50",
-          "orders": []
-        }
-      ],
-      "plan_c": [
-        {
-          "when": {
-            "type": "day_loss_over",
-            "pct": 2
-          },
-          "note": "Down 2%: stand aside",
-          "orders": []
-        }
-      ],
-      "failsafe": "Down 2% on the day or one loser: stand aside.",
-      "lessons_applied": [
-        "On a gap-down rout day clean 15-minute range breaks are rare: zero trades is the filter working.",
-        "In a VIX-25+ afternoon, take the 1R half and move the stop to breakeven at once."
-      ]
-    },
-    "swing": {
-      "view": "Sam: Five positions (IWM, KLAC, RKT, TRGP, S), C$808 cash, book C$2,867. SPY is now 4% under its 20-day: falling-market rule on, Plan C fired at VIX 25 Thursday. IWM sits 1.29 above its stop at 378.83; the stops decide, no new play.",
-      "playbook": [
-        {
-          "if": "IWM hits its 377.54 stop",
-          "then": "the stop sells it; no replacement this week"
-        },
-        {
-          "if": "RKT loses 19.31",
-          "then": "stop sells it"
-        },
-        {
-          "if": "SPY closes over 715",
-          "then": "noted; the rule stays on until SPY is over its 20-day"
-        }
-      ],
-      "orders": [],
-      "plan_b": [
-        {
-          "when": {
-            "type": "stopped_out",
-            "symbol": "IWM"
-          },
-          "note": "IWM out: no replacement this week",
-          "orders": []
-        }
-      ],
-      "plan_c": [
-        {
-          "when": {
-            "type": "vix_above",
-            "level": 28
-          },
-          "note": "Fear spike: no new buys",
-          "orders": []
-        }
-      ],
-      "failsafe": "VIX over 25 or a 4% day loss: no new buys, stops stay.",
-      "lessons_applied": [
-        "Don't open a new play in a falling market: SPY is under its 20-day.",
-        "Stops hit in a gap-down open that recovers by the close are the costliest exits: stops sit under the prior day's low, not inside the opening flush."
-      ]
-    },
-    "long": {
-      "view": "Lena: Eight holdings, C$946 cash, book C$2,935. KLAC fell with chips toward its stop (194.98 vs 187.33); the banks (BNS, RY) slid as financials led Thursday's drop; AES, SHEL and PBA steady. The 18% stops are the plan; a rout is not a reason to sell.",
-      "playbook": [
-        {
-          "if": "KLAC hits 187.33",
-          "then": "the stop sells it; no replacement the same day"
-        },
-        {
-          "if": "banks keep falling",
-          "then": "hold; earnings-week lesson applies to rate scares too"
-        },
-        {
-          "if": "SPY bounces 2%",
-          "then": "no chase; no sale named, so no buy"
-        }
-      ],
-      "orders": [],
-      "plan_b": [
-        {
-          "when": {
-            "type": "time_after",
-            "time_et": "10:00"
-          },
-          "note": "No buy until a sale is named",
-          "orders": []
-        }
-      ],
-      "plan_c": [
-        {
-          "when": {
-            "type": "vix_above",
-            "level": 30
-          },
-          "note": "Fear spike: stops stay, no buys",
-          "orders": []
-        }
-      ],
-      "failsafe": "VIX over 28: no buys this week.",
-      "lessons_applied": [
-        "A paper drawdown with every stop intact is not a reason to sell: hold to the rules.",
-        "When cash drops under one position's size, name the next sale before tabling a new buy."
-      ]
-    },
-    "futures": {
-      "view": "Fox: Flat at C$5,090. Crude fell 5% to US$77.6, but micro crude and Nasdaq still exceed free margin. Gold US$3,753 is drifting toward the short's trigger at the 20-day low (US$3,425) but is still far away. I let levels, not headlines, trigger.",
-      "playbook": [
-        {
-          "if": "gold closes above its 50-day EMA",
-          "then": "the short order is wrong: cancel it at tomorrow's meeting"
-        },
-        {
-          "if": "core CPI hot and gold breaks US$3,750",
-          "then": "noted; the stop order still waits at the 20-day low"
-        },
-        {
-          "if": "nothing fires",
-          "then": "flat"
-        }
-      ],
-      "orders": [],
-      "plan_b": [
-        {
-          "when": {
-            "type": "time_after",
-            "time_et": "12:00"
-          },
-          "note": "No signal by noon: flat for the day",
-          "orders": []
-        }
-      ],
-      "plan_c": [
-        {
-          "when": {
-            "type": "day_loss_over",
-            "pct": 4
-          },
-          "note": "Down 4%: no new futures",
-          "orders": []
-        }
-      ],
-      "failsafe": "Down 4% on the day: no new futures.",
-      "lessons_applied": [
-        "A big open futures gain is not banked until the trailing stop locks it.",
-        "After a big win, risk the next trade small."
-      ]
-    },
-    "options_aggr": {
-      "view": "Vega: Three stopped calls in two days (S, BAH, then CHWY at -53% Thursday): C$2,534. The CHWY call slipped through a zero-trade day; today the cap is zero again and VIX 25.6 keeps Plan C on. No options until the tape calms.",
-      "playbook": [
-        {
-          "if": "VIX under 22 and SPY back over 715",
-          "then": "noted for Monday; no call today"
-        },
-        {
-          "if": "VIX over 25",
-          "then": "no new calls"
-        },
-        {
-          "if": "nothing changes",
-          "then": "no new option"
-        }
-      ],
-      "orders": [],
-      "plan_b": [
-        {
-          "when": {
-            "type": "time_after",
-            "time_et": "11:00"
-          },
-          "note": "No new option today",
-          "orders": []
-        }
-      ],
-      "plan_c": [
-        {
-          "when": {
-            "type": "vix_above",
-            "level": 25
-          },
-          "note": "Fear spike: no new options",
-          "orders": []
-        }
-      ],
-      "failsafe": "Down 6% on the day or VIX over 25: no new options.",
-      "lessons_applied": [
-        "After an option stop, no new option on that underlying for 3 days: S, BAH and CHWY are off until next week.",
-        "A momentum call needs a real price move (5%+ in 5 days), not just volume."
-      ]
-    },
-    "options_safe": {
-      "view": "Theo: The RKT Dec 31 13.5P is open with 20 days left; RKT is around US$15 and the strike about 10% below. Rate-hike odds hurt mortgage lenders, so no second put; VIX 25.6 also keeps me in cash.",
-      "playbook": [
-        {
-          "if": "RKT holds above 14",
-          "then": "let the put decay"
-        },
-        {
-          "if": "RKT closes under 13.5 at expiry",
-          "then": "take the 100 shares and sell covered calls"
-        },
-        {
-          "if": "VIX over 27",
-          "then": "no new put"
-        }
-      ],
-      "orders": [],
-      "plan_b": [
-        {
-          "when": {
-            "type": "time_after",
-            "time_et": "14:00"
-          },
-          "note": "One put open: no second put",
-          "orders": []
-        }
-      ],
-      "plan_c": [
-        {
-          "when": {
-            "type": "vix_above",
-            "level": 27
-          },
-          "note": "Fear spike: keep the cash",
-          "orders": []
-        }
-      ],
-      "failsafe": "VIX over 27 or RKT under 13.5: no new put.",
-      "lessons_applied": [
-        "A put sold on a fast-rising stock can show a paper loss within days; judge it by distance to the strike.",
-        "One put at a time with C$3,000."
-      ]
-    },
-    "crypto": {
-      "view": "Kai: BTC slipped to US$46,870 and Fear & Greed is 5. Both BTC lots, ETH and XRP are above their stops; PEPE trails. No crypto trades today (cap zero); the stops handle a flush.",
-      "playbook": [
-        {
-          "if": "BTC loses US$44,000",
-          "then": "stops handle exits; no new buys"
-        },
-        {
-          "if": "BTC reclaims US$52,000",
-          "then": "noted; a bounce isn't a buy this week"
-        },
-        {
-          "if": "PEPE hits its stop",
-          "then": "the stop sells it"
-        }
-      ],
-      "orders": [],
-      "plan_b": [
-        {
-          "when": {
-            "type": "price_above",
-            "symbol": "BTC-USD",
-            "level": 52000
-          },
-          "note": "A bounce isn't a buy",
-          "orders": []
-        }
-      ],
-      "plan_c": [
-        {
-          "when": {
-            "type": "price_below",
-            "symbol": "BTC-USD",
-            "level": 44000
-          },
-          "note": "Deeper flush: no buys",
-          "orders": []
-        }
-      ],
-      "failsafe": "Down 5% on the day: no buys.",
-      "lessons_applied": [
-        "When BTC falls 15%+ in a week on a structural scare, stand aside: no more buys this week.",
-        "Meme buys need their stops checked the next day."
-      ]
-    }
+  {
+   "name": "Mon Dec 14 after the close: Oracle earnings",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
   }
+ ],
+ "scenarios": [
+  {
+   "if": "SPY holds 700 and reclaims 710 by 11:00",
+   "then": "oversold bounce: Dax may take one ORB+VWAP long on a leader (AVGO); nobody else buys"
+  },
+  {
+   "if": "SPY loses 698 (Thursday's low area)",
+   "then": "no new buys anywhere; stops do the work"
+  },
+  {
+   "if": "VIX over 28",
+   "then": "no new buys at all; crypto and futures stand down"
+  },
+  {
+   "if": "AVGO keeps its relative strength over 320",
+   "then": "it stays the desk's tabled leader for next week"
+  },
+  {
+   "if": "BTC loses US$44,000",
+   "then": "Kai's stops handle it; no crypto buys"
+  }
+ ],
+ "news_tickers": [
+  "AVGO",
+  "NVDA",
+  "ORCL",
+  "GS",
+  "CAT",
+  "LULU",
+  "CHWY",
+  "PINS"
+ ],
+ "levels": {
+  "QQQ": {
+   "stop": 615,
+   "target": 650
+  },
+  "SPY": {
+   "stop": 690
+  },
+  "IWM": {
+   "stop": 370
+  },
+  "RKT": {
+   "stop": 13.4
+  },
+  "TRGP": {
+   "stop": 275
+  },
+  "KLAC": {
+   "stop": 130
+  },
+  "BOX": {
+   "stop": 46.5
+  },
+  "GC=F": {
+   "stop": 3650
+  },
+  "BTC-USD": {
+   "stop": 40500,
+   "no_buy_above": 52000
+  },
+  "ETH-USD": {
+   "stop": 1240,
+   "no_buy_above": 1600
+  },
+  "AVGO": {
+   "stop": 309,
+   "target": 345,
+   "no_buy_above": 335
+  },
+  "S": {
+   "stop": 40.5
+  }
+ },
+ "avoid": {
+  "MOD": "pinned to Samsung's US$267.35 cash deal",
+  "ZS": "pinned to CrowdStrike's all-stock takeover",
+  "ANT": "under three weeks of history, no levels for stops",
+  "PEPE24478-USD": "meme buys stay off while Fear & Greed is in single digits",
+  "XRP-USD": "no new crypto buys this week (review lesson)"
+ },
+ "limits": {
+  "day": {
+   "max_day_loss_pct": 2,
+   "max_trades_day": 1
+  },
+  "swing": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 0
+  },
+  "options_aggr": {
+   "max_day_loss_pct": 6,
+   "max_trades_day": 0
+  },
+  "options_safe": {
+   "max_trades_day": 0
+  },
+  "futures": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "crypto": {
+   "max_day_loss_pct": 5,
+   "max_trades_day": 0
+  }
+ },
+ "shared_notes": [
+  "Rout follow-through day: Dax one trade at most, no new swing, option or crypto positions; open positions run on their stops.",
+  "Vega's CHWY call opened Thursday despite the zero-trade plan and was stopped at -53% (C$83): his trade cap stays zero.",
+  "Dax lost C$53 on LAES (flat at 15:50) and hit his 2% day limit Thursday.",
+  "Option orders go live at 9:45 ET; Vega and Theo meet at 9:31."
+ ],
+ "traders": {
+  "day": {
+   "view": "Dax: Thursday's LAES lost C$53 at the 15:50 flat and two range orders never filled; the 2% stop-out ended my day. After a -2.9% day the first hour whipsaws: one trade only, ORB+VWAP after 10:00, on a name that held up Thursday (AVGO) and only if SPY holds 700.",
+   "playbook": [
+    {
+     "if": "AVGO breaks its 30-minute high over 327 on 2x volume and holds VWAP",
+     "then": "one buy, stop under the range low, half at 1R"
+    },
+    {
+     "if": "SPY under 700 at 10:00",
+     "then": "no trade today"
+    },
+    {
+     "if": "a gapper is under US$5",
+     "then": "skip it"
+    },
+    {
+     "if": "a trade reaches 1R",
+     "then": "sell half, stop to breakeven at once"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "No new entries after 14:00; flat by 15:50",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 2
+     },
+     "note": "Down 2%: stand aside",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 2% on the day or one loser: stand aside.",
+   "lessons_applied": [
+    "On a gap-down rout day clean 15-minute range breaks are rare: zero trades is the filter working.",
+    "In a VIX-25+ afternoon, take the 1R half and move the stop to breakeven at once."
+   ]
+  },
+  "swing": {
+   "view": "Sam: Five positions (IWM, KLAC, RKT, TRGP, S), C$808 cash, book C$2,867. SPY is now 4% under its 20-day: falling-market rule on, Plan C fired at VIX 25 Thursday. IWM sits 1.29 above its stop at 378.83; the stops decide, no new play.",
+   "playbook": [
+    {
+     "if": "IWM hits its 377.54 stop",
+     "then": "the stop sells it; no replacement this week"
+    },
+    {
+     "if": "RKT loses 19.31",
+     "then": "stop sells it"
+    },
+    {
+     "if": "SPY closes over 715",
+     "then": "noted; the rule stays on until SPY is over its 20-day"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "IWM"
+     },
+     "note": "IWM out: no replacement this week",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 28
+     },
+     "note": "Fear spike: no new buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 25 or a 4% day loss: no new buys, stops stay.",
+   "lessons_applied": [
+    "Don't open a new play in a falling market: SPY is under its 20-day.",
+    "Stops hit in a gap-down open that recovers by the close are the costliest exits: stops sit under the prior day's low, not inside the opening flush."
+   ]
+  },
+  "long": {
+   "view": "Lena: Eight holdings, C$946 cash, book C$2,935. KLAC fell with chips toward its stop (194.98 vs 187.33); the banks (BNS, RY) slid as financials led Thursday's drop; AES, SHEL and PBA steady. The 18% stops are the plan; a rout is not a reason to sell.",
+   "playbook": [
+    {
+     "if": "KLAC hits 187.33",
+     "then": "the stop sells it; no replacement the same day"
+    },
+    {
+     "if": "banks keep falling",
+     "then": "hold; earnings-week lesson applies to rate scares too"
+    },
+    {
+     "if": "SPY bounces 2%",
+     "then": "no chase; no sale named, so no buy"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "10:00"
+     },
+     "note": "No buy until a sale is named",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 30
+     },
+     "note": "Fear spike: stops stay, no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 28: no buys this week.",
+   "lessons_applied": [
+    "A paper drawdown with every stop intact is not a reason to sell: hold to the rules.",
+    "When cash drops under one position's size, name the next sale before tabling a new buy."
+   ]
+  },
+  "futures": {
+   "view": "Fox: Flat at C$5,090. Crude fell 5% to US$77.6, but micro crude and Nasdaq still exceed free margin. Gold US$3,753 is drifting toward the short's trigger at the 20-day low (US$3,425) but is still far away. I let levels, not headlines, trigger.",
+   "playbook": [
+    {
+     "if": "gold closes above its 50-day EMA",
+     "then": "the short order is wrong: cancel it at tomorrow's meeting"
+    },
+    {
+     "if": "core CPI hot and gold breaks US$3,750",
+     "then": "noted; the stop order still waits at the 20-day low"
+    },
+    {
+     "if": "nothing fires",
+     "then": "flat"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "12:00"
+     },
+     "note": "No signal by noon: flat for the day",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 4
+     },
+     "note": "Down 4%: no new futures",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 4% on the day: no new futures.",
+   "lessons_applied": [
+    "A big open futures gain is not banked until the trailing stop locks it.",
+    "After a big win, risk the next trade small."
+   ]
+  },
+  "options_aggr": {
+   "view": "Vega: Three stopped calls in two days (S, BAH, then CHWY at -53% Thursday): C$2,534. The CHWY call slipped through a zero-trade day; today the cap is zero again and VIX 25.6 keeps Plan C on. No options until the tape calms.",
+   "playbook": [
+    {
+     "if": "VIX under 22 and SPY back over 715",
+     "then": "noted for Monday; no call today"
+    },
+    {
+     "if": "VIX over 25",
+     "then": "no new calls"
+    },
+    {
+     "if": "nothing changes",
+     "then": "no new option"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "11:00"
+     },
+     "note": "No new option today",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 25
+     },
+     "note": "Fear spike: no new options",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 6% on the day or VIX over 25: no new options.",
+   "lessons_applied": [
+    "After an option stop, no new option on that underlying for 3 days: S, BAH and CHWY are off until next week.",
+    "A momentum call needs a real price move (5%+ in 5 days), not just volume."
+   ]
+  },
+  "options_safe": {
+   "view": "Theo: The RKT Dec 31 13.5P is open with 20 days left; RKT is around US$15 and the strike about 10% below. Rate-hike odds hurt mortgage lenders, so no second put; VIX 25.6 also keeps me in cash.",
+   "playbook": [
+    {
+     "if": "RKT holds above 14",
+     "then": "let the put decay"
+    },
+    {
+     "if": "RKT closes under 13.5 at expiry",
+     "then": "take the 100 shares and sell covered calls"
+    },
+    {
+     "if": "VIX over 27",
+     "then": "no new put"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "One put open: no second put",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 27
+     },
+     "note": "Fear spike: keep the cash",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 27 or RKT under 13.5: no new put.",
+   "lessons_applied": [
+    "A put sold on a fast-rising stock can show a paper loss within days; judge it by distance to the strike.",
+    "One put at a time with C$3,000."
+   ]
+  },
+  "crypto": {
+   "view": "Kai: BTC slipped to US$46,870 and Fear & Greed is 5. Both BTC lots, ETH and XRP are above their stops; PEPE trails. No crypto trades today (cap zero); the stops handle a flush.",
+   "playbook": [
+    {
+     "if": "BTC loses US$44,000",
+     "then": "stops handle exits; no new buys"
+    },
+    {
+     "if": "BTC reclaims US$52,000",
+     "then": "noted; a bounce isn't a buy this week"
+    },
+    {
+     "if": "PEPE hits its stop",
+     "then": "the stop sells it"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "price_above",
+      "symbol": "BTC-USD",
+      "level": 52000
+     },
+     "note": "A bounce isn't a buy",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "price_below",
+      "symbol": "BTC-USD",
+      "level": 44000
+     },
+     "note": "Deeper flush: no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 5% on the day: no buys.",
+   "lessons_applied": [
+    "When BTC falls 15%+ in a week on a structural scare, stand aside: no more buys this week.",
+    "Meme buys need their stops checked the next day."
+   ]
+  }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "late": false,
+  "notes": {
+   "options_aggr": "Vega: no option order queued; the rout tape and no clean setup keep him out. Plan B (no new option after 11:00) stands.",
+   "options_safe": "Theo: RKT Dec 31 13.5P stays (20 DTE, no live quote yet); one put at a time, no second put. Plan B/C stand."
+  }
+ }
 }

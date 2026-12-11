@@ -957,3 +957,4 @@
 {"ts": "2026-12-11T15:02:25Z", "event": "rejected", "trader": "options_aggr", "symbol": "VKTX 2026-12-24 43C", "reason": "market mood sized it to zero", "why": "[Momentum call] VKTX ripping: +17.1% in 5 days on 4.5x volume. Buy the 2026-12-24 $43 call at $3.15 (stock $40.45). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.7 for a risk-off market."}
 {"ts": "2026-12-11T15:07:14Z", "event": "halt", "trader": "day", "reason": "day loss -3.7% hit the 2% limit"}
 {"ts": "2026-12-11T15:32:49Z", "event": "close", "trader": "day", "symbol": "SKIL", "kind": "stock", "price": 2.614591691706849, "pnl": -140.4, "why": "stop hit"}
+{"ts": "2026-12-11T16:02:59Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No new option today"}

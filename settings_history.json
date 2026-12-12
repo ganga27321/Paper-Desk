@@ -188,5 +188,25 @@
   "new": 7.0,
   "why": "13 stops and no winners in a crash week: one step less of the book goes into coins until the trend turns; style stays aggressive.",
   "by": "Saturday review 2026-W49"
+ },
+ {
+  "ts": "2026-12-12T14:51:38Z",
+  "week": "2026-W50",
+  "trader": "day",
+  "knob": "frequency",
+  "old": 9.0,
+  "new": 8.0,
+  "why": "10 closed trades, 1 winner (-C$444) in a VIX 21-26 week: fewer attempts, keep aggression.",
+  "by": "Saturday review 2026-W50"
+ },
+ {
+  "ts": "2026-12-12T14:51:38Z",
+  "week": "2026-W50",
+  "trader": "options_aggr",
+  "knob": "holding",
+  "old": 3.0,
+  "new": 4.0,
+  "why": "Three short-dated calls stopped at -50% within 1-2 days: longer expiries give the plays room in a volatile tape.",
+  "by": "Saturday review 2026-W50"
  }
 ]

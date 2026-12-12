@@ -1,7 +1,7 @@
 {
  "day": {
   "scales": {
-   "frequency": 9.0,
+   "frequency": 8.0,
    "target": 5.0,
    "aggression": 8.0
   }
@@ -27,7 +27,7 @@
  },
  "options_aggr": {
   "scales": {
-   "holding": 3.0,
+   "holding": 4.0,
    "aggression": 8.0,
    "frequency": 5.0
   }

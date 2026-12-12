@@ -17,8 +17,12 @@
    "lesson": "Microcap squeezes gapping 40%+ fail in the first five minutes: wait for the first pullback to hold before buying, or skip."
   },
   {
-   "week": "2026-W49",
-   "lesson": "ORB+VWAP beat Squeeze ORB this week (+C$90 on 3 vs +C$30 on 12): fewer, cleaner range breaks above VWAP."
+   "week": "2026-W50",
+   "lesson": "In a VIX-23+ rate-shock week, intraday gappers reverse by midday: one clean break a day beats three attempts."
+  },
+  {
+   "week": "2026-W50",
+   "lesson": "A Squeeze ORB that loses its range low in the first hour is done: no re-entry that day."
   }
  ],
  "swing": [
@@ -45,6 +49,10 @@
   {
    "week": "2026-W49",
    "lesson": "When a target hits, the same name shouldn't refill the slot the same morning: let the meeting pick the next setup."
+  },
+  {
+   "week": "2026-W50",
+   "lesson": "Check the S&P against its 20-day before every new buy, including insight-driven dip buys: NVDA was bought with SPY below it."
   }
  ],
  "long": [
@@ -67,6 +75,10 @@
   {
    "week": "2026-W49",
    "lesson": "An earnings week for your banks is a hold week: results moved them 3% at most and every 18% stop held."
+  },
+  {
+   "week": "2026-W50",
+   "lesson": "A rate-hike week is a hold week too: the banks fell about 3% with the market, and every 18% stop held."
   }
  ],
  "futures": [
@@ -85,6 +97,10 @@
   {
    "week": "2026-W49",
    "lesson": "A big open futures gain is not banked until the trailing stop locks it: the gold short gave back part of its mark between Friday and Monday's exit."
+  },
+  {
+   "week": "2026-W50",
+   "lesson": "With a stop order resting far from the price, being flat through a Fed-and-CPI week is a position, not a missed week."
   }
  ],
  "options_aggr": [
@@ -111,6 +127,10 @@
   {
    "week": "2026-W49",
    "lesson": "A momentum call needs a real price move (5%+ in 5 days), not just volume: MKC at +1.6% on 6.8x volume stopped out."
+  },
+  {
+   "week": "2026-W50",
+   "lesson": "In a VIX-23+ week, calls with under 15 days to expiry hit the -50% stop on one bad day: use 3-5 weeks to expiry or skip."
   }
  ],
  "options_safe": [
@@ -129,6 +149,10 @@
   {
    "week": "2026-W49",
    "lesson": "A put sold on a fast-rising stock can show a paper loss within days; judge it by distance to the strike, not the mark."
+  },
+  {
+   "week": "2026-W50",
+   "lesson": "A put 40% out of the money needs no action: let it decay to expiry."
   }
  ],
  "crypto": [
@@ -147,6 +171,10 @@
   {
    "week": "2026-W49",
    "lesson": "When BTC falls 15%+ in a week on a structural scare, stand aside entirely: fear, news and meme buys all stopped together."
+  },
+  {
+   "week": "2026-W50",
+   "lesson": "After a crash week, stops placed under the panic low held: the bounce paid only the positions bought after the flush."
   }
  ]
 }

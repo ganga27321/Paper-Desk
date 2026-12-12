@@ -111,5 +111,41 @@
     "week_pnl": -1891.69
    }
   ]
+ },
+ "2026-W50": {
+  "winner": "crypto",
+  "name": "Kai",
+  "week_pnl": 51.67,
+  "bonus": 0,
+  "board": [
+   {
+    "trader": "crypto",
+    "week_pnl": 51.67
+   },
+   {
+    "trader": "options_safe",
+    "week_pnl": 20.61
+   },
+   {
+    "trader": "futures",
+    "week_pnl": 0.0
+   },
+   {
+    "trader": "long",
+    "week_pnl": -36.42
+   },
+   {
+    "trader": "swing",
+    "week_pnl": -43.77
+   },
+   {
+    "trader": "day",
+    "week_pnl": -444.02
+   },
+   {
+    "trader": "options_aggr",
+    "week_pnl": -567.22
+   }
+  ]
  }
 }

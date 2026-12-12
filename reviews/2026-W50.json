@@ -1,0 +1,74 @@
+{
+ "week": "2026-W50",
+ "summary": "A rate-shock week. The Fed hiked to 4.00-4.25% on Wednesday and pointed to more, CPI on Thursday came in line (3.7% y/y, core 2.9%), but the S&P 500 still fell 2.9% that day on January-hike odds (SPY 728 to 705 on the week, VIX up to 26), while BTC held near US$47-48K. Top earner: Kai, +C$106 (no bonus since 2026-11-27). Theo +C$21, Fox flat (no fills), Lena -C$36, Sam -C$44, Dax -C$444 and Vega -C$567. The Fox margin discussion was held once in W48 (kept, 5 to 2), so no vote this week. Two changes: Dax's frequency 9 to 8 and Vega's holding 3 to 4.",
+ "weekly_review": {
+  "day": [
+   "Week -C$444 on 10 closed trades, 1 winner: Squeeze ORB lost -C$307 on 6 and ORB+VWAP -C$119 on 4. Neither play worked in a rate-shock tape.",
+   "SKIL (Squeeze ORB, Friday) stopped in 40 minutes for -C$140, the week's worst trade, and LAES (ORB+VWAP, Thursday, a +14% gap) faded into the close for -C$53.",
+   "VIX 21-26 all week: gappers reversed by midday, so fewer, cleaner breaks beat more attempts. Frequency comes down one step."
+  ],
+  "swing": [
+   "Week -C$44: BOX's second half stopped at breakeven (-C$0.24), S (earnings gap-and-hold) stopped for -C$13 and IWM for -C$12.",
+   "New NVDA dip buy on Friday at the 4-a-day insight; with SPY under its 20-day this broke his own 'no new play in a falling market' lesson.",
+   "KLAC, RKT and TRGP all sit above their stops; TRGP (-5%) is the weakest."
+  ],
+  "long": [
+   "Week -C$36 with no trades: the banks slipped (BNS 114.6, RY 262) and KLAC eased with the chips, but every stop is still under the price.",
+   "PBA and AES are green; AAPL is flat on its buy.",
+   "Cash C$946 stays idle by the 'name a sale first' rule; nothing in the book is near a stop, so there was no reason to trade."
+  ],
+  "futures": [
+   "Week flat at C$5,090: no fills. The micro gold short waits as a stop order at the 20-day low, far below the price.",
+   "The margin rule (one micro contract is 10-30x the book) kept him out of every new setup in a VIX-25 week.",
+   "Flat through the Fed and CPI shocks protected last month's gold gain; the gold short order still matches his trend rules."
+  ],
+  "options_aggr": [
+   "Week -C$567, the desk's worst: earnings calls lost -C$327 (S 34C -C$244, CHWY 27C -C$83) and a momentum call lost -C$237 (BAH 115C).",
+   "All three were short-dated calls that hit the -50% stop within 1-2 days: in a VIX-23 to 26 week, 8-14 days to expiry left no room.",
+   "His own lesson ('earnings-call plays lost all three times: wait for the report and buy the gap that holds') was right again; longer expiries come next."
+  ],
+  "options_safe": [
+   "Week +C$21: the RKT Dec 31 13.5P decays as RKT holds about 22 (about 40% above the strike).",
+   "One put at a time held; cash sits idle beside it, and that is the plan.",
+   "Steady player, steady week: no change."
+  ],
+  "crypto": [
+   "Top earner, +C$106: the extreme-fear BTC add (68,222) and the core BTC (62,475) both sit above their stops as BTC steadied at 47-48K in US$ terms.",
+   "No stops this week after 13 last week: the 7-day gap on fear adds and standing aside in the crash worked.",
+   "ETH and XRP are just above their buys; PEPE (meme bucket) is +17%."
+  ]
+ },
+ "lessons": {
+  "day": [
+   "In a VIX-23+ rate-shock week, intraday gappers reverse by midday: one clean break a day beats three attempts.",
+   "A Squeeze ORB that loses its range low in the first hour is done: no re-entry that day."
+  ],
+  "swing": [
+   "Check the S&P against its 20-day before every new buy, including insight-driven dip buys: NVDA was bought with SPY below it."
+  ],
+  "long": [
+   "A rate-hike week is a hold week too: the banks fell about 3% with the market, and every 18% stop held."
+  ],
+  "futures": [
+   "With a stop order resting far from the price, being flat through a Fed-and-CPI week is a position, not a missed week."
+  ],
+  "options_aggr": [
+   "In a VIX-23+ week, calls with under 15 days to expiry hit the -50% stop on one bad day: use 3-5 weeks to expiry or skip."
+  ],
+  "options_safe": [
+   "A put 40% out of the money needs no action: let it decay to expiry."
+  ],
+  "crypto": [
+   "After a crash week, stops placed under the panic low held: the bounce paid only the positions bought after the flush."
+  ]
+ },
+ "retire_lessons": {
+  "day": [
+   "ORB+VWAP beat Squeeze ORB this week (+C$90 on 3 vs +C$30 on 12): fewer, cleaner range breaks above VWAP."
+  ]
+ },
+ "adjustments": {
+  "day": {"scales": {"frequency": 8}, "why": "10 closed trades, 1 winner (-C$444) in a VIX 21-26 week: fewer attempts, keep aggression."},
+  "options_aggr": {"scales": {"holding": 4}, "why": "Three short-dated calls stopped at -50% within 1-2 days: longer expiries give the plays room in a volatile tape."}
+ }
+}

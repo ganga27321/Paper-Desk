@@ -3,8 +3,33 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2760.171968688537,
-  "positions": [],
+  "cash": 1664.4849686885373,
+  "positions": [
+   {
+    "id": "o147",
+    "kind": "stock",
+    "symbol": "YMAT",
+    "side": "long",
+    "qty": 270,
+    "entry": 4.05,
+    "entry_ts": "2026-12-14T14:50:00",
+    "stop": 3.76,
+    "target": 4.49,
+    "flat_by": "15:50",
+    "time_stop": null,
+    "why": "[Squeeze ORB] YMAT gapped +27% on 188x normal volume and is above VWAP (C$3.93); buy a break above the 15-min high C$4.04, stop under the range low C$3.76, half off at 1R, target 1.5157R. Float 0M, short interest 1%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "high": 4.15410885841095,
+    "low": 4.05,
+    "scale_out_r": 1,
+    "play": "Squeeze ORB",
+    "init_stop": 3.76,
+    "last": 4.0809513660975085
+   }
+  ],
   "pending": [
    {
     "id": "o146",
@@ -28,29 +53,6 @@
     "play": "Squeeze ORB",
     "scale_out_r": 1,
     "reserve": 780.3000000000001
-   },
-   {
-    "id": "o147",
-    "kind": "stock",
-    "symbol": "YMAT",
-    "qty": 270,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 4.05,
-    "stop": 3.76,
-    "target": 4.49,
-    "why": "[Squeeze ORB] YMAT gapped +27% on 188x normal volume and is above VWAP (C$3.93); buy a break above the 15-min high C$4.04, stop under the range low C$3.76, half off at 1R, target 1.5157R. Float 0M, short interest 1%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-14T14:47:51",
-    "valid_until": "2026-12-14T20:47:51",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 1093.5
    },
    {
     "id": "o148",
@@ -117,7 +119,7 @@
    "ICCM": "2026-11-18T20:51:00",
    "NCPL": "2026-11-19T20:21:00",
    "MAGN": "2026-11-19T20:51:00",
-   "YMAT": "2026-11-19T20:51:00",
+   "YMAT": "2026-12-14T14:51:00",
    "DDD": "2026-11-19T20:15:00",
    "CRVO": "2026-11-20T16:35:00",
    "BRUN": "2026-11-23T20:14:00",
@@ -163,22 +165,24 @@
    "LAES": "2026-12-10T20:52:00",
    "ZH": "2026-12-10T20:16:00",
    "SKIL": "2026-12-11T15:28:00",
-   "VLRS": "2026-12-11T20:50:00"
+   "VLRS": "2026-12-11T20:50:00",
+   "AKAN": "2026-12-14T14:51:00",
+   "NXL": "2026-12-14T14:51:00"
   },
   "day": {
    "date": "2026-12-14",
-   "trades": 0,
+   "trades": 1,
    "start_eq": 2760.171968688537
   },
   "week": {
    "key": "2026-W51",
-   "trades": 0
+   "trades": 1
   },
   "realized": -131.74548944120843,
   "seq": 150,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2760.171968688537,
+  "equity_last": 2766.3418375348647,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

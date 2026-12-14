@@ -996,3 +996,4 @@
 {"ts": "2026-12-14T15:03:26Z", "event": "rejected", "trader": "options_aggr", "symbol": "SHOP 2026-12-31 185C", "reason": "market mood sized it to zero", "why": "[Momentum call] SHOP ripping: +13.8% in 5 days on 11.4x volume. Buy the 2026-12-31 $185 call at $2.80 (stock $167.51). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.7 for a risk-off market."}
 {"ts": "2026-12-14T15:18:20Z", "event": "close", "trader": "day", "symbol": "YMAT", "kind": "stock", "price": 3.76, "pnl": -80.33, "why": "stop hit"}
 {"ts": "2026-12-14T15:18:20Z", "event": "halt", "trader": "day", "reason": "day loss -3.0% hit the 2% limit"}
+{"ts": "2026-12-14T16:03:53Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No new option after 11:00"}

@@ -147,5 +147,41 @@
     "week_pnl": -567.22
    }
   ]
+ },
+ "2026-W51": {
+  "winner": "options_safe",
+  "name": "Theo",
+  "week_pnl": 0.0,
+  "bonus": 0,
+  "board": [
+   {
+    "trader": "options_safe",
+    "week_pnl": 0.0
+   },
+   {
+    "trader": "options_aggr",
+    "week_pnl": 0.0
+   },
+   {
+    "trader": "futures",
+    "week_pnl": 0.0
+   },
+   {
+    "trader": "day",
+    "week_pnl": 0.0
+   },
+   {
+    "trader": "swing",
+    "week_pnl": -0.19
+   },
+   {
+    "trader": "long",
+    "week_pnl": -0.25
+   },
+   {
+    "trader": "crypto",
+    "week_pnl": -1.01
+   }
+  ]
  }
 }

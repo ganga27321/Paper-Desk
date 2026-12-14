@@ -483,5 +483,13 @@
     "After a crash week, stops under the panic low held."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:33",
+  "late": false,
+  "notes": {
+   "options_aggr": "Vega: no option order was queued this morning, so nothing to change. AVGO opened 361.45 (above 345) with VIX 23.3, so the playbook's call condition is met, but the convene can't add an order; it goes on Tuesday's table if AVGO holds. Plan B (no new option after 11:00) and Plan C (VIX over 25) stand.",
+   "options_safe": "Theo: RKT Dec 31 13.5P kept: stock 15.48 at the open, 15% above the strike with 17 days left; no live bid/ask yet (last 0.23). One put at a time, no second put; Plan B and Plan C unchanged."
+  }
  }
 }

@@ -1000,3 +1000,4 @@
 {"ts": "2026-12-14T17:04:24Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}
 {"ts": "2026-12-14T18:05:16Z", "event": "skip", "trader": "swing", "symbol": "ORCL", "reason": "earnings too close: Sam trades the reaction, not the coin flip"}
 {"ts": "2026-12-14T18:05:16Z", "event": "rejected", "trader": "swing", "symbol": "AVGO", "reason": "market mood sized it to zero", "why": "[Tabled at the meeting] Tabled at the meeting: AVGO at C$506.29, +10.6% in 5 days, RSI 57, volume 1.9x. Stop 2.61 ATR, half off at 1R, target 3 ATR, out after 13 trading days if neither. 10-yr yield -0.15 pts in 5 days Sized x0.6 for a risk-off market."}
+{"ts": "2026-12-14T19:07:39Z", "event": "plan_activated", "trader": "options_safe", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:00"}, "note": "One put open: no second put"}

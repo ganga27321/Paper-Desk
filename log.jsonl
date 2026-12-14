@@ -998,3 +998,5 @@
 {"ts": "2026-12-14T15:18:20Z", "event": "halt", "trader": "day", "reason": "day loss -3.0% hit the 2% limit"}
 {"ts": "2026-12-14T16:03:53Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No new option after 11:00"}
 {"ts": "2026-12-14T17:04:24Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}
+{"ts": "2026-12-14T18:05:16Z", "event": "skip", "trader": "swing", "symbol": "ORCL", "reason": "earnings too close: Sam trades the reaction, not the coin flip"}
+{"ts": "2026-12-14T18:05:16Z", "event": "rejected", "trader": "swing", "symbol": "AVGO", "reason": "market mood sized it to zero", "why": "[Tabled at the meeting] Tabled at the meeting: AVGO at C$506.29, +10.6% in 5 days, RSI 57, volume 1.9x. Stop 2.61 ATR, half off at 1R, target 3 ATR, out after 13 trading days if neither. 10-yr yield -0.15 pts in 5 days Sized x0.6 for a risk-off market."}

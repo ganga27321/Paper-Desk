@@ -1,0 +1,502 @@
+{
+ "date": "2026-12-15",
+ "market_view": "Pre-market 6:40 ET Tuesday. Monday's early bounce reversed: SPY -1.1% to 697.43, QQQ -1.4%, IWM -0.9%, VIX 24.6; the S&P is -3.3% in 5 days and under its 20-day. Overnight Oracle beat (adj. EPS US$2.04 vs 1.89, revenue US$22.1B vs ~21.3B, cloud infrastructure +146%), but its after-hours pop faded from ~5% to +1.3%. Canada CPI fell to 2.4% (forecast ~2.6%). Futures: SPY 701.76 (+0.6%), QQQ +0.7%, VIX 24.2, 10-year 4.86%, WTI US$77.1, gold US$3,718, BTC US$45,380, crypto Fear & Greed 5. US PPI at 8:30, retail sales Wednesday, ECB/BoE Thursday with Micron and Nike after the close, BoJ Friday.",
+ "tabled": [
+  "ORCL",
+  "AVGO",
+  "BTC-USD"
+ ],
+ "events": [
+  {
+   "name": "Canada November CPI (Mon)",
+   "status": "released",
+   "actual": "2.4% y/y vs ~2.6% expected (Oct 3.1%); -0.3% m/m; core ex food/energy 1.9%",
+   "reaction": "TSX -0.9% Monday with the US; Bank of Canada pause now expected"
+  },
+  {
+   "name": "Oracle fiscal Q2 (Mon after close)",
+   "status": "released",
+   "actual": "Adj. EPS US$2.04 vs 1.89; revenue US$22.1B vs ~21.3B; cloud infrastructure +146%; Q3 guide US$2.03-2.11",
+   "reaction": "After-hours pop of ~5% faded to +1.3%; ORCL 99.91 pre-market"
+  },
+  {
+   "name": "US November PPI",
+   "time_et": "08:30",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  },
+  {
+   "name": "Rest of week: retail sales Wed 08:30, ECB/BoE Thu, Micron/Nike/Accenture Thu after close, BoJ Fri",
+   "status": "ahead",
+   "actual": null,
+   "reaction": null
+  }
+ ],
+ "scenarios": [
+  {
+   "if": "SPY holds 700 after PPI and ORCL holds 100 into 10:00",
+   "then": "AI relief try: Dax may take one ORB+VWAP long on ORCL or AVGO; swing and long still wait for SPY over its 20-day"
+  },
+  {
+   "if": "PPI comes in hot and SPY loses Monday's 697 low",
+   "then": "Rate fear back: no new buys anywhere; open positions run on stops"
+  },
+  {
+   "if": "ORCL loses 96 (gives back the beat)",
+   "then": "Read-through for KLAC, NVDA, AVGO: no adds, stops stay"
+  },
+  {
+   "if": "BTC loses US$44,000",
+   "then": "Kai's stops handle exits; no more fear adds this week"
+  },
+  {
+   "if": "VIX over 26",
+   "then": "Dax and Vega stand down for the day"
+  }
+ ],
+ "news_tickers": [
+  "ORCL",
+  "AVGO",
+  "MU",
+  "NKE",
+  "NVDA",
+  "LEN"
+ ],
+ "levels": {
+  "KLAC": {
+   "stop": 130.295
+  },
+  "RKT": {
+   "stop": 13.4319
+  },
+  "TRGP": {
+   "stop": 275.634
+  },
+  "NVDA": {
+   "stop": 95.3644
+  },
+  "AAPL": {
+   "stop": 288.145
+  },
+  "AES": {
+   "stop": 12.0006
+  },
+  "BNS.TO": {
+   "stop": 107.94
+  },
+  "RY": {
+   "stop": 163.735
+  },
+  "SHEL": {
+   "stop": 79.8507
+  },
+  "PBA": {
+   "stop": 39.6451
+  },
+  "BTC-USD": {
+   "stop": 40500,
+   "no_buy_above": 52000
+  },
+  "PEPE24478-USD": {
+   "stop": 3.10275e-06
+  },
+  "ETH-USD": {
+   "stop": 1242.84,
+   "no_buy_above": 1600
+  },
+  "XRP-USD": {
+   "stop": 0.730647
+  },
+  "SPY": {
+   "stop": 685
+  },
+  "QQQ": {
+   "stop": 610
+  },
+  "IWM": {
+   "stop": 248
+  },
+  "GC=F": {
+   "stop": 3600
+  },
+  "ORCL": {
+   "stop": 93.5,
+   "no_buy_above": 106
+  },
+  "AVGO": {
+   "stop": 325,
+   "no_buy_above": 370
+  }
+ },
+ "avoid": {
+  "MOD": "pinned to Samsung's US$267.35 cash deal",
+  "ZS": "pinned to CrowdStrike's all-stock takeover",
+  "ANT": "under three weeks of history, no levels for stops",
+  "PEPE24478-USD": "meme buys stay off while Fear & Greed is in single digits",
+  "YMAT": "Dax's failed Squeeze ORB Monday: no re-entry this week"
+ },
+ "limits": {
+  "day": {
+   "max_day_loss_pct": 2,
+   "max_trades_day": 1
+  },
+  "swing": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 0
+  },
+  "long": {
+   "max_trades_day": 0
+  },
+  "options_aggr": {
+   "max_day_loss_pct": 6,
+   "max_trades_day": 1
+  },
+  "options_safe": {
+   "max_trades_day": 0
+  },
+  "futures": {
+   "max_day_loss_pct": 4,
+   "max_trades_day": 1
+  },
+  "crypto": {
+   "max_day_loss_pct": 5,
+   "max_trades_day": 0
+  }
+ },
+ "shared_notes": [
+  "Monday: Dax's YMAT Squeeze ORB (gapped +27%) bought 4.05 and stopped at 3.76 within 26 minutes, -C$80: one trade today.",
+  "Kai's extreme-fear BTC add fired at 08:20 UTC today (Fear & Greed 5): no more crypto buys this week.",
+  "Vega didn't trade Monday: the AVGO call had no Plan A order. Today's AVGO call is an order with its stop.",
+  "SPY is still under its 20-day: Sam and Lena hold.",
+  "Option orders go live at 9:45 ET; Vega and Theo meet at 9:31."
+ ],
+ "traders": {
+  "day": {
+   "view": "Dax: YMAT cost me C$80 in 26 minutes Monday: a +27% gapper on 188x volume that never held its range. Lesson re-learned. Today one trade only, ORB+VWAP after 10:00 on a liquid name with real news: ORCL after its beat, or AVGO riding it. If PPI is hot and SPY breaks 697, no trade.",
+   "playbook": [
+    {
+     "if": "ORCL holds 100 and breaks its 30-minute high on 2x volume",
+     "then": "one long, stop under the range low, half at 1R, stop to breakeven"
+    },
+    {
+     "if": "SPY under 697 at 10:00",
+     "then": "no trade"
+    },
+    {
+     "if": "a microcap gaps 25%+",
+     "then": "skip it: YMAT lesson"
+    },
+    {
+     "if": "a trade reaches 1R in a VIX-24 tape",
+     "then": "sell half, stop to breakeven at once"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "No new entries after 14:00; flat by 15:50",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 2
+     },
+     "note": "Down 2%: stand aside",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 2% on the day or VIX over 26: stand aside.",
+   "lessons_applied": [
+    "Microcap squeezes gapping 40%+ fail in the first five minutes: YMAT at +27% failed the same way, so no gappers today.",
+    "In a VIX-23+ rate-shock week, one clean break a day beats three attempts.",
+    "In a VIX-25+ afternoon, take the 1R half and move the stop to breakeven at once."
+   ]
+  },
+  "swing": {
+   "view": "Sam: Holding KLAC (C$195, -7% from entry), RKT, TRGP and NVDA with C$1,325 cash. Oracle's beat is good for KLAC and NVDA on paper, but the after-hours fade says the market wants proof. SPY 697 is still under its 20-day: no new play. Lena, our KLAC stops at C$188 are 3.7% away, the one to watch.",
+   "playbook": [
+    {
+     "if": "ORCL holds its gain and SPY reclaims 710",
+     "then": "hold; KLAC and NVDA run on their stops, no add"
+    },
+    {
+     "if": "KLAC hits its C$188 stop",
+     "then": "the stop sells it; no replacement today"
+    },
+    {
+     "if": "PPI hot and 10-year back over 4.95%",
+     "then": "RKT (rate-sensitive) is the first to watch; stop stays at its level"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "stopped_out",
+      "symbol": "KLAC"
+     },
+     "note": "KLAC out: no replacement today",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 28
+     },
+     "note": "Fear spike: no new buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 25 at the close or a 4% day loss: no new buys, stops stay.",
+   "lessons_applied": [
+    "Check the S&P against its 20-day before every new buy: SPY is under it.",
+    "When fully invested, a new setup needs a planned sale: none named today.",
+    "Don't open a new play in a falling market."
+   ]
+  },
+  "long": {
+   "view": "Lena: Every stop about 18% under its buy and intact. Canada's CPI at 2.4% takes the Bank of Canada off the table: good for BNS.TO (C$112, my worst at -15%), RY and PBA over time. KLAC is my shared risk with Sam. No buys: cash C$946 is under one position, and no sale is named.",
+   "playbook": [
+    {
+     "if": "BNS.TO and RY rally on the BoC-pause read",
+     "then": "hold; no adds"
+    },
+    {
+     "if": "KLAC hits its stop",
+     "then": "the stop sells it; no replacement the same day"
+    },
+    {
+     "if": "US PPI is hot and banks fall",
+     "then": "hold: a rate week is a hold week"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "10:00"
+     },
+     "note": "No buy until a sale is named",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 30
+     },
+     "note": "Fear spike: stops stay, no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 28: no buys this week.",
+   "lessons_applied": [
+    "A rate-hike week is a hold week too: every 18% stop held.",
+    "When cash drops under one position's size, name the next sale before tabling a new buy.",
+    "A paper drawdown with every stop intact is not a reason to sell."
+   ]
+  },
+  "futures": {
+   "view": "Fox: Flat with the micro gold short resting on a 20-day-low break near US$3,425. Gold +0.8% to US$3,718 and silver +2.5% Monday: the down-trend is wobbling. If gold closes over its 50-day EMA the order is wrong and goes at the next meeting. Crude at US$77 under all its averages, but breakouts and breakdowns fade in this tape.",
+   "playbook": [
+    {
+     "if": "gold closes above its 50-day EMA",
+     "then": "cancel the short order at the next meeting"
+    },
+    {
+     "if": "PPI hot and gold drops through US$3,650",
+     "then": "noted; the order still waits at the 20-day low"
+    },
+    {
+     "if": "crude breaks US$75 on a 5-minute close",
+     "then": "no trade: a risk-off tape fades breakdowns too"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "12:00"
+     },
+     "note": "No signal by noon: flat for the day",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "day_loss_over",
+      "pct": 4
+     },
+     "note": "Down 4%: no new futures",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 4% on the day: no new futures.",
+   "lessons_applied": [
+    "Breakouts above a round number fade in a risk-off tape: buy on a 5-minute close, not a touch.",
+    "With a stop order resting far from the price, being flat through a rates week is a position."
+   ]
+  },
+  "options_aggr": {
+   "view": "Vega: Monday my AVGO condition hit (361 at the open) but I had no order, and AVGO faded to 348. Today it is 352.66 pre-market on Oracle's beat. Plan A is one AVGO January call, about 5% out of the money, stop -50%, only if AVGO holds above 345 at 9:45 and VIX is under 25. No Oracle chase: the fade says wait.",
+   "playbook": [
+    {
+     "if": "AVGO under 345 at 9:45 or VIX over 25",
+     "then": "cancel the call at the convene"
+    },
+    {
+     "if": "the call doubles",
+     "then": "take it"
+    },
+    {
+     "if": "ORCL extends past its after-hours high",
+     "then": "noted for Wednesday; one option a day"
+    }
+   ],
+   "orders": [
+    {
+     "symbol": "AVGO",
+     "kind": "option",
+     "right": "C",
+     "action": "BUY_TO_OPEN",
+     "dte": [
+      25,
+      37
+     ],
+     "otm_pct": 0.05,
+     "contracts": 1,
+     "why": "Plan A: AVGO back over its 50-day after Oracle's cloud beat; a 3-5 week call about 5% out of the money; Vega's -50% stop and +100% target rules apply"
+    }
+   ],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "11:00"
+     },
+     "note": "No new option after 11:00",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 25
+     },
+     "note": "Fear spike: no new options",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 6% on the day or VIX over 25: no new options.",
+   "lessons_applied": [
+    "Buy calls on a reclaim of a key level: AVGO back over its 50-day.",
+    "In a VIX-23+ week, calls under 15 days to expiry hit the -50% stop: 31 days to expiry.",
+    "Earnings-call plays lost: no ORCL call on the report."
+   ]
+  },
+  "options_safe": {
+   "view": "Theo: RKT Dec 31 13.5 put, 16 days left, RKT about US$15.7, 14% above the strike. One put at a time; the rest of the cash stays parked. Vega takes today's risk; I collect decay.",
+   "playbook": [
+    {
+     "if": "RKT holds above 14",
+     "then": "let the put decay"
+    },
+    {
+     "if": "RKT closes under 13.5 at expiry",
+     "then": "take the 100 shares, sell covered calls"
+    },
+    {
+     "if": "VIX over 27",
+     "then": "no new put"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "time_after",
+      "time_et": "14:00"
+     },
+     "note": "One put open: no second put",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "vix_above",
+      "level": 27
+     },
+     "note": "Fear spike: keep the cash",
+     "orders": []
+    }
+   ],
+   "failsafe": "VIX over 27 or RKT under 13.5: no new put.",
+   "lessons_applied": [
+    "One put at a time with C$3,000.",
+    "A put far out of the money needs no action: let it decay."
+   ]
+  },
+  "crypto": {
+   "view": "Kai: The extreme-fear add fired at 08:20 UTC (Fear & Greed 5, BTC about US$44,100). That is my one fear add for 7 days. BTC US$45,380, ETH US$1,387 (-4% in 5 days, under my C$1,793 stop is a risk), XRP near its stop. Stops under the panic lows; no more buys.",
+   "playbook": [
+    {
+     "if": "BTC loses US$44,000",
+     "then": "stops handle exits; no buys"
+    },
+    {
+     "if": "ETH hits its stop",
+     "then": "the stop sells it; no replacement this week"
+    },
+    {
+     "if": "BTC reclaims US$52,000",
+     "then": "noted; a bounce isn't a buy"
+    }
+   ],
+   "orders": [],
+   "plan_b": [
+    {
+     "when": {
+      "type": "price_above",
+      "symbol": "BTC-USD",
+      "level": 52000
+     },
+     "note": "A bounce isn't a buy",
+     "orders": []
+    }
+   ],
+   "plan_c": [
+    {
+     "when": {
+      "type": "price_below",
+      "symbol": "BTC-USD",
+      "level": 44000
+     },
+     "note": "Deeper flush: no buys",
+     "orders": []
+    }
+   ],
+   "failsafe": "Down 5% on the day: no buys.",
+   "lessons_applied": [
+    "One extreme-fear add every 7 days: today's was it.",
+    "In crash mode the 7-day gap is a ceiling, not a target.",
+    "After a crash week, stops under the panic low held."
+   ]
+  }
+ }
+}

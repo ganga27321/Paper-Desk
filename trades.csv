@@ -275,3 +275,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-11T20:51:25Z,day,SELL,stock,VLRS,113,12.287369,2.78,1388.47,-4.2,50.3,flat by 15:50 (day trade closed before the bell),autopilot,yes
 2026-12-14T14:52:51Z,day,BUY,stock,YMAT,270,4.05,2.19,1093.5,,39.6,"[Squeeze ORB] YMAT gapped +27% on 188x normal volume and is above VWAP (C$3.93); buy a break above the 15-min high C$4.04, stop under the range low C$3.76, half off at 1R, target 1.5157R. Float 0M, short interest 1%: squeeze candidate. Sized x0.75 for a risk-off market.",autopilot,yes
 2026-12-14T15:18:20Z,day,SELL,stock,YMAT,270,3.76,2.03,1015.2,-80.33,38.4,stop hit,autopilot,yes
+2026-12-15T08:20:43Z,crypto,BUY,crypto,BTC-USD,0.00026114,63607.170211,0.1,16.61,,0.8,[Extreme-fear buy] Crypto Fear & Greed at 5 (extreme fear): add 5% to BTC. ETH/BTC above its 20-day: alt season on.,autopilot,no (sandbox)

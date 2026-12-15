@@ -1008,3 +1008,4 @@
 {"ts": "2026-12-15T06:20:18Z", "event": "skip", "trader": "crypto", "symbol": "growth bucket", "reason": "no growth coin above its 20-day average; cash waits"}
 {"ts": "2026-12-15T06:20:18Z", "event": "order", "trader": "crypto", "symbol": "BTC-USD", "kind": "crypto", "qty": 0.00026114, "type": "market", "price": null, "why": "[Extreme-fear buy] Crypto Fear & Greed at 5 (extreme fear): add 5% to BTC. ETH/BTC above its 20-day: alt season on.", "source": "autopilot"}
 {"ts": "2026-12-15T06:20:18Z", "event": "rejected", "trader": "crypto", "symbol": "ETH-USD", "reason": "not enough buying power", "why": "[Extreme-fear buy] Crypto Fear & Greed at 5 (extreme fear): add 5% to ETH. ETH/BTC above its 20-day: alt season on."}
+{"ts": "2026-12-15T08:20:43Z", "event": "open", "trader": "crypto", "symbol": "BTC-USD", "kind": "crypto", "qty": 0.00026114, "price": 63607.17021107301, "at": "2026-12-15T06:25:00"}

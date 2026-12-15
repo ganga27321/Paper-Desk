@@ -377,7 +377,7 @@
       25,
       37
      ],
-     "otm_pct": 0.05,
+     "otm_pct": 0.1,
      "contracts": 1,
      "why": "Plan A: AVGO back over its 50-day after Oracle's cloud beat; a 3-5 week call about 5% out of the money; Vega's -50% stop and +100% target rules apply"
     }
@@ -497,6 +497,22 @@
     "In crash mode the 7-day gap is a ceiling, not a target.",
     "After a crash week, stops under the panic low held."
    ]
+  }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "late": false,
+  "changes": {
+   "options_aggr": [
+    {
+     "index": 0,
+     "otm_pct": 0.1
+    }
+   ]
+  },
+  "notes": {
+   "options_aggr": "Vega: AVGO 359.00 at the open (above 345), VIX 23.5: the AVGO call stays. The engine's 5%-out Jan 15 380 call is 9.00/12.00 (28.6% spread), about C$1,730 a contract, 68% of the book; moved to about 10% out of the money for a cheaper contract so a -50% stop costs well under his 20% risk. Plan B (no new option after 11:00) and Plan C (VIX over 25) stand. Engine pick now: Jan 15 390 call, 6.25/10.00 (spreads wide in the first minutes), about C$1,441 a contract.",
+   "options_safe": "Theo: RKT Dec 31 13.5P kept: RKT 15.76, 14% above the strike, 16 days left, last 0.10. One put at a time; Plan B and C unchanged."
   }
  }
 }

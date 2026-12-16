@@ -27,80 +27,10 @@
     "scale_out_r": 1,
     "play": "Squeeze ORB",
     "init_stop": 1.37,
-    "last": 1.4499731304883312
+    "last": 1.432444617574987
    }
   ],
-  "pending": [
-   {
-    "id": "o151",
-    "kind": "stock",
-    "symbol": "LIDR",
-    "qty": 303,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 1.8,
-    "stop": 1.55,
-    "target": 2.18,
-    "why": "[Squeeze ORB] LIDR gapped +96% on 5321x normal volume and is above VWAP (C$1.64); buy a break above the 15-min high C$1.79, stop under the range low C$1.55, half off at 1R, target 1.5157R. Float 42M, short interest 4%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-16T14:47:47",
-    "valid_until": "2026-12-16T20:47:47",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 545.4
-   },
-   {
-    "id": "o152",
-    "kind": "stock",
-    "symbol": "GYRE",
-    "qty": 82,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 7.71,
-    "stop": 6.79,
-    "target": 9.1,
-    "why": "[Squeeze ORB] GYRE gapped +19% on 49x normal volume and is above VWAP (C$7.17); buy a break above the 15-min high C$7.70, stop under the range low C$6.79, half off at 1R, target 1.5157R. Float 39M, short interest 8%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-16T14:47:47",
-    "valid_until": "2026-12-16T20:47:47",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
-    "scale_out_r": 1,
-    "reserve": 632.22
-   },
-   {
-    "id": "o154",
-    "kind": "stock",
-    "symbol": "EXK",
-    "qty": 81,
-    "side": "long",
-    "entry_type": "stop",
-    "price": 11.39,
-    "stop": 10.7,
-    "target": 12.44,
-    "why": "[ORB+VWAP] EXK gapped +16% on 23x normal volume and is above VWAP (C$11.02); buy a break above the 15-min high C$11.38, stop under the range low C$10.70, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "created": "2026-12-16T14:47:47",
-    "valid_until": "2026-12-16T20:47:47",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "ORB+VWAP",
-    "scale_out_r": 1,
-    "reserve": 922.59
-   }
-  ],
+  "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -191,16 +121,17 @@
    "VLRS": "2026-12-11T20:50:00",
    "AKAN": "2026-12-14T15:17:00",
    "NXL": "2026-12-14T15:17:00",
-   "EXK": "2026-12-16T17:23:00",
-   "GANX": "2026-12-16T17:23:00",
-   "GYRE": "2026-12-16T17:20:00",
-   "LIDR": "2026-12-16T17:23:00",
+   "EXK": "2026-12-16T17:28:00",
+   "GANX": "2026-12-16T17:28:00",
+   "GYRE": "2026-12-16T17:28:00",
+   "LIDR": "2026-12-16T17:28:00",
    "CANG": "2026-12-16T16:43:00"
   },
   "day": {
    "date": "2026-12-16",
    "trades": 2,
-   "start_eq": 2677.6545686885374
+   "start_eq": 2677.6545686885374,
+   "halted": "day loss -2.0% hit the 2% limit"
   },
   "week": {
    "key": "2026-W51",
@@ -210,7 +141,7 @@
   "seq": 155,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2629.7206588308622,
+  "equity_last": 2623.3753371562316,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

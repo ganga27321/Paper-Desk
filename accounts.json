@@ -3,7 +3,7 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2102.6747055940864,
+  "cash": 2104.8303855940862,
   "positions": [
    {
     "id": "o153",
@@ -27,32 +27,7 @@
     "scale_out_r": 1,
     "play": "Squeeze ORB",
     "init_stop": 1.37,
-    "last": 1.534706736257533
-   },
-   {
-    "id": "o155",
-    "kind": "stock",
-    "symbol": "CANG",
-    "side": "long",
-    "qty": 1,
-    "entry": 1.872198697056831,
-    "entry_ts": "2026-12-16T15:06:00",
-    "stop": 1.8722,
-    "target": 2.16,
-    "flat_by": "15:50",
-    "time_stop": null,
-    "why": "[Squeeze ORB] CANG gapped +10% on 7x normal volume and is above VWAP (C$1.80); buy a break above the 15-min high C$1.86, stop under the range low C$1.68, half off at 1R, target 1.5157R. Float 17M, short interest 21%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "high": 2.113642089756013,
-    "low": 1.872198697056831,
-    "scale_out_r": 1,
-    "play": "Squeeze ORB",
-    "last": 2.0774494511013017,
-    "init_stop": 1.68,
-    "scaled": true
+    "last": 1.5486096174826969
    }
   ],
   "pending": [
@@ -216,11 +191,11 @@
    "VLRS": "2026-12-11T20:50:00",
    "AKAN": "2026-12-14T15:17:00",
    "NXL": "2026-12-14T15:17:00",
-   "EXK": "2026-12-16T16:38:00",
-   "GANX": "2026-12-16T16:38:00",
-   "GYRE": "2026-12-16T16:38:00",
-   "LIDR": "2026-12-16T16:38:00",
-   "CANG": "2026-12-16T16:38:00"
+   "EXK": "2026-12-16T16:43:00",
+   "GANX": "2026-12-16T16:43:00",
+   "GYRE": "2026-12-16T16:42:00",
+   "LIDR": "2026-12-16T16:43:00",
+   "CANG": "2026-12-16T16:43:00"
   },
   "day": {
    "date": "2026-12-16",
@@ -231,11 +206,11 @@
    "key": "2026-W51",
    "trades": 3
   },
-  "realized": -212.07588944120846,
+  "realized": -211.7924081382653,
   "seq": 155,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2660.315993570415,
+  "equity_last": 2665.4270671228223,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

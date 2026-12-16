@@ -97,6 +97,29 @@
     "play": "ORB+VWAP",
     "scale_out_r": 1,
     "reserve": 922.59
+   },
+   {
+    "id": "o155",
+    "kind": "stock",
+    "symbol": "CANG",
+    "qty": 1,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 1.87,
+    "stop": 1.68,
+    "target": 2.16,
+    "why": "[Squeeze ORB] CANG gapped +10% on 7x normal volume and is above VWAP (C$1.80); buy a break above the 15-min high C$1.86, stop under the range low C$1.68, half off at 1R, target 1.5157R. Float 17M, short interest 21%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-16T14:57:57",
+    "valid_until": "2026-12-16T20:57:57",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 1.87
    }
   ],
   "last_bar": {
@@ -189,10 +212,10 @@
    "VLRS": "2026-12-11T20:50:00",
    "AKAN": "2026-12-14T15:17:00",
    "NXL": "2026-12-14T15:17:00",
-   "EXK": "2026-12-16T14:51:00",
-   "GANX": "2026-12-16T14:51:00",
-   "GYRE": "2026-12-16T14:51:00",
-   "LIDR": "2026-12-16T14:51:00"
+   "EXK": "2026-12-16T14:56:00",
+   "GANX": "2026-12-16T14:56:00",
+   "GYRE": "2026-12-16T14:56:00",
+   "LIDR": "2026-12-16T14:56:00"
   },
   "day": {
    "date": "2026-12-16",
@@ -204,7 +227,7 @@
    "trades": 1
   },
   "realized": -212.07588944120846,
-  "seq": 154,
+  "seq": 155,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 2677.6545686885374,

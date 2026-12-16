@@ -406,8 +406,8 @@
       25,
       37
      ],
-     "otm_pct": 0.1,
-     "contracts": 1,
+     "otm_pct": 0.12,
+     "contracts": 2,
      "why": "Plan A: AVGO back over its 50-day with the chip bounce after Oracle's follow-through; a January call about 10% out of the money; Vega's -50% stop and +100% target rules apply"
     }
    ],
@@ -526,6 +526,23 @@
     "In crash mode the 7-day gap is a ceiling, not a target.",
     "After a crash week, stops under the panic low held."
    ]
+  }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "late": false,
+  "changes": {
+   "options_aggr": [
+    {
+     "index": 0,
+     "otm_pct": 0.12,
+     "contracts": 2
+    }
+   ]
+  },
+  "notes": {
+   "options_aggr": "Vega: AVGO 364.69 at the open (above 345), VIX 24.4: the January call stays. Tuesday one contract times the risk-off mood cut rounded to zero, so per his lesson: two contracts on a cheaper strike, about 12% out of the money (Jan 15 400-410 area; the 400 call is 3.05/9.05, wide in the first minutes). Plan B (no new option after 11:00) and Plan C (VIX over 25) stand.",
+   "options_safe": "Theo: RKT Dec 31 13.5P kept: RKT 15.16, 11% above the strike, 15 days left, last 0.10. One put at a time; Plan B and C unchanged."
   }
  }
 }

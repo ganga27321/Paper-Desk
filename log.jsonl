@@ -1037,3 +1037,4 @@
 {"ts": "2026-12-16T16:08:03Z", "event": "scan", "warning": "screener page 0 failed: HTTPError('HTTP Error 401: ')"}
 {"ts": "2026-12-16T16:18:52Z", "event": "halt", "trader": "options_aggr", "reason": "day loss -7.9% hit the 6% limit"}
 {"ts": "2026-12-16T16:44:17Z", "event": "close", "trader": "day", "symbol": "CANG", "kind": "stock", "price": 2.16, "pnl": 0.28, "why": "target hit"}
+{"ts": "2026-12-16T17:04:21Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}

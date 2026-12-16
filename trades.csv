@@ -282,3 +282,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-16T15:02:58Z,options_aggr,BUY_TO_OPEN,option,AVGO 2027-01-15 400C,1,11.050884,0.99,1105.09,,43.6,Meeting: Plan A: AVGO back over its 50-day with the chip bounce after Oracle's follow-through; a January call about 10% out of the money; Vega's -50% stop and +100% target rules apply Sized x0.7 for a risk-off market.,meeting,yes
 2026-12-16T15:07:54Z,day,BUY,stock,CANG,1,1.872199,0.0,1.87,,0.1,"[Squeeze ORB] CANG gapped +10% on 7x normal volume and is above VWAP (C$1.80); buy a break above the 15-min high C$1.86, stop under the range low C$1.68, half off at 1R, target 1.5157R. Float 17M, short interest 21%: squeeze candidate. Sized x0.75 for a risk-off market.",autopilot,yes
 2026-12-16T16:44:17Z,day,SELL,stock,CANG,1,2.16,0.0,2.16,0.28,0.1,target hit,autopilot,yes
+2026-12-16T18:10:10Z,day,SELL,stock,GANX,362,1.37,0.99,495.94,-77.01,19.1,stop hit,autopilot,yes

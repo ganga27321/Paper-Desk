@@ -1032,3 +1032,4 @@
 {"ts": "2026-12-16T15:02:57Z", "event": "open", "trader": "swing", "symbol": "ORCL", "kind": "stock", "qty": 2, "price": 162.90897594630042, "at": "2026-12-16T14:50:00"}
 {"ts": "2026-12-16T15:02:58Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy until a sale is named"}
 {"ts": "2026-12-16T15:02:58Z", "event": "open", "trader": "options_aggr", "symbol": "AVGO 2027-01-15 400C", "kind": "option", "qty": 1, "price": 11.05088438987732, "at": "2026-12-16T15:02:58"}
+{"ts": "2026-12-16T15:07:54Z", "event": "open", "trader": "day", "symbol": "CANG", "kind": "stock", "qty": 1, "price": 1.872198697056831, "at": "2026-12-16T15:06:00"}

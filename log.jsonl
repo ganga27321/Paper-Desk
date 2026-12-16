@@ -1035,3 +1035,4 @@
 {"ts": "2026-12-16T15:07:54Z", "event": "open", "trader": "day", "symbol": "CANG", "kind": "stock", "qty": 1, "price": 1.872198697056831, "at": "2026-12-16T15:06:00"}
 {"ts": "2026-12-16T15:33:24Z", "event": "plan_activated", "trader": "crypto", "plan": "plan_c", "index": 0, "when": {"type": "price_below", "symbol": "BTC-USD", "level": 43000}, "note": "Deeper flush: no buys"}
 {"ts": "2026-12-16T16:08:03Z", "event": "scan", "warning": "screener page 0 failed: HTTPError('HTTP Error 401: ')"}
+{"ts": "2026-12-16T16:18:52Z", "event": "halt", "trader": "options_aggr", "reason": "day loss -7.9% hit the 6% limit"}

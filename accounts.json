@@ -767,7 +767,7 @@
    }
   ],
   "last_bar": {
-   "GC=F": "2026-12-16T12:40:00",
+   "GC=F": "2026-12-16T13:45:00",
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
@@ -1116,7 +1116,7 @@
   }
  },
  "crypto": {
-  "cash": 501.5264874874299,
+  "cash": 770.9008801132463,
   "positions": [
    {
     "id": "o30",
@@ -1140,7 +1140,7 @@
     "low": 62475.47441935167,
     "play": "Core bucket",
     "init_stop": 35239.33345705,
-    "last": 63681.09030534094
+    "last": 63192.45881552342
    },
    {
     "id": "o32",
@@ -1165,7 +1165,7 @@
     "trail_pct": 18,
     "play": "Meme bucket",
     "init_stop": 2.86e-06,
-    "last": 5.20127992481543e-06
+    "last": 5.19951567506282e-06
    },
    {
     "id": "o33",
@@ -1189,7 +1189,7 @@
     "low": 68222.11468060082,
     "play": "Extreme-fear buy",
     "init_stop": 38609.17097771,
-    "last": 63681.09030534094
+    "last": 63192.45881552342
    },
    {
     "id": "o36",
@@ -1213,32 +1213,7 @@
     "low": 2056.336399051943,
     "play": "Core bucket",
     "init_stop": 1161.8900795,
-    "last": 1984.3028438404872
-   },
-   {
-    "id": "o37",
-    "kind": "crypto",
-    "symbol": "XRP-USD",
-    "side": "long",
-    "qty": 256.46312872,
-    "entry": 1.1262246724021452,
-    "entry_ts": "2026-12-08T05:10:00",
-    "stop": 1.0566836501930952,
-    "target": null,
-    "flat_by": null,
-    "time_stop": null,
-    "why": "[News bucket] News bucket (autopilot): XRP is moving +8% in 3 days, the strongest of the news list. Stop -17.411%, take profit +20.0%. Stop trails 12% under the high. ETH/BTC above its 20-day: alt season on.",
-    "source": "autopilot",
-    "meta": {
-     "bucket": "news",
-     "yahoo": "XRP-USD"
-    },
-    "high": 1.190067890942771,
-    "low": 1.1262246724021452,
-    "trail_pct": 12,
-    "play": "News bucket",
-    "init_stop": 0.93061916,
-    "last": 1.0600497414786716
+    "last": 1976.1192600999493
    },
    {
     "id": "o38",
@@ -1262,17 +1237,17 @@
     "low": 63607.17021107301,
     "play": "Extreme-fear buy",
     "init_stop": 36042.06266075,
-    "last": 63681.09030534094
+    "last": 63192.45881552342
    }
   ],
   "pending": [],
   "last_bar": {
-   "BTC-USD": "2026-12-16T12:45:00",
-   "ETH-USD": "2026-12-16T12:45:00",
+   "BTC-USD": "2026-12-16T13:50:00",
+   "ETH-USD": "2026-12-16T13:50:00",
    "LINK-USD": "2026-12-05T00:40:00",
    "SOL-USD": "2026-12-04T20:00:00",
-   "XRP-USD": "2026-12-16T12:45:00",
-   "PEPE24478-USD": "2026-12-16T12:45:00",
+   "XRP-USD": "2026-12-16T13:50:00",
+   "PEPE24478-USD": "2026-12-16T13:50:00",
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
@@ -1284,11 +1259,11 @@
    "key": "2026-W51",
    "trades": 1
   },
-  "realized": -883.6948875049803,
+  "realized": -903.155598005075,
   "seq": 39,
   "deposits": [],
   "deploy_frac": 0.76,
-  "equity_last": 2111.028955854604,
+  "equity_last": 2102.1938488785163,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],
@@ -1341,7 +1316,7 @@
   },
   "done": {
    "crypto_core": "2026-12-16",
-   "crypto_news": "2026-12-08",
+   "crypto_news": "2026-12-16",
    "crypto_meme": "2026-12-06",
    "kai_fear": "2026-12-15",
    "kai_alt_off": "2026-12-03"

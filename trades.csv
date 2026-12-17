@@ -291,3 +291,5 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-17T14:51:48Z,day,BUY,stock,VBIO,1,1.78,0.0,1.78,,0.1,"[Squeeze ORB] VBIO gapped +12% on 25x normal volume and is above VWAP (C$1.67); buy a break above the 15-min high C$1.77, stop under the range low C$1.55, half off at 1R, target 1.5157R. Float 1M, short interest 12%: squeeze candidate. Sized x0.75 for a risk-off market.",autopilot,yes
 2026-12-17T15:02:15Z,swing,BUY,stock,WOR,6,95.23824,0.29,571.43,,19.4,"[Earnings gap-and-hold] WOR reported 2026-12-15 (beat by 27%), gapped +15.1% and has held above the gap-day midpoint for 1 sessions. Stop under the gap-day low C$86.37, half off at 1R, out after 7 trading days if the drift stalls. Sized x0.6 for a risk-off market.",autopilot,yes
 2026-12-17T15:11:52Z,day,SELL,stock,VBIO,1,2.13,0.0,2.13,0.35,0.1,target hit,autopilot,yes
+2026-12-17T15:32:13Z,day,SELL,stock,MLGO,11,3.25,0.07,35.75,4.33,1.4,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
+2026-12-17T15:32:13Z,day,SELL,stock,MLGO,11,3.46,0.08,38.06,6.63,1.4,target hit,autopilot,yes

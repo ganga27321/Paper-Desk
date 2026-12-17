@@ -293,3 +293,4 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-17T15:11:52Z,day,SELL,stock,VBIO,1,2.13,0.0,2.13,0.35,0.1,target hit,autopilot,yes
 2026-12-17T15:32:13Z,day,SELL,stock,MLGO,11,3.25,0.07,35.75,4.33,1.4,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
 2026-12-17T15:32:13Z,day,SELL,stock,MLGO,11,3.46,0.08,38.06,6.63,1.4,target hit,autopilot,yes
+2026-12-17T16:02:33Z,day,SELL,stock,OCC,18,19.69,0.71,354.42,35.83,13.1,took half at 1R; rest rides with the stop at breakeven,autopilot,yes

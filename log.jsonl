@@ -1055,3 +1055,8 @@
 {"ts": "2026-12-17T14:46:46Z", "event": "close", "trader": "swing", "symbol": "KLAC", "kind": "stock", "price": 213.90642685593775, "pnl": 3.5, "why": "time stop: 2026-12-17 reached without stop or target"}
 {"ts": "2026-12-17T14:46:46Z", "event": "plan_activated", "trader": "swing", "plan": "plan_b", "index": 0, "when": {"type": "stopped_out", "symbol": "KLAC"}, "note": "KLAC out: no replacement today"}
 {"ts": "2026-12-17T14:47:01Z", "event": "order", "trader": "swing", "symbol": "WOR", "kind": "stock", "qty": 6, "type": "market", "price": null, "why": "[Earnings gap-and-hold] WOR reported 2026-12-15 (beat by 27%), gapped +15.1% and has held above the gap-day midpoint for 1 sessions. Stop under the gap-day low C$86.37, half off at 1R, out after 7 trading days if the drift stalls. Sized x0.6 for a risk-off market.", "source": "autopilot"}
+{"ts": "2026-12-17T14:51:47Z", "event": "open", "trader": "day", "symbol": "BKKT", "kind": "stock", "qty": 461, "price": 2.56, "at": "2026-12-17T14:48:00"}
+{"ts": "2026-12-17T14:51:48Z", "event": "open", "trader": "day", "symbol": "HOLO", "kind": "stock", "qty": 461, "price": 1.56, "at": "2026-12-17T14:48:00"}
+{"ts": "2026-12-17T14:51:48Z", "event": "open", "trader": "day", "symbol": "MLGO", "kind": "stock", "qty": 22, "price": 2.85, "at": "2026-12-17T14:48:00"}
+{"ts": "2026-12-17T14:51:48Z", "event": "open", "trader": "day", "symbol": "OCC", "kind": "stock", "qty": 36, "price": 17.66, "at": "2026-12-17T14:50:00"}
+{"ts": "2026-12-17T14:51:48Z", "event": "open", "trader": "day", "symbol": "VBIO", "kind": "stock", "qty": 1, "price": 1.78, "at": "2026-12-17T14:48:00"}

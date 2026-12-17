@@ -1068,3 +1068,4 @@
 {"ts": "2026-12-17T15:32:13Z", "event": "close", "trader": "day", "symbol": "MLGO", "kind": "stock", "price": 3.46, "pnl": 6.63, "why": "target hit"}
 {"ts": "2026-12-17T16:02:33Z", "event": "close", "trader": "day", "symbol": "OCC", "kind": "stock", "price": 19.689999999999998, "pnl": 35.83, "why": "took half at 1R; rest rides with the stop at breakeven"}
 {"ts": "2026-12-17T16:02:34Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No new option after 11:00"}
+{"ts": "2026-12-17T17:03:52Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}

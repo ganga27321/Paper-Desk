@@ -512,5 +512,14 @@
     "After a crash week, stops under the panic low held."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "late": false,
+  "changes": {},
+  "notes": {
+   "options_aggr": "Vega: AVGO 370.68 at the open, VIX 22.0. The Jan 15 400 call is 8.70/9.90, about +22% on the mark, 29 days left. No order to change; no new option today. Rules ride: -50% stop, +100% target. Plan B and C unchanged.",
+   "options_safe": "Theo: RKT Dec 31 13.5P kept: RKT 15.19, 11% above the strike, 14 days left, last 0.09. One put at a time; Plan B and C unchanged."
+  }
  }
 }

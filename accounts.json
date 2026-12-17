@@ -3,7 +3,7 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": -4.9806144059138315,
+  "cash": -2.8548744059138316,
   "positions": [
    {
     "id": "o156",
@@ -27,7 +27,7 @@
     "scale_out_r": 1,
     "play": "Squeeze ORB",
     "init_stop": 2.4,
-    "last": 2.647351288889695
+    "last": 2.661670494680024
    },
    {
     "id": "o158",
@@ -51,7 +51,7 @@
     "scale_out_r": 1,
     "play": "Squeeze ORB",
     "init_stop": 1.4,
-    "last": 1.5334383327499381
+    "last": 1.5479638104185511
    },
    {
     "id": "o159",
@@ -75,7 +75,7 @@
     "scale_out_r": 1,
     "play": "Squeeze ORB",
     "init_stop": 2.45,
-    "last": 2.7630823796916957
+    "last": 2.929284189015391
    },
    {
     "id": "o157",
@@ -94,37 +94,12 @@
     "meta": {
      "small_cap": true
     },
-    "high": 18.212064867208483,
+    "high": 18.573830944490055,
     "low": 17.66,
     "scale_out_r": 1,
     "play": "Squeeze ORB",
-    "last": 17.677941365298466,
+    "last": 18.154328592359548,
     "init_stop": 15.63
-   },
-   {
-    "id": "o160",
-    "kind": "stock",
-    "symbol": "VBIO",
-    "side": "long",
-    "qty": 1,
-    "entry": 1.78,
-    "entry_ts": "2026-12-17T14:48:00",
-    "stop": 1.78,
-    "target": 2.13,
-    "flat_by": "15:50",
-    "time_stop": null,
-    "why": "[Squeeze ORB] VBIO gapped +12% on 25x normal volume and is above VWAP (C$1.67); buy a break above the 15-min high C$1.77, stop under the range low C$1.55, half off at 1R, target 1.5157R. Float 1M, short interest 12%: squeeze candidate. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "high": 2.0976280902214057,
-    "low": 1.78,
-    "scale_out_r": 1,
-    "play": "Squeeze ORB",
-    "init_stop": 1.55,
-    "last": 1.9623672226389317,
-    "scaled": true
    }
   ],
   "pending": [],
@@ -191,7 +166,7 @@
    "DAVA": "2026-11-30T20:54:00",
    "QTRX": "2026-11-30T20:54:00",
    "ABTC": "2026-12-01T20:55:00",
-   "BKKT": "2026-12-17T15:06:00",
+   "BKKT": "2026-12-17T15:10:00",
    "GEMI": "2026-12-01T20:55:00",
    "NWL": "2026-12-02T16:11:00",
    "SIGA": "2026-12-02T15:15:00",
@@ -223,10 +198,10 @@
    "GYRE": "2026-12-16T17:28:00",
    "LIDR": "2026-12-16T17:28:00",
    "CANG": "2026-12-16T16:43:00",
-   "HOLO": "2026-12-17T15:06:00",
-   "MLGO": "2026-12-17T15:06:00",
-   "OCC": "2026-12-17T15:06:00",
-   "VBIO": "2026-12-17T15:06:00"
+   "HOLO": "2026-12-17T15:10:00",
+   "MLGO": "2026-12-17T15:10:00",
+   "OCC": "2026-12-17T15:10:00",
+   "VBIO": "2026-12-17T15:10:00"
   },
   "day": {
    "date": "2026-12-17",
@@ -237,11 +212,11 @@
    "key": "2026-W51",
    "trades": 8
   },
-  "realized": -288.8042881382653,
+  "realized": -288.4585481382653,
   "seq": 160,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2621.519469896558,
+  "equity_last": 2655.7866217278115,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

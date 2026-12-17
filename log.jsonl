@@ -1063,3 +1063,4 @@
 {"ts": "2026-12-17T15:02:15Z", "event": "open", "trader": "swing", "symbol": "WOR", "kind": "stock", "qty": 6, "price": 95.23823971173442, "at": "2026-12-17T14:55:00"}
 {"ts": "2026-12-17T15:02:15Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy until a sale is named"}
 {"ts": "2026-12-17T15:02:40Z", "event": "rejected", "trader": "options_aggr", "symbol": "NVDA 2026-12-31 125P", "reason": "market mood sized it to zero", "why": "[Momentum put] NVDA breaking down: -7.2% in 5 days on 0.9x volume. Buy the 2026-12-31 $125 put at $2.79 (stock $133.95). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.7 for a risk-off market."}
+{"ts": "2026-12-17T15:11:52Z", "event": "close", "trader": "day", "symbol": "VBIO", "kind": "stock", "price": 2.13, "pnl": 0.35, "why": "target hit"}

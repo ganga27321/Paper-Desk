@@ -295,3 +295,7 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-17T15:32:13Z,day,SELL,stock,MLGO,11,3.46,0.08,38.06,6.63,1.4,target hit,autopilot,yes
 2026-12-17T16:02:33Z,day,SELL,stock,OCC,18,19.69,0.71,354.42,35.83,13.1,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
 2026-12-17T18:50:01Z,day,SELL,stock,HOLO,230,1.72,0.79,395.6,36.01,14.2,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
+2026-12-17T22:38:03Z,day,SELL,stock,BKKT,230,2.72,1.25,625.6,35.55,21.8,took half at 1R; rest rides with the stop at breakeven,autopilot,yes
+2026-12-17T22:38:03Z,day,SELL,stock,BKKT,231,2.757085,1.27,636.89,44.25,22.2,flat by 15:50 (day trade closed before the bell),autopilot,yes
+2026-12-17T22:38:03Z,day,SELL,stock,HOLO,231,1.804231,0.83,416.78,55.58,14.5,target hit,autopilot,yes
+2026-12-17T22:38:03Z,day,SELL,stock,OCC,18,18.180883,0.65,327.26,8.72,11.4,flat by 15:50 (day trade closed before the bell),autopilot,yes

@@ -1070,3 +1070,8 @@
 {"ts": "2026-12-17T16:02:34Z", "event": "plan_activated", "trader": "options_aggr", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "11:00"}, "note": "No new option after 11:00"}
 {"ts": "2026-12-17T17:03:52Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}
 {"ts": "2026-12-17T18:50:01Z", "event": "close", "trader": "day", "symbol": "HOLO", "kind": "stock", "price": 1.7200000000000002, "pnl": 36.01, "why": "took half at 1R; rest rides with the stop at breakeven"}
+{"ts": "2026-12-17T22:38:03Z", "event": "close", "trader": "day", "symbol": "BKKT", "kind": "stock", "price": 2.72, "pnl": 35.55, "why": "took half at 1R; rest rides with the stop at breakeven"}
+{"ts": "2026-12-17T22:38:03Z", "event": "close", "trader": "day", "symbol": "BKKT", "kind": "stock", "price": 2.7570850319647775, "pnl": 44.25, "why": "flat by 15:50 (day trade closed before the bell)"}
+{"ts": "2026-12-17T22:38:03Z", "event": "close", "trader": "day", "symbol": "HOLO", "kind": "stock", "price": 1.804230678494548, "pnl": 55.58, "why": "target hit"}
+{"ts": "2026-12-17T22:38:03Z", "event": "close", "trader": "day", "symbol": "OCC", "kind": "stock", "price": 18.18088341396333, "pnl": 8.72, "why": "flat by 15:50 (day trade closed before the bell)"}
+{"ts": "2026-12-17T22:38:03Z", "event": "plan_activated", "trader": "options_safe", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:00"}, "note": "One put open: no second put"}

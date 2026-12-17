@@ -1041,3 +1041,8 @@
 {"ts": "2026-12-16T17:29:28Z", "event": "halt", "trader": "day", "reason": "day loss -2.0% hit the 2% limit"}
 {"ts": "2026-12-16T18:10:10Z", "event": "close", "trader": "day", "symbol": "GANX", "kind": "stock", "price": 1.37, "pnl": -77.01, "why": "stop hit"}
 {"ts": "2026-12-16T19:05:35Z", "event": "plan_activated", "trader": "options_safe", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:00"}, "note": "One put open: no second put"}
+{"ts": "2026-12-17T05:03:29Z", "event": "skip", "trader": "futures", "symbol": "SIL", "reason": "margin $2,607 per contract is more than free equity"}
+{"ts": "2026-12-17T05:03:29Z", "event": "skip", "trader": "futures", "symbol": "MCL", "reason": "margin $492 per contract is more than free equity"}
+{"ts": "2026-12-17T05:03:29Z", "event": "skip", "trader": "futures", "symbol": "MNQ", "reason": "margin $3,252 per contract is more than free equity"}
+{"ts": "2026-12-17T05:03:29Z", "event": "order", "trader": "futures", "symbol": "MGC", "kind": "future", "qty": 1, "type": "stop", "price": 4954.688730704453, "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.72% on its 20-day trend) agrees. Notional C$99,094 on C$5,090 equity. Sized x0.8 for a risk-off market.", "source": "autopilot"}
+{"ts": "2026-12-17T05:03:29Z", "event": "skip", "trader": "crypto", "symbol": "growth bucket", "reason": "no growth coin above its 20-day average; cash waits"}

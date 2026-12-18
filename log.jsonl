@@ -1096,3 +1096,4 @@
 {"ts": "2026-12-18T15:05:28Z", "event": "rejected", "trader": "options_aggr", "symbol": "KLAC 2026-12-31 165C", "reason": "market mood sized it to zero", "why": "[Momentum call] KLAC ripping: +11.0% in 5 days on 1.0x volume. Buy the 2026-12-31 $165 call at $2.60 (stock $147.42). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.7 for a risk-off market."}
 {"ts": "2026-12-18T15:36:21Z", "event": "halt", "trader": "options_aggr", "reason": "day loss -7.4% hit the 6% limit"}
 {"ts": "2026-12-18T17:07:26Z", "event": "plan_activated", "trader": "futures", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "12:00"}, "note": "No signal by noon: flat for the day"}
+{"ts": "2026-12-18T17:22:21Z", "event": "close", "trader": "options_aggr", "symbol": "AVGO 2027-01-15 400C", "kind": "option", "price": 22.39068078994751, "pnl": 1132.99, "why": "take profit (+105%)"}

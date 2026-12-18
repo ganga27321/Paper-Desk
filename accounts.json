@@ -5,7 +5,123 @@
  "day": {
   "cash": 2821.8342565003954,
   "positions": [],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o161",
+    "kind": "stock",
+    "symbol": "CGTL",
+    "qty": 210,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 2.99,
+    "stop": 2.61,
+    "target": 3.57,
+    "why": "[Squeeze ORB] CGTL gapped +31% on 225x normal volume and is above VWAP (C$2.69); buy a break above the 15-min high C$2.98, stop under the range low C$2.61, half off at 1R, target 1.5157R. Float 1M, short interest 46%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-18T14:45:25",
+    "valid_until": "2026-12-18T20:45:25",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 627.9000000000001
+   },
+   {
+    "id": "o162",
+    "kind": "stock",
+    "symbol": "SER",
+    "qty": 195,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 3.0,
+    "stop": 2.59,
+    "target": 3.62,
+    "why": "[Squeeze ORB] SER gapped +22% on 4207x normal volume and is above VWAP (C$2.77); buy a break above the 15-min high C$2.99, stop under the range low C$2.59, half off at 1R, target 1.5157R. Float 11M, short interest 0%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-18T14:45:25",
+    "valid_until": "2026-12-18T20:45:25",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 585.0
+   },
+   {
+    "id": "o163",
+    "kind": "stock",
+    "symbol": "TROO",
+    "qty": 138,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 6.06,
+    "stop": 5.48,
+    "target": 6.94,
+    "why": "[Squeeze ORB] TROO gapped +14% on 12x normal volume and is above VWAP (C$5.78); buy a break above the 15-min high C$6.05, stop under the range low C$5.48, half off at 1R, target 1.5157R. Float 49M, short interest 4%: squeeze candidate. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-18T14:45:25",
+    "valid_until": "2026-12-18T20:45:25",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "Squeeze ORB",
+    "scale_out_r": 1,
+    "reserve": 836.28
+   },
+   {
+    "id": "o164",
+    "kind": "stock",
+    "symbol": "DGXX",
+    "qty": 195,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 3.72,
+    "stop": 3.31,
+    "target": 4.34,
+    "why": "[ORB+VWAP] DGXX gapped +14% on 42x normal volume and is above VWAP (C$3.54); buy a break above the 15-min high C$3.71, stop under the range low C$3.31, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-18T14:45:25",
+    "valid_until": "2026-12-18T20:45:25",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "ORB+VWAP",
+    "scale_out_r": 1,
+    "reserve": 725.4000000000001
+   },
+   {
+    "id": "o165",
+    "kind": "stock",
+    "symbol": "PSEC-PA",
+    "qty": 2,
+    "side": "long",
+    "entry_type": "stop",
+    "price": 17.81,
+    "stop": 17.49,
+    "target": 18.3,
+    "why": "[ORB+VWAP] PSEC-PA gapped +9% on 16x normal volume and is above VWAP (C$17.73); buy a break above the 15-min high C$17.80, stop under the range low C$17.49, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
+    "source": "autopilot",
+    "meta": {
+     "small_cap": true
+    },
+    "created": "2026-12-18T14:45:25",
+    "valid_until": "2026-12-18T20:45:25",
+    "flat_by": "15:50",
+    "no_entry_after": "15:15",
+    "play": "ORB+VWAP",
+    "scale_out_r": 1,
+    "reserve": 35.62
+   }
+  ],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
    "TLS": "2026-11-09T19:35:00",
@@ -116,7 +232,7 @@
    "trades": 8
   },
   "realized": -61.549417231956085,
-  "seq": 160,
+  "seq": 165,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 2821.8342565003954,

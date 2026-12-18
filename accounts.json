@@ -809,7 +809,7 @@
    }
   ],
   "last_bar": {
-   "GC=F": "2026-12-18T05:15:00",
+   "GC=F": "2026-12-18T06:00:00",
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
@@ -1202,7 +1202,7 @@
   }
  },
  "crypto": {
-  "cash": 770.9008801132463,
+  "cash": 512.1161051331011,
   "positions": [
    {
     "id": "o30",
@@ -1226,7 +1226,7 @@
     "low": 62475.47441935167,
     "play": "Core bucket",
     "init_stop": 35239.33345705,
-    "last": 64216.147926312406
+    "last": 64581.756397959776
    },
    {
     "id": "o32",
@@ -1251,7 +1251,7 @@
     "trail_pct": 18,
     "play": "Meme bucket",
     "init_stop": 2.86e-06,
-    "last": 5.378435853983576e-06
+    "last": 5.404462379779624e-06
    },
    {
     "id": "o33",
@@ -1275,7 +1275,7 @@
     "low": 68222.11468060082,
     "play": "Extreme-fear buy",
     "init_stop": 38609.17097771,
-    "last": 64216.147926312406
+    "last": 64581.756397959776
    },
    {
     "id": "o36",
@@ -1299,7 +1299,7 @@
     "low": 2056.336399051943,
     "play": "Core bucket",
     "init_stop": 1161.8900795,
-    "last": 2051.9527162395243
+    "last": 2060.8009003260813
    },
    {
     "id": "o38",
@@ -1323,78 +1323,83 @@
     "low": 63607.17021107301,
     "play": "Extreme-fear buy",
     "init_stop": 36042.06266075,
-    "last": 64216.147926312406
-   }
-  ],
-  "pending": [
+    "last": 64581.756397959776
+   },
    {
     "id": "o40",
     "kind": "crypto",
     "symbol": "AVAX-USD",
-    "qty": 21.03811777,
     "side": "long",
-    "entry_type": "market",
-    "price": null,
+    "qty": 21.03811777,
+    "entry": 8.449696874547271,
+    "entry_ts": "2026-12-18T05:30:00",
     "stop": 4.04515486,
     "target": null,
+    "flat_by": null,
+    "time_stop": null,
     "why": "[Growth bucket] Growth bucket: AVAX has the best 30-day trend (-19%) of the growth coins; held, rotated monthly. ETH/BTC above its 20-day: alt season on.",
     "source": "autopilot",
     "meta": {
      "bucket": "growth",
      "yahoo": "AVAX-USD"
     },
-    "created": "2026-12-18T05:29:15",
-    "valid_until": "2026-12-19T05:29:15",
-    "trail_pct": null,
+    "high": 8.527520991841811,
+    "low": 8.449696874547271,
     "play": "Growth bucket",
-    "reserve": 178.1615850926638
+    "init_stop": 4.04515486,
+    "last": 8.504462248648224
    },
    {
     "id": "o41",
     "kind": "crypto",
     "symbol": "LINK-USD",
-    "qty": 7.37440785,
     "side": "long",
-    "entry_type": "market",
-    "price": null,
-    "stop": 8.91852848,
+    "qty": 7.37440785,
+    "entry": 10.777219088921242,
+    "entry_ts": "2026-12-18T05:30:00",
+    "stop": 9.61838693,
     "target": null,
+    "flat_by": null,
+    "time_stop": null,
     "why": "[News bucket] News bucket (autopilot): LINK is moving +9% in 3 days, the strongest of the news list. Stop -17.411%, take profit +20.0%. Stop trails 12% under the high. ETH/BTC above its 20-day: alt season on.",
     "source": "autopilot",
     "meta": {
      "bucket": "news",
      "yahoo": "LINK-USD"
     },
-    "created": "2026-12-18T05:29:15",
-    "valid_until": "2026-12-19T05:29:15",
+    "high": 10.92998515241436,
+    "low": 10.777219088921242,
     "trail_pct": 12,
     "play": "News bucket",
-    "reserve": 79.63392999897346
+    "init_stop": 8.91852848,
+    "last": 10.904043550911865
    }
   ],
+  "pending": [],
   "last_bar": {
-   "BTC-USD": "2026-12-18T05:20:00",
-   "ETH-USD": "2026-12-18T05:20:00",
-   "LINK-USD": "2026-12-05T00:40:00",
+   "BTC-USD": "2026-12-18T06:05:00",
+   "ETH-USD": "2026-12-18T06:05:00",
+   "LINK-USD": "2026-12-18T06:05:00",
    "SOL-USD": "2026-12-04T20:00:00",
    "XRP-USD": "2026-12-16T13:50:00",
-   "PEPE24478-USD": "2026-12-18T05:20:00",
-   "BONK-USD": "2026-12-05T00:40:00"
+   "PEPE24478-USD": "2026-12-18T06:05:00",
+   "BONK-USD": "2026-12-05T00:40:00",
+   "AVAX-USD": "2026-12-18T06:05:00"
   },
   "day": {
    "date": "2026-12-18",
-   "trades": 0,
+   "trades": 2,
    "start_eq": 2141.205961685306
   },
   "week": {
    "key": "2026-W51",
-   "trades": 1
+   "trades": 3
   },
   "realized": -903.155598005075,
   "seq": 41,
   "deposits": [],
   "deploy_frac": 0.76,
-  "equity_last": 2137.9390207564084,
+  "equity_last": 2145.4583539044206,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

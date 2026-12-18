@@ -299,3 +299,5 @@ ts,trader,action,kind,symbol,qty,price,fee,value,pnl,pct_of_equity,why,source,tf
 2026-12-17T22:38:03Z,day,SELL,stock,BKKT,231,2.757085,1.27,636.89,44.25,22.2,flat by 15:50 (day trade closed before the bell),autopilot,yes
 2026-12-17T22:38:03Z,day,SELL,stock,HOLO,231,1.804231,0.83,416.78,55.58,14.5,target hit,autopilot,yes
 2026-12-17T22:38:03Z,day,SELL,stock,OCC,18,18.180883,0.65,327.26,8.72,11.4,flat by 15:50 (day trade closed before the bell),autopilot,yes
+2026-12-18T06:12:34Z,crypto,BUY,crypto,AVAX-USD,21.03811777,8.449697,1.07,177.77,,8.3,"[Growth bucket] Growth bucket: AVAX has the best 30-day trend (-19%) of the growth coins; held, rotated monthly. ETH/BTC above its 20-day: alt season on.",autopilot,no (sandbox)
+2026-12-18T06:12:34Z,crypto,BUY,crypto,LINK-USD,7.37440785,10.777219,0.48,79.48,,3.7,"[News bucket] News bucket (autopilot): LINK is moving +9% in 3 days, the strongest of the news list. Stop -17.411%, take profit +20.0%. Stop trails 12% under the high. ETH/BTC above its 20-day: alt season on.",autopilot,no (sandbox)

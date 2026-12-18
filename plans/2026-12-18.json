@@ -510,5 +510,14 @@
     "After a crash week, stops under the panic low held."
    ]
   }
+ },
+ "options_convene": {
+  "time_et": "09:32",
+  "late": false,
+  "changes": {},
+  "notes": {
+   "options_aggr": "Vega: AVGO Jan 15 400C marks about C$19 (+72%) at the bell; no orders to change. Rules ride: +100% target, -50% stop; half off if AVGO loses 375 on the MU fade.",
+   "options_safe": "Theo: RKT Dec 31 13.5P near worthless (last US$0.07), 13 days left; let it decay. No second put."
+  }
  }
 }

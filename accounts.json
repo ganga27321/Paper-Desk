@@ -787,33 +787,33 @@
   "positions": [],
   "pending": [
    {
-    "id": "o34",
+    "id": "o35",
     "kind": "future",
     "symbol": "MGC",
     "qty": 1,
     "side": "short",
     "entry_type": "stop",
-    "price": 4954.688730704453,
-    "stop": 5199.0608,
+    "price": 4938.932646296191,
+    "stop": 5167.2757,
     "target": null,
-    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.72% on its 20-day trend) agrees. Notional C$99,094 on C$5,090 equity. Sized x0.8 for a risk-off market.",
+    "why": "[Metal trend + dollar] Micro gold trend is down (20-day EMA below the 50-day). Sell short 2 on a break of the 20-day low US$3,425.20; stop 1.52 ATR, then a 2.27 ATR chandelier trail (no fixed target: let the trend run). US dollar firm (+0.66% on its 20-day trend) agrees. Notional C$98,779 on C$5,090 equity. Sized x0.8 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "name": "Micro gold",
      "yahoo": "GC=F",
      "multiplier": 10
     },
-    "created": "2026-12-17T05:03:29",
-    "valid_until": "2026-12-18T05:03:29",
+    "created": "2026-12-18T05:29:14",
+    "valid_until": "2026-12-19T05:29:14",
     "play": "Metal trend + dollar"
    }
   ],
   "last_bar": {
-   "GC=F": "2026-12-18T04:00:00",
+   "GC=F": "2026-12-18T05:15:00",
    "CL=F": "2026-12-01T15:10:00"
   },
   "day": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "trades": 0,
    "start_eq": 5090.265830705739
   },
@@ -822,7 +822,7 @@
    "trades": 0
   },
   "realized": 2105.2658307057395,
-  "seq": 34,
+  "seq": 35,
   "deposits": [],
   "deploy_frac": 1.0,
   "equity_last": 5090.265830705739,
@@ -909,10 +909,11 @@
    ],
    "2026-12-17": [
     "plan_b0"
-   ]
+   ],
+   "2026-12-18": []
   },
   "done": {
-   "fut_daily": "2026-12-17"
+   "fut_daily": "2026-12-18"
   }
  },
  "options_aggr": {
@@ -1225,7 +1226,7 @@
     "low": 62475.47441935167,
     "play": "Core bucket",
     "init_stop": 35239.33345705,
-    "last": 64455.711562978104
+    "last": 64216.147926312406
    },
    {
     "id": "o32",
@@ -1250,7 +1251,7 @@
     "trail_pct": 18,
     "play": "Meme bucket",
     "init_stop": 2.86e-06,
-    "last": 5.378659957904543e-06
+    "last": 5.378435853983576e-06
    },
    {
     "id": "o33",
@@ -1274,7 +1275,7 @@
     "low": 68222.11468060082,
     "play": "Extreme-fear buy",
     "init_stop": 38609.17097771,
-    "last": 64455.711562978104
+    "last": 64216.147926312406
    },
    {
     "id": "o36",
@@ -1298,7 +1299,7 @@
     "low": 2056.336399051943,
     "play": "Core bucket",
     "init_stop": 1161.8900795,
-    "last": 2057.15720969181
+    "last": 2051.9527162395243
    },
    {
     "id": "o38",
@@ -1322,33 +1323,78 @@
     "low": 63607.17021107301,
     "play": "Extreme-fear buy",
     "init_stop": 36042.06266075,
-    "last": 64455.711562978104
+    "last": 64216.147926312406
    }
   ],
-  "pending": [],
+  "pending": [
+   {
+    "id": "o40",
+    "kind": "crypto",
+    "symbol": "AVAX-USD",
+    "qty": 21.03811777,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 4.04515486,
+    "target": null,
+    "why": "[Growth bucket] Growth bucket: AVAX has the best 30-day trend (-19%) of the growth coins; held, rotated monthly. ETH/BTC above its 20-day: alt season on.",
+    "source": "autopilot",
+    "meta": {
+     "bucket": "growth",
+     "yahoo": "AVAX-USD"
+    },
+    "created": "2026-12-18T05:29:15",
+    "valid_until": "2026-12-19T05:29:15",
+    "trail_pct": null,
+    "play": "Growth bucket",
+    "reserve": 178.1615850926638
+   },
+   {
+    "id": "o41",
+    "kind": "crypto",
+    "symbol": "LINK-USD",
+    "qty": 7.37440785,
+    "side": "long",
+    "entry_type": "market",
+    "price": null,
+    "stop": 8.91852848,
+    "target": null,
+    "why": "[News bucket] News bucket (autopilot): LINK is moving +9% in 3 days, the strongest of the news list. Stop -17.411%, take profit +20.0%. Stop trails 12% under the high. ETH/BTC above its 20-day: alt season on.",
+    "source": "autopilot",
+    "meta": {
+     "bucket": "news",
+     "yahoo": "LINK-USD"
+    },
+    "created": "2026-12-18T05:29:15",
+    "valid_until": "2026-12-19T05:29:15",
+    "trail_pct": 12,
+    "play": "News bucket",
+    "reserve": 79.63392999897346
+   }
+  ],
   "last_bar": {
-   "BTC-USD": "2026-12-18T04:05:00",
-   "ETH-USD": "2026-12-18T04:05:00",
+   "BTC-USD": "2026-12-18T05:20:00",
+   "ETH-USD": "2026-12-18T05:20:00",
    "LINK-USD": "2026-12-05T00:40:00",
    "SOL-USD": "2026-12-04T20:00:00",
    "XRP-USD": "2026-12-16T13:50:00",
-   "PEPE24478-USD": "2026-12-18T04:05:00",
+   "PEPE24478-USD": "2026-12-18T05:20:00",
    "BONK-USD": "2026-12-05T00:40:00"
   },
   "day": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "trades": 0,
-   "start_eq": 2138.7330822472713
+   "start_eq": 2141.205961685306
   },
   "week": {
    "key": "2026-W51",
    "trades": 1
   },
   "realized": -903.155598005075,
-  "seq": 39,
+  "seq": 41,
   "deposits": [],
   "deploy_frac": 0.76,
-  "equity_last": 2141.205961685306,
+  "equity_last": 2137.9390207564084,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],
@@ -1400,11 +1446,12 @@
    "2026-12-16": [
     "plan_c0"
    ],
-   "2026-12-17": []
+   "2026-12-17": [],
+   "2026-12-18": []
   },
   "done": {
-   "crypto_core": "2026-12-17",
-   "crypto_news": "2026-12-17",
+   "crypto_core": "2026-12-18",
+   "crypto_news": "2026-12-18",
    "crypto_meme": "2026-12-06",
    "kai_fear": "2026-12-15",
    "kai_alt_off": "2026-12-03"

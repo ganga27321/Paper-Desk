@@ -3,32 +3,33 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2821.8342565003954,
-  "positions": [],
-  "pending": [
+  "cash": 2192.6784565003954,
+  "positions": [
    {
     "id": "o161",
     "kind": "stock",
     "symbol": "CGTL",
-    "qty": 210,
     "side": "long",
-    "entry_type": "stop",
-    "price": 2.99,
+    "qty": 210,
+    "entry": 2.99,
+    "entry_ts": "2026-12-18T14:59:00",
     "stop": 2.61,
     "target": 3.57,
+    "flat_by": "15:50",
+    "time_stop": null,
     "why": "[Squeeze ORB] CGTL gapped +31% on 225x normal volume and is above VWAP (C$2.69); buy a break above the 15-min high C$2.98, stop under the range low C$2.61, half off at 1R, target 1.5157R. Float 1M, short interest 46%: squeeze candidate. Sized x0.75 for a risk-off market.",
     "source": "autopilot",
     "meta": {
      "small_cap": true
     },
-    "created": "2026-12-18T14:45:25",
-    "valid_until": "2026-12-18T20:45:25",
-    "flat_by": "15:50",
-    "no_entry_after": "15:15",
-    "play": "Squeeze ORB",
+    "high": 2.99,
+    "low": 2.99,
     "scale_out_r": 1,
-    "reserve": 627.9000000000001
-   },
+    "play": "Squeeze ORB",
+    "last": 3.0548426300942424
+   }
+  ],
+  "pending": [
    {
     "id": "o162",
     "kind": "stock",
@@ -221,26 +222,26 @@
    "MLGO": "2026-12-17T15:31:00",
    "OCC": "2026-12-17T20:59:00",
    "VBIO": "2026-12-17T15:10:00",
-   "CGTL": "2026-12-18T14:54:00",
-   "DGXX": "2026-12-18T14:54:00",
+   "CGTL": "2026-12-18T14:59:00",
+   "DGXX": "2026-12-18T14:59:00",
    "PSEC-PA": "2026-12-18T14:46:00",
-   "SER": "2026-12-18T14:54:00",
-   "TROO": "2026-12-18T14:54:00"
+   "SER": "2026-12-18T14:59:00",
+   "TROO": "2026-12-18T14:59:00"
   },
   "day": {
    "date": "2026-12-18",
-   "trades": 0,
+   "trades": 1,
    "start_eq": 2821.8342565003954
   },
   "week": {
    "key": "2026-W51",
-   "trades": 8
+   "trades": 9
   },
   "realized": -61.549417231956085,
   "seq": 165,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2821.8342565003954,
+  "equity_last": 2834.1954088201865,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

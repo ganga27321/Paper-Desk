@@ -1099,3 +1099,6 @@
 {"ts": "2026-12-18T17:22:21Z", "event": "close", "trader": "options_aggr", "symbol": "AVGO 2027-01-15 400C", "kind": "option", "price": 22.39068078994751, "pnl": 1132.99, "why": "take profit (+105%)"}
 {"ts": "2026-12-18T20:05:04Z", "event": "close", "trader": "options_safe", "symbol": "RKT 2026-12-31 13.5P", "kind": "option", "price": 0.12796019911766052, "pnl": 0.43, "why": "bought back after keeping 55% of the premium"}
 {"ts": "2026-12-18T20:05:04Z", "event": "plan_activated", "trader": "options_safe", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "14:00"}, "note": "One put open: no second put"}
+{"ts": "2026-12-18T20:20:22Z", "event": "skip", "trader": "day", "symbol": "SER", "reason": "order cancelled: unfilled by 15:15 ET"}
+{"ts": "2026-12-18T20:20:22Z", "event": "skip", "trader": "day", "symbol": "TROO", "reason": "order cancelled: unfilled by 15:15 ET"}
+{"ts": "2026-12-18T20:20:22Z", "event": "skip", "trader": "day", "symbol": "DGXX", "reason": "order cancelled: unfilled by 15:15 ET"}

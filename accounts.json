@@ -3,33 +3,8 @@
   "currency": "CAD"
  },
  "day": {
-  "cash": 2823.335691930289,
-  "positions": [
-   {
-    "id": "o165",
-    "kind": "stock",
-    "symbol": "PSEC-PA",
-    "side": "long",
-    "qty": 2,
-    "entry": 17.867846591869352,
-    "entry_ts": "2026-12-18T15:02:00",
-    "stop": 17.49,
-    "target": 18.3,
-    "flat_by": "15:50",
-    "time_stop": null,
-    "why": "[ORB+VWAP] PSEC-PA gapped +9% on 16x normal volume and is above VWAP (C$17.73); buy a break above the 15-min high C$17.80, stop under the range low C$17.49, half off at 1R, target 1.5157R. Sized x0.75 for a risk-off market.",
-    "source": "autopilot",
-    "meta": {
-     "small_cap": true
-    },
-    "high": 17.990344870284275,
-    "low": 17.867846591869352,
-    "scale_out_r": 1,
-    "play": "ORB+VWAP",
-    "last": 17.85847363195785,
-    "init_stop": 17.49
-   }
-  ],
+  "cash": 2858.956211025428,
+  "positions": [],
   "pending": [],
   "last_bar": {
    "BESS": "2026-11-09T19:29:00",
@@ -132,7 +107,7 @@
    "VBIO": "2026-12-17T15:10:00",
    "CGTL": "2026-12-18T15:04:00",
    "DGXX": "2026-12-18T20:19:00",
-   "PSEC-PA": "2026-12-18T20:48:00",
+   "PSEC-PA": "2026-12-18T20:58:00",
    "SER": "2026-12-18T20:18:00",
    "TROO": "2026-12-18T20:19:00"
   },
@@ -145,11 +120,11 @@
    "key": "2026-W51",
    "trades": 10
   },
-  "realized": -22.985017231956054,
+  "realized": -23.100191320555936,
   "seq": 165,
   "deposits": [],
   "deploy_frac": 1.0,
-  "equity_last": 2859.052639194205,
+  "equity_last": 2858.956211025428,
   "plan_used": {
    "2026-11-05": [],
    "2026-11-06": [],

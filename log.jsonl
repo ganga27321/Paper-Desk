@@ -1102,3 +1102,4 @@
 {"ts": "2026-12-18T20:20:22Z", "event": "skip", "trader": "day", "symbol": "SER", "reason": "order cancelled: unfilled by 15:15 ET"}
 {"ts": "2026-12-18T20:20:22Z", "event": "skip", "trader": "day", "symbol": "TROO", "reason": "order cancelled: unfilled by 15:15 ET"}
 {"ts": "2026-12-18T20:20:22Z", "event": "skip", "trader": "day", "symbol": "DGXX", "reason": "order cancelled: unfilled by 15:15 ET"}
+{"ts": "2026-12-18T21:00:30Z", "event": "close", "trader": "day", "symbol": "PSEC-PA", "kind": "stock", "price": 17.845951450470352, "pnl": -0.12, "why": "flat by 15:50 (day trade closed before the bell)"}

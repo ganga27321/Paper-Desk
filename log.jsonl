@@ -1094,3 +1094,4 @@
 {"ts": "2026-12-18T15:05:15Z", "event": "open", "trader": "day", "symbol": "PSEC-PA", "kind": "stock", "qty": 2, "price": 17.867846591869352, "at": "2026-12-18T15:02:00"}
 {"ts": "2026-12-18T15:05:15Z", "event": "plan_activated", "trader": "long", "plan": "plan_b", "index": 0, "when": {"type": "time_after", "time_et": "10:00"}, "note": "No buy until a sale is named"}
 {"ts": "2026-12-18T15:05:28Z", "event": "rejected", "trader": "options_aggr", "symbol": "KLAC 2026-12-31 165C", "reason": "market mood sized it to zero", "why": "[Momentum call] KLAC ripping: +11.0% in 5 days on 1.0x volume. Buy the 2026-12-31 $165 call at $2.60 (stock $147.42). Half off at +100%, the rest rides to +300% or back to breakeven; cut at -50%. Max loss = premium paid. Sized x0.7 for a risk-off market."}
+{"ts": "2026-12-18T15:36:21Z", "event": "halt", "trader": "options_aggr", "reason": "day loss -7.4% hit the 6% limit"}
